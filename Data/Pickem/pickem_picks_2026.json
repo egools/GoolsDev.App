@@ -181,6 +181,24 @@
         "PIT @ CIN": "CIN -3.5",
         "LAC @ BAL": "LAC +4.5"
       }
+    },
+    {
+      "week": 11,
+      "keyPick": "MIN v SF",
+      "yardagePick": 111,
+      "parlayPick": "CMC",
+      "bigTenSurvivor": "USC",
+      "nflSurvivor": "Cowboys",
+      "picks": {
+        "MIA @ BUF": "BUF -16.5",
+        "TEN @ DAL": "DAL -8.5",
+        "TB @ DET": "DET -7",
+        "ARI @ KC": "KC -15.5",
+        "PIT @ PHI": "PHI +4.5",
+        "BAL @ CAR": "BAL +2.5",
+        "MIN v SF": "SF -3",
+        "CIN @ WAS": "CIN -6.5"
+      }
     }
   ],
   "Beast": [
@@ -364,6 +382,24 @@
         "SF @ DAL": "DAL +4.5",
         "PIT @ CIN": "CIN -3.5",
         "LAC @ BAL": "LAC +4.5"
+      }
+    },
+    {
+      "week": 11,
+      "keyPick": "CIN @ WAS",
+      "yardagePick": 111,
+      "parlayPick": "Kelce",
+      "bigTenSurvivor": null,
+      "nflSurvivor": null,
+      "picks": {
+        "MIA @ BUF": "MIA +16.5",
+        "TEN @ DAL": "TEN +8.5",
+        "TB @ DET": "TB +7",
+        "ARI @ KC": "ARI +15.5",
+        "PIT @ PHI": "PHI +4.5",
+        "BAL @ CAR": "BAL +2.5",
+        "MIN v SF": "MIN +3",
+        "CIN @ WAS": "CIN -6.5"
       }
     }
   ],
@@ -549,6 +585,24 @@
         "PIT @ CIN": "CIN -3.5",
         "LAC @ BAL": "LAC +4.5"
       }
+    },
+    {
+      "week": 11,
+      "keyPick": "BAL @ CAR",
+      "yardagePick": 154,
+      "parlayPick": "Javonte williams",
+      "bigTenSurvivor": null,
+      "nflSurvivor": null,
+      "picks": {
+        "MIA @ BUF": "BUF -16.5",
+        "TEN @ DAL": "TEN +8.5",
+        "TB @ DET": "DET -7",
+        "ARI @ KC": "KC -15.5",
+        "PIT @ PHI": "PIT -4.5",
+        "BAL @ CAR": "BAL +2.5",
+        "MIN v SF": "SF -3",
+        "CIN @ WAS": "WAS +6.5"
+      }
     }
   ],
   "Dan": [
@@ -732,6 +786,24 @@
         "SF @ DAL": "SF -4.5",
         "PIT @ CIN": "PIT +3.5",
         "LAC @ BAL": "BAL -4.5"
+      }
+    },
+    {
+      "week": 11,
+      "keyPick": "PIT @ PHI",
+      "yardagePick": 111,
+      "parlayPick": "Josh Allen",
+      "bigTenSurvivor": null,
+      "nflSurvivor": null,
+      "picks": {
+        "MIA @ BUF": "MIA +16.5",
+        "TEN @ DAL": "DAL -8.5",
+        "TB @ DET": "TB +7",
+        "ARI @ KC": "KC -15.5",
+        "PIT @ PHI": "PIT -4.5",
+        "BAL @ CAR": "CAR -2.5",
+        "MIN v SF": "MIN +3",
+        "CIN @ WAS": "CIN -6.5"
       }
     }
   ],
@@ -917,6 +989,24 @@
         "PIT @ CIN": "CIN -3.5",
         "LAC @ BAL": "LAC +4.5"
       }
+    },
+    {
+      "week": 11,
+      "keyPick": "BAL @ CAR",
+      "yardagePick": 141,
+      "parlayPick": "Mike Gesickwitit",
+      "bigTenSurvivor": null,
+      "nflSurvivor": null,
+      "picks": {
+        "MIA @ BUF": "BUF -16.5",
+        "TEN @ DAL": "TEN +8.5",
+        "TB @ DET": "TB +7",
+        "ARI @ KC": "ARI +15.5",
+        "PIT @ PHI": "PHI +4.5",
+        "BAL @ CAR": "CAR -2.5",
+        "MIN v SF": "MIN +3",
+        "CIN @ WAS": "CIN -6.5"
+      }
     }
   ],
   "Jeff": [
@@ -1101,6 +1191,24 @@
         "PIT @ CIN": "CIN -3.5",
         "LAC @ BAL": "BAL -4.5"
       }
+    },
+    {
+      "week": 11,
+      "keyPick": "MIN v SF",
+      "yardagePick": 200,
+      "parlayPick": "Swift",
+      "bigTenSurvivor": null,
+      "nflSurvivor": null,
+      "picks": {
+        "MIA @ BUF": "MIA +16.5",
+        "TEN @ DAL": "DAL -8.5",
+        "TB @ DET": "TB +7",
+        "ARI @ KC": "ARI +15.5",
+        "PIT @ PHI": "PHI +4.5",
+        "BAL @ CAR": "CAR -2.5",
+        "MIN v SF": "SF -3",
+        "CIN @ WAS": "WAS +6.5"
+      }
     }
   ],
   "Kranker": [
@@ -1230,6 +1338,24 @@
         "SF @ DAL": "SF -4.5",
         "PIT @ CIN": "PIT +3.5",
         "LAC @ BAL": "BAL -4.5"
+      }
+    },
+    {
+      "week": 11,
+      "keyPick": "CIN @ WAS",
+      "yardagePick": 155,
+      "parlayPick": "Javonte Williams",
+      "bigTenSurvivor": null,
+      "nflSurvivor": null,
+      "picks": {
+        "MIA @ BUF": "MIA +16.5",
+        "TEN @ DAL": "TEN +8.5",
+        "TB @ DET": "DET -7",
+        "ARI @ KC": "KC -15.5",
+        "PIT @ PHI": "PHI +4.5",
+        "BAL @ CAR": "BAL +2.5",
+        "MIN v SF": "SF -3",
+        "CIN @ WAS": "CIN -6.5"
       }
     }
   ],
@@ -1415,6 +1541,24 @@
         "PIT @ CIN": "CIN -3.5",
         "LAC @ BAL": "LAC +4.5"
       }
+    },
+    {
+      "week": 11,
+      "keyPick": "TB @ DET",
+      "yardagePick": 93,
+      "parlayPick": "Josh allen",
+      "bigTenSurvivor": "USC",
+      "nflSurvivor": "Bills",
+      "picks": {
+        "MIA @ BUF": "MIA +16.5",
+        "TEN @ DAL": "TEN +8.5",
+        "TB @ DET": "DET -7",
+        "ARI @ KC": "ARI +15.5",
+        "PIT @ PHI": "PIT -4.5",
+        "BAL @ CAR": "CAR -2.5",
+        "MIN v SF": "SF -3",
+        "CIN @ WAS": "CIN -6.5"
+      }
     }
   ],
   "Snow": [
@@ -1598,6 +1742,24 @@
         "SF @ DAL": "SF -4.5",
         "PIT @ CIN": "PIT +3.5",
         "LAC @ BAL": "BAL -4.5"
+      }
+    },
+    {
+      "week": 11,
+      "keyPick": "BAL @ CAR",
+      "yardagePick": 91,
+      "parlayPick": "Loveland",
+      "bigTenSurvivor": null,
+      "nflSurvivor": null,
+      "picks": {
+        "MIA @ BUF": "MIA +16.5",
+        "TEN @ DAL": "TEN +8.5",
+        "TB @ DET": "TB +7",
+        "ARI @ KC": "KC -15.5",
+        "PIT @ PHI": "PIT -4.5",
+        "BAL @ CAR": "BAL +2.5",
+        "MIN v SF": "MIN +3",
+        "CIN @ WAS": "WAS +6.5"
       }
     }
   ],
@@ -1783,6 +1945,24 @@
         "PIT @ CIN": "CIN -3.5",
         "LAC @ BAL": "BAL -4.5"
       }
+    },
+    {
+      "week": 11,
+      "keyPick": "TB @ DET",
+      "yardagePick": 111,
+      "parlayPick": "Bucky Irving",
+      "bigTenSurvivor": null,
+      "nflSurvivor": null,
+      "picks": {
+        "MIA @ BUF": "MIA +16.5",
+        "TEN @ DAL": "TEN +8.5",
+        "TB @ DET": "TB +7",
+        "ARI @ KC": "KC -15.5",
+        "PIT @ PHI": "PIT -4.5",
+        "BAL @ CAR": "CAR -2.5",
+        "MIN v SF": "MIN +3",
+        "CIN @ WAS": "WAS +6.5"
+      }
     }
   ],
   "Tyler": [
@@ -1967,6 +2147,24 @@
         "PIT @ CIN": "CIN -3.5",
         "LAC @ BAL": "LAC +4.5"
       }
+    },
+    {
+      "week": 11,
+      "keyPick": "CIN @ WAS",
+      "yardagePick": 72,
+      "parlayPick": "James cook",
+      "bigTenSurvivor": null,
+      "nflSurvivor": null,
+      "picks": {
+        "MIA @ BUF": "BUF -16.5",
+        "TEN @ DAL": "TEN +8.5",
+        "TB @ DET": "DET -7",
+        "ARI @ KC": "KC -15.5",
+        "PIT @ PHI": "PIT -4.5",
+        "BAL @ CAR": "CAR -2.5",
+        "MIN v SF": "SF -3",
+        "CIN @ WAS": "CIN -6.5"
+      }
     }
   ],
   "Zach": [
@@ -2150,6 +2348,24 @@
         "SF @ DAL": "DAL +4.5",
         "PIT @ CIN": "CIN -3.5",
         "LAC @ BAL": "BAL -4.5"
+      }
+    },
+    {
+      "week": 11,
+      "keyPick": "MIA @ BUF",
+      "yardagePick": 135,
+      "parlayPick": "Laporta",
+      "bigTenSurvivor": null,
+      "nflSurvivor": null,
+      "picks": {
+        "MIA @ BUF": "BUF -16.5",
+        "TEN @ DAL": "TEN +8.5",
+        "TB @ DET": "DET -7",
+        "ARI @ KC": "ARI +15.5",
+        "PIT @ PHI": "PHI +4.5",
+        "BAL @ CAR": "CAR -2.5",
+        "MIN v SF": "SF -3",
+        "CIN @ WAS": "CIN -6.5"
       }
     }
   ]

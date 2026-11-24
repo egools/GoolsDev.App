@@ -1161,8 +1161,8 @@
       "LAC @ BAL": {
         "awayTeam": "LAC",
         "homeTeam": "BAL",
-        "awayScore": 20,
-        "homeScore": 23,
+        "awayScore": 23,
+        "homeScore": 20,
         "results": {
           "BAL -4.5": "loss",
           "LAC +4.5": "win"
@@ -1170,8 +1170,121 @@
         "winningPicks": [
           "LAC +4.5"
         ],
-        "pushPicks": [],
-        "status": "pending"
+        "pushPicks": []
+      }
+    },
+    "11": {
+      "MIA @ BUF": {
+        "awayTeam": "MIA",
+        "homeTeam": "BUF",
+        "awayScore": 9,
+        "homeScore": 26,
+        "results": {
+          "BUF -16.5": "win",
+          "MIA +16.5": "loss"
+        },
+        "winningPicks": [
+          "BUF -16.5"
+        ],
+        "pushPicks": []
+      },
+      "TEN @ DAL": {
+        "awayTeam": "TEN",
+        "homeTeam": "DAL",
+        "awayScore": 30,
+        "homeScore": 51,
+        "results": {
+          "DAL -8.5": "win",
+          "TEN +8.5": "loss"
+        },
+        "winningPicks": [
+          "DAL -8.5"
+        ],
+        "pushPicks": []
+      },
+      "TB @ DET": {
+        "awayTeam": "TB",
+        "homeTeam": "DET",
+        "awayScore": 21,
+        "homeScore": 31,
+        "results": {
+          "DET -7": "win",
+          "TB +7": "loss"
+        },
+        "winningPicks": [
+          "DET -7"
+        ],
+        "pushPicks": []
+      },
+      "ARI @ KC": {
+        "awayTeam": "ARI",
+        "homeTeam": "KC",
+        "awayScore": 7,
+        "homeScore": 34,
+        "results": {
+          "ARI +15.5": "loss",
+          "KC -15.5": "win"
+        },
+        "winningPicks": [
+          "KC -15.5"
+        ],
+        "pushPicks": []
+      },
+      "PIT @ PHI": {
+        "awayTeam": "PIT",
+        "homeTeam": "PHI",
+        "awayScore": 16,
+        "homeScore": 19,
+        "results": {
+          "PHI +4.5": "win",
+          "PIT -4.5": "loss"
+        },
+        "winningPicks": [
+          "PHI +4.5"
+        ],
+        "pushPicks": []
+      },
+      "BAL @ CAR": {
+        "awayTeam": "BAL",
+        "homeTeam": "CAR",
+        "awayScore": 33,
+        "homeScore": 35,
+        "results": {
+          "BAL +2.5": "win",
+          "CAR -2.5": "loss"
+        },
+        "winningPicks": [
+          "BAL +2.5"
+        ],
+        "pushPicks": []
+      },
+      "MIN v SF": {
+        "awayTeam": "MIN",
+        "homeTeam": "SF",
+        "awayScore": 10,
+        "homeScore": 35,
+        "results": {
+          "MIN +3": "loss",
+          "SF -3": "win"
+        },
+        "winningPicks": [
+          "SF -3"
+        ],
+        "pushPicks": []
+      },
+      "CIN @ WAS": {
+        "awayTeam": "CIN",
+        "homeTeam": "WAS",
+        "awayScore": 20,
+        "homeScore": 22,
+        "results": {
+          "CIN -6.5": "loss",
+          "WAS +6.5": "win"
+        },
+        "winningPicks": [
+          "WAS +6.5"
+        ],
+        "pushPicks": []
       }
     }
   },
@@ -1303,6 +1416,33 @@
         }
       ],
       "actualYards": 125
+    },
+    "10": {
+      "header": "McBride rec yds",
+      "statType": "rec",
+      "game": "LA @ ARI",
+      "players": [
+        {
+          "name": "Trey McBride",
+          "team": "ARI",
+          "receivingYards": 37
+        }
+      ],
+      "actualYards": 37
+    },
+    "11": {
+      "header": "Cook rush+rec",
+      "statType": "rush+rec",
+      "game": "MIA @ BUF",
+      "players": [
+        {
+          "name": "James Cook",
+          "team": "BUF",
+          "rushingYards": 89,
+          "receivingYards": 3
+        }
+      ],
+      "actualYards": 92
     }
   }
 }
