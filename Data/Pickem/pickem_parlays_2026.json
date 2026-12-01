@@ -54,6 +54,16 @@
 			"week": 11,
 			"player": "Christian McCaffrey",
 			"scored": true
+		},
+		{
+			"week": 12,
+			"player": "Josh Allen",
+			"scored": false
+		},
+		{
+			"week": 13,
+			"player": "Cam Skattebo",
+			"scored": false
 		}
 	],
 	"Beast": [
@@ -110,6 +120,16 @@
 		{
 			"week": 11,
 			"player": "Travis Kelce",
+			"scored": true
+		},
+		{
+			"week": 12,
+			"player": "Mike Gesicki",
+			"scored": false
+		},
+		{
+			"week": 13,
+			"player": "George Kittle",
 			"scored": true
 		}
 	],
@@ -168,6 +188,16 @@
 			"week": 11,
 			"player": "Javonte Williams",
 			"scored": true
+		},
+		{
+			"week": 12,
+			"player": "Rashee Rice",
+			"scored": false
+		},
+		{
+			"week": 13,
+			"player": "Quinshon Judkins",
+			"scored": false
 		}
 	],
 	"Dan": [
@@ -225,6 +255,16 @@
 			"week": 11,
 			"player": "Josh Allen",
 			"scored": false
+		},
+		{
+			"week": 12,
+			"player": "Josh Allen",
+			"scored": false
+		},
+		{
+			"week": 13,
+			"player": "Jaxon Smith-Njigba",
+			"scored": true
 		}
 	],
 	"Gools": [
@@ -281,6 +321,16 @@
 		{
 			"week": 11,
 			"player": "Mike Gesicki",
+			"scored": false
+		},
+		{
+			"week": 12,
+			"player": "CeeDee Lamb",
+			"scored": false
+		},
+		{
+			"week": 13,
+			"player": "Travis Etienne Jr.",
 			"scored": false
 		}
 	],
@@ -339,6 +389,16 @@
 			"week": 11,
 			"player": "D'Andre Swift",
 			"scored": true
+		},
+		{
+			"week": 12,
+			"player": "Amon-Ra St. Brown",
+			"scored": false
+		},
+		{
+			"week": 13,
+			"player": "Nico Collins",
+			"scored": false
 		}
 	],
 	"Kranker": [
@@ -380,6 +440,16 @@
 		{
 			"week": 11,
 			"player": "Javonte Williams",
+			"scored": true
+		},
+		{
+			"week": 12,
+			"player": "Blake Corum",
+			"scored": true
+		},
+		{
+			"week": 13,
+			"player": "Bucky Irving",
 			"scored": true
 		}
 	],
@@ -438,6 +508,16 @@
 			"week": 11,
 			"player": "Josh Allen",
 			"scored": false
+		},
+		{
+			"week": 12,
+			"player": "Jonah Coleman",
+			"scored": false
+		},
+		{
+			"week": 13,
+			"player": "Justin Jefferson",
+			"scored": false
 		}
 	],
 	"Snow": [
@@ -495,6 +575,16 @@
 			"week": 11,
 			"player": "Colston Loveland",
 			"scored": true
+		},
+		{
+			"week": 12,
+			"player": "Emmett Johnson",
+			"scored": true
+		},
+		{
+			"week": 13,
+			"player": "Chig Okonkwo",
+			"scored": false
 		}
 	],
 	"Spencer": [
@@ -552,6 +642,16 @@
 			"week": 11,
 			"player": "Bucky Irving",
 			"scored": true
+		},
+		{
+			"week": 12,
+			"player": "Matthew Golden",
+			"scored": false
+		},
+		{
+			"week": 13,
+			"player": "Darren Waller",
+			"scored": false
 		}
 	],
 	"Tyler": [
@@ -609,6 +709,16 @@
 			"week": 11,
 			"player": "James Cook",
 			"scored": true
+		},
+		{
+			"week": 12,
+			"player": "Travis Kelce",
+			"scored": false
+		},
+		{
+			"week": 13,
+			"player": "Mike Evans",
+			"scored": false
 		}
 	],
 	"Zach": [
@@ -665,6 +775,16 @@
 		{
 			"week": 11,
 			"player": "Sam LaPorta",
+			"scored": false
+		},
+		{
+			"week": 12,
+			"player": "Josh Allen",
+			"scored": false
+		},
+		{
+			"week": 13,
+			"player": "Brock Bowers",
 			"scored": false
 		}
 	]

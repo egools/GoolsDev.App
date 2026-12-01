@@ -188,8 +188,7 @@
     }
 
     function renderPickemYardage(container, data, legendEl) {
-        const pickemYards = data.yardage,
-            weeks = data.weeks;
+        const pickemYards = data.yardage;
         const Width = 700,
             Height = 550,
             margin = { top: 20, right: 20, bottom: 70, left: 50 };
@@ -199,6 +198,7 @@
         pickemYards.props.forEach((p) => {
             propByWeek[p.week] = p;
         });
+        const weeks = data.weeks.filter(w => !!propByWeek[w]);
 
         let maxYards = 0;
         pickemYards.props.forEach((p) => {

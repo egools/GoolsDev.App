@@ -1,5 +1,5 @@
 {
-  "weeks": [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 ],
+  "weeks": [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13 ],
   "pickers": [
     "Spencer",
     "Brandon",
@@ -81,6 +81,18 @@
         "points": 2,
         "total": 57,
         "missed": false
+      },
+      {
+        "week": 12,
+        "points": 2,
+        "total": 59,
+        "missed": false
+      },
+      {
+        "week": 13,
+        "points": 2,
+        "total": 61,
+        "missed": false
       }
     ],
     "Brandon": [
@@ -148,6 +160,18 @@
         "week": 11,
         "points": 7,
         "total": 59,
+        "missed": false
+      },
+      {
+        "week": 12,
+        "points": 1,
+        "total": 60,
+        "missed": false
+      },
+      {
+        "week": 13,
+        "points": 7,
+        "total": 67,
         "missed": false
       }
     ],
@@ -217,6 +241,18 @@
         "points": 2,
         "total": 57,
         "missed": false
+      },
+      {
+        "week": 12,
+        "points": 4,
+        "total": 61,
+        "missed": false
+      },
+      {
+        "week": 13,
+        "points": 6,
+        "total": 67,
+        "missed": false
       }
     ],
     "Bailey": [
@@ -284,6 +320,18 @@
         "week": 11,
         "points": 8,
         "total": 60,
+        "missed": false
+      },
+      {
+        "week": 12,
+        "points": 0,
+        "total": 60,
+        "missed": false
+      },
+      {
+        "week": 13,
+        "points": 4,
+        "total": 64,
         "missed": false
       }
     ],
@@ -353,6 +401,18 @@
         "points": 5,
         "total": 54,
         "missed": false
+      },
+      {
+        "week": 12,
+        "points": 1,
+        "total": 55,
+        "missed": false
+      },
+      {
+        "week": 13,
+        "points": 6,
+        "total": 61,
+        "missed": false
       }
     ],
     "Tyler": [
@@ -420,6 +480,18 @@
         "week": 11,
         "points": 4,
         "total": 52,
+        "missed": false
+      },
+      {
+        "week": 12,
+        "points": 2,
+        "total": 54,
+        "missed": false
+      },
+      {
+        "week": 13,
+        "points": 4,
+        "total": 58,
         "missed": false
       }
     ],
@@ -489,6 +561,18 @@
         "points": 2,
         "total": 48,
         "missed": false
+      },
+      {
+        "week": 12,
+        "points": 1,
+        "total": 49,
+        "missed": false
+      },
+      {
+        "week": 13,
+        "points": 2,
+        "total": 51,
+        "missed": false
       }
     ],
     "Dan": [
@@ -556,6 +640,18 @@
         "week": 11,
         "points": 2,
         "total": 49,
+        "missed": false
+      },
+      {
+        "week": 12,
+        "points": 0,
+        "total": 49,
+        "missed": false
+      },
+      {
+        "week": 13,
+        "points": 4,
+        "total": 53,
         "missed": false
       }
     ],
@@ -625,6 +721,18 @@
         "points": 5,
         "total": 49,
         "missed": false
+      },
+      {
+        "week": 12,
+        "points": 2,
+        "total": 51,
+        "missed": false
+      },
+      {
+        "week": 13,
+        "points": 5,
+        "total": 56,
+        "missed": false
       }
     ],
     "Snow": [
@@ -692,6 +800,18 @@
         "week": 11,
         "points": 6,
         "total": 48,
+        "missed": false
+      },
+      {
+        "week": 12,
+        "points": 3,
+        "total": 51,
+        "missed": false
+      },
+      {
+        "week": 13,
+        "points": 2,
+        "total": 53,
         "missed": false
       }
     ],
@@ -761,6 +881,18 @@
         "points": 5,
         "total": 46,
         "missed": false
+      },
+      {
+        "week": 12,
+        "points": 1,
+        "total": 47,
+        "missed": false
+      },
+      {
+        "week": 13,
+        "points": 7,
+        "total": 54,
+        "missed": false
       }
     ],
     "Kranker": [
@@ -828,6 +960,18 @@
         "week": 11,
         "points": 5,
         "total": 40,
+        "missed": false
+      },
+      {
+        "week": 12,
+        "points": 3,
+        "total": 43,
+        "missed": false
+      },
+      {
+        "week": 13,
+        "points": 4,
+        "total": 47,
         "missed": false
       }
     ]
@@ -921,6 +1065,14 @@
         "actual": 92,
         "detail": "James Cook: 92 rush+rec",
         "winners": [ "Marc", "Snow" ]
+      },
+      {
+        "week": 12,
+        "players": "Mahomes",
+        "statType": "pass yds",
+        "actual": 174,
+        "detail": "Patrick Mahomes: 174 pass",
+        "winners": [ "Gools" ]
       }
     ],
     "guesses": {
@@ -968,6 +1120,10 @@
         {
           "week": 11,
           "yards": 111
+        },
+        {
+          "week": 12,
+          "yards": 212
         }
       ],
       "Brandon": [
@@ -1014,6 +1170,10 @@
         {
           "week": 11,
           "yards": 154
+        },
+        {
+          "week": 12,
+          "yards": 246
         }
       ],
       "Gools": [
@@ -1060,6 +1220,10 @@
         {
           "week": 11,
           "yards": 141
+        },
+        {
+          "week": 12,
+          "yards": 181
         }
       ],
       "Bailey": [
@@ -1106,6 +1270,10 @@
         {
           "week": 11,
           "yards": 111
+        },
+        {
+          "week": 12,
+          "yards": 248
         }
       ],
       "Jeff": [
@@ -1153,6 +1321,10 @@
         {
           "week": 11,
           "yards": 200
+        },
+        {
+          "week": 12,
+          "yards": 325
         }
       ],
       "Tyler": [
@@ -1199,6 +1371,10 @@
         {
           "week": 11,
           "yards": 72
+        },
+        {
+          "week": 12,
+          "yards": 268
         }
       ],
       "Beast": [
@@ -1245,6 +1421,10 @@
         {
           "week": 11,
           "yards": 111
+        },
+        {
+          "week": 12,
+          "yards": 301
         }
       ],
       "Dan": [
@@ -1291,6 +1471,10 @@
         {
           "week": 11,
           "yards": 111
+        },
+        {
+          "week": 12,
+          "yards": 289
         }
       ],
       "Zach": [
@@ -1337,6 +1521,10 @@
         {
           "week": 11,
           "yards": 135
+        },
+        {
+          "week": 12,
+          "yards": 234
         }
       ],
       "Snow": [
@@ -1383,6 +1571,10 @@
         {
           "week": 11,
           "yards": 91
+        },
+        {
+          "week": 12,
+          "yards": 328
         }
       ],
       "Marc": [
@@ -1429,6 +1621,10 @@
         {
           "week": 11,
           "yards": 93
+        },
+        {
+          "week": 12,
+          "yards": 327
         }
       ],
       "Kranker": [
@@ -1463,6 +1659,10 @@
         {
           "week": 11,
           "yards": 155
+        },
+        {
+          "week": 12,
+          "yards": 267
         }
       ]
     }

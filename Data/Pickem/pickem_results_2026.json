@@ -1286,6 +1286,193 @@
         ],
         "pushPicks": []
       }
+    },
+    "12": {
+      "GB @ LAR": {
+        "awayTeam": "GB",
+        "homeTeam": "LAR",
+        "awayScore": 13,
+        "homeScore": 26,
+        "results": {
+          "GB +2.5": "loss",
+          "LAR -2.5": "win"
+        },
+        "winningPicks": [
+          "LAR -2.5"
+        ],
+        "pushPicks": []
+      },
+      "CHI @ DET": {
+        "awayTeam": "CHI",
+        "homeTeam": "DET",
+        "awayScore": 39,
+        "homeScore": 35,
+        "results": {
+          "CHI -2.5": "win",
+          "DET +2.5": "loss"
+        },
+        "winningPicks": [
+          "CHI -2.5"
+        ],
+        "pushPicks": []
+      },
+      "PHI @ DAL": {
+        "awayTeam": "PHI",
+        "homeTeam": "DAL",
+        "awayScore": 39,
+        "homeScore": 38,
+        "results": {
+          "DAL -8.5": "loss",
+          "PHI +8.5": "win"
+        },
+        "winningPicks": [
+          "PHI +8.5"
+        ],
+        "pushPicks": []
+      },
+      "KC @ BUF": {
+        "awayTeam": "KC",
+        "homeTeam": "BUF",
+        "awayScore": 10,
+        "homeScore": 13,
+        "results": {
+          "BUF -3": "push",
+          "KC +3": "push"
+        },
+        "winningPicks": [],
+        "pushPicks": [
+          "BUF -3",
+          "KC +3"
+        ]
+      },
+      "DEN @ PIT": {
+        "awayTeam": "DEN",
+        "homeTeam": "PIT",
+        "awayScore": 5,
+        "homeScore": 27,
+        "results": {
+          "DEN -3": "loss",
+          "PIT +3": "win"
+        },
+        "winningPicks": [
+          "PIT +3"
+        ],
+        "pushPicks": []
+      }
+    },
+    "13": {
+      "NYG @ IND": {
+        "awayTeam": "NYG",
+        "homeTeam": "IND",
+        "awayScore": 34,
+        "homeScore": 30,
+        "results": {
+          "IND +6.5": "win",
+          "NYG -6.5": "loss"
+        },
+        "winningPicks": [
+          "IND +6.5"
+        ],
+        "pushPicks": []
+      },
+      "ATL @ MIN": {
+        "awayTeam": "ATL",
+        "homeTeam": "MIN",
+        "awayScore": 14,
+        "homeScore": 28,
+        "results": {
+          "ATL +6.5": "loss",
+          "MIN -6.5": "win"
+        },
+        "winningPicks": [
+          "MIN -6.5"
+        ],
+        "pushPicks": []
+      },
+      "BAL @ HOU": {
+        "awayTeam": "BAL",
+        "homeTeam": "HOU",
+        "awayScore": 23,
+        "homeScore": 26,
+        "results": {
+          "BAL +6.5": "win",
+          "HOU -6.5": "loss"
+        },
+        "winningPicks": [
+          "BAL +6.5"
+        ],
+        "pushPicks": []
+      },
+      "NYJ @ MIA": {
+        "awayTeam": "NYJ",
+        "homeTeam": "MIA",
+        "awayScore": 23,
+        "homeScore": 12,
+        "results": {
+          "MIA +3.5": "loss",
+          "NYJ -3.5": "win"
+        },
+        "winningPicks": [
+          "NYJ -3.5"
+        ],
+        "pushPicks": []
+      },
+      "NE @ LAC": {
+        "awayTeam": "NE",
+        "homeTeam": "LAC",
+        "awayScore": 35,
+        "homeScore": 10,
+        "results": {
+          "LAC -1.5": "loss",
+          "NE +1.5": "win"
+        },
+        "winningPicks": [
+          "NE +1.5"
+        ],
+        "pushPicks": []
+      },
+      "SEA @ SF": {
+        "awayTeam": "SEA",
+        "homeTeam": "SF",
+        "awayScore": 17,
+        "homeScore": 20,
+        "results": {
+          "SEA +3.5": "win",
+          "SF -3.5": "loss"
+        },
+        "winningPicks": [
+          "SEA +3.5"
+        ],
+        "pushPicks": []
+      },
+      "LV @ CLE": {
+        "awayTeam": "LV",
+        "homeTeam": "CLE",
+        "awayScore": 16,
+        "homeScore": 13,
+        "results": {
+          "CLE -4.5": "loss",
+          "LV +4.5": "win"
+        },
+        "winningPicks": [
+          "LV +4.5"
+        ],
+        "pushPicks": []
+      },
+      "CAR @ TB": {
+        "awayTeam": "CAR",
+        "homeTeam": "TB",
+        "awayScore": 38,
+        "homeScore": 20,
+        "results": {
+          "CAR +3": "win",
+          "TB -3": "loss"
+        },
+        "winningPicks": [
+          "CAR +3"
+        ],
+        "pushPicks": []
+      }
     }
   },
   "yardagePropResults": {
@@ -1443,6 +1630,32 @@
         }
       ],
       "actualYards": 92
+    },
+    "12": {
+      "header": "Mahomes pass yds",
+      "statType": "pass yds",
+      "game": "KC @ BUF",
+      "players": [
+        {
+          "name": "Patrick Mahomes",
+          "team": "KC",
+          "passingYards": 174
+        }
+      ],
+      "actualYards": 174
+    },
+    "13": {
+      "header": "Purdy pass yds",
+      "statType": "pass yds",
+      "game": "SEA @ SF",
+      "players": [
+        {
+          "name": "Brock Purdy",
+          "team": "SF",
+          "passingYards": 0
+        }
+      ],
+      "actualYards": 0
     }
   }
 }
