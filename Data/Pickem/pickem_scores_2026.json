@@ -1394,6 +1394,20 @@
           "weekTotal": 6,
           "keyPickCorrect": true
         },
+        "7": {
+          "gamePoints": 2,
+          "yardageGuess": null,
+          "propPoints": 0,
+          "weekTotal": 2,
+          "keyPickCorrect": false
+        },
+        "8": {
+          "gamePoints": 2,
+          "yardageGuess": 0,
+          "propPoints": 0,
+          "weekTotal": 2,
+          "keyPickCorrect": false
+        },
         "9": {
           "gamePoints": 7,
           "yardageGuess": 85,
@@ -1430,9 +1444,9 @@
           "keyPickCorrect": true
         }
       },
-      "gamePoints": 47,
+      "gamePoints": 51,
       "propPoints": 0,
-      "totalPoints": 47
+      "totalPoints": 51
     }
   }
 }
