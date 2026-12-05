@@ -1,5 +1,5 @@
 {
-  "weeks": [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13 ],
+  "weeks": [ "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12.1", "12.2" ],
   "pickers": [
     "Spencer",
     "Brandon",
@@ -17,79 +17,79 @@
   "leaderboard": {
     "Spencer": [
       {
-        "week": 1,
+        "week": "1",
         "points": 6,
         "total": 6,
         "missed": false
       },
       {
-        "week": 2,
+        "week": "2",
         "points": 6,
         "total": 12,
         "missed": false
       },
       {
-        "week": 3,
+        "week": "3",
         "points": 8,
         "total": 20,
         "missed": false
       },
       {
-        "week": 4,
+        "week": "4",
         "points": 5,
         "total": 25,
         "missed": false
       },
       {
-        "week": 5,
+        "week": "5",
         "points": 6,
         "total": 31,
         "missed": false
       },
       {
-        "week": 6,
+        "week": "6",
         "points": 6,
         "total": 37,
         "missed": false
       },
       {
-        "week": 7,
+        "week": "7",
         "points": 3,
         "total": 40,
         "missed": false
       },
       {
-        "week": 8,
+        "week": "8",
         "points": 8,
         "total": 48,
         "missed": false
       },
       {
-        "week": 9,
+        "week": "9",
         "points": 3,
         "total": 51,
         "missed": false
       },
       {
-        "week": 10,
+        "week": "10",
         "points": 4,
         "total": 55,
         "missed": false
       },
       {
-        "week": 11,
+        "week": "11",
         "points": 2,
         "total": 57,
         "missed": false
       },
       {
-        "week": 12,
+        "week": "12.1",
         "points": 2,
         "total": 59,
         "missed": false
       },
       {
-        "week": 13,
+        "week": "12.2",
         "points": 2,
         "total": 61,
         "missed": false
@@ -97,79 +97,79 @@
     ],
     "Brandon": [
       {
-        "week": 1,
+        "week": "1",
         "points": 7,
         "total": 7,
         "missed": false
       },
       {
-        "week": 2,
+        "week": "2",
         "points": 5,
         "total": 12,
         "missed": false
       },
       {
-        "week": 3,
+        "week": "3",
         "points": 5,
         "total": 17,
         "missed": false
       },
       {
-        "week": 4,
+        "week": "4",
         "points": 4,
         "total": 21,
         "missed": false
       },
       {
-        "week": 5,
+        "week": "5",
         "points": 7,
         "total": 28,
         "missed": false
       },
       {
-        "week": 6,
+        "week": "6",
         "points": 5,
         "total": 33,
         "missed": false
       },
       {
-        "week": 7,
+        "week": "7",
         "points": 4,
         "total": 37,
         "missed": false
       },
       {
-        "week": 8,
+        "week": "8",
         "points": 4,
         "total": 41,
         "missed": false
       },
       {
-        "week": 9,
+        "week": "9",
         "points": 5,
         "total": 46,
         "missed": false
       },
       {
-        "week": 10,
+        "week": "10",
         "points": 6,
         "total": 52,
         "missed": false
       },
       {
-        "week": 11,
+        "week": "11",
         "points": 7,
         "total": 59,
         "missed": false
       },
       {
-        "week": 12,
+        "week": "12.1",
         "points": 1,
         "total": 60,
         "missed": false
       },
       {
-        "week": 13,
+        "week": "12.2",
         "points": 7,
         "total": 67,
         "missed": false
@@ -177,79 +177,79 @@
     ],
     "Gools": [
       {
-        "week": 1,
+        "week": "1",
         "points": 6,
         "total": 6,
         "missed": false
       },
       {
-        "week": 2,
+        "week": "2",
         "points": 4,
         "total": 10,
         "missed": false
       },
       {
-        "week": 3,
+        "week": "3",
         "points": 6,
         "total": 16,
         "missed": false
       },
       {
-        "week": 4,
+        "week": "4",
         "points": 7,
         "total": 23,
         "missed": false
       },
       {
-        "week": 5,
+        "week": "5",
         "points": 5,
         "total": 28,
         "missed": false
       },
       {
-        "week": 6,
+        "week": "6",
         "points": 5,
         "total": 33,
         "missed": false
       },
       {
-        "week": 7,
+        "week": "7",
         "points": 4,
         "total": 37,
         "missed": false
       },
       {
-        "week": 8,
+        "week": "8",
         "points": 4,
         "total": 41,
         "missed": false
       },
       {
-        "week": 9,
+        "week": "9",
         "points": 5,
         "total": 46,
         "missed": false
       },
       {
-        "week": 10,
+        "week": "10",
         "points": 9,
         "total": 55,
         "missed": false
       },
       {
-        "week": 11,
+        "week": "11",
         "points": 2,
         "total": 57,
         "missed": false
       },
       {
-        "week": 12,
+        "week": "12.1",
         "points": 4,
         "total": 61,
         "missed": false
       },
       {
-        "week": 13,
+        "week": "12.2",
         "points": 6,
         "total": 67,
         "missed": false
@@ -257,79 +257,79 @@
     ],
     "Bailey": [
       {
-        "week": 1,
+        "week": "1",
         "points": 6,
         "total": 6,
         "missed": false
       },
       {
-        "week": 2,
+        "week": "2",
         "points": 7,
         "total": 13,
         "missed": false
       },
       {
-        "week": 3,
+        "week": "3",
         "points": 2,
         "total": 15,
         "missed": false
       },
       {
-        "week": 4,
+        "week": "4",
         "points": 3,
         "total": 18,
         "missed": false
       },
       {
-        "week": 5,
+        "week": "5",
         "points": 8,
         "total": 26,
         "missed": false
       },
       {
-        "week": 6,
+        "week": "6",
         "points": 2,
         "total": 28,
         "missed": false
       },
       {
-        "week": 7,
+        "week": "7",
         "points": 4,
         "total": 32,
         "missed": false
       },
       {
-        "week": 8,
+        "week": "8",
         "points": 5,
         "total": 37,
         "missed": false
       },
       {
-        "week": 9,
+        "week": "9",
         "points": 8,
         "total": 45,
         "missed": false
       },
       {
-        "week": 10,
+        "week": "10",
         "points": 7,
         "total": 52,
         "missed": false
       },
       {
-        "week": 11,
+        "week": "11",
         "points": 8,
         "total": 60,
         "missed": false
       },
       {
-        "week": 12,
+        "week": "12.1",
         "points": 0,
         "total": 60,
         "missed": false
       },
       {
-        "week": 13,
+        "week": "12.2",
         "points": 4,
         "total": 64,
         "missed": false
@@ -337,79 +337,79 @@
     ],
     "Jeff": [
       {
-        "week": 1,
+        "week": "1",
         "points": 7,
         "total": 7,
         "missed": false
       },
       {
-        "week": 2,
+        "week": "2",
         "points": 5,
         "total": 12,
         "missed": false
       },
       {
-        "week": 3,
+        "week": "3",
         "points": 7,
         "total": 19,
         "missed": false
       },
       {
-        "week": 4,
+        "week": "4",
         "points": 2,
         "total": 21,
         "missed": false
       },
       {
-        "week": 5,
+        "week": "5",
         "points": 4,
         "total": 25,
         "missed": false
       },
       {
-        "week": 6,
+        "week": "6",
         "points": 3,
         "total": 28,
         "missed": false
       },
       {
-        "week": 7,
+        "week": "7",
         "points": 5,
         "total": 33,
         "missed": false
       },
       {
-        "week": 8,
+        "week": "8",
         "points": 3,
         "total": 36,
         "missed": false
       },
       {
-        "week": 9,
+        "week": "9",
         "points": 8,
         "total": 44,
         "missed": false
       },
       {
-        "week": 10,
+        "week": "10",
         "points": 5,
         "total": 49,
         "missed": false
       },
       {
-        "week": 11,
+        "week": "11",
         "points": 5,
         "total": 54,
         "missed": false
       },
       {
-        "week": 12,
+        "week": "12.1",
         "points": 1,
         "total": 55,
         "missed": false
       },
       {
-        "week": 13,
+        "week": "12.2",
         "points": 6,
         "total": 61,
         "missed": false
@@ -417,79 +417,79 @@
     ],
     "Tyler": [
       {
-        "week": 1,
+        "week": "1",
         "points": 4,
         "total": 4,
         "missed": false
       },
       {
-        "week": 2,
+        "week": "2",
         "points": 2,
         "total": 6,
         "missed": false
       },
       {
-        "week": 3,
+        "week": "3",
         "points": 6,
         "total": 12,
         "missed": false
       },
       {
-        "week": 4,
+        "week": "4",
         "points": 4,
         "total": 16,
         "missed": false
       },
       {
-        "week": 5,
+        "week": "5",
         "points": 6,
         "total": 22,
         "missed": false
       },
       {
-        "week": 6,
+        "week": "6",
         "points": 5,
         "total": 27,
         "missed": false
       },
       {
-        "week": 7,
+        "week": "7",
         "points": 5,
         "total": 32,
         "missed": false
       },
       {
-        "week": 8,
+        "week": "8",
         "points": 5,
         "total": 37,
         "missed": false
       },
       {
-        "week": 9,
+        "week": "9",
         "points": 4,
         "total": 41,
         "missed": false
       },
       {
-        "week": 10,
+        "week": "10",
         "points": 7,
         "total": 48,
         "missed": false
       },
       {
-        "week": 11,
+        "week": "11",
         "points": 4,
         "total": 52,
         "missed": false
       },
       {
-        "week": 12,
+        "week": "12.1",
         "points": 2,
         "total": 54,
         "missed": false
       },
       {
-        "week": 13,
+        "week": "12.2",
         "points": 4,
         "total": 58,
         "missed": false
@@ -497,79 +497,79 @@
     ],
     "Beast": [
       {
-        "week": 1,
+        "week": "1",
         "points": 2,
         "total": 2,
         "missed": false
       },
       {
-        "week": 2,
+        "week": "2",
         "points": 4,
         "total": 6,
         "missed": false
       },
       {
-        "week": 3,
+        "week": "3",
         "points": 4,
         "total": 10,
         "missed": false
       },
       {
-        "week": 4,
+        "week": "4",
         "points": 6,
         "total": 16,
         "missed": false
       },
       {
-        "week": 5,
+        "week": "5",
         "points": 5,
         "total": 21,
         "missed": false
       },
       {
-        "week": 6,
+        "week": "6",
         "points": 3,
         "total": 24,
         "missed": false
       },
       {
-        "week": 7,
+        "week": "7",
         "points": 5,
         "total": 29,
         "missed": false
       },
       {
-        "week": 8,
+        "week": "8",
         "points": 4,
         "total": 33,
         "missed": false
       },
       {
-        "week": 9,
+        "week": "9",
         "points": 7,
         "total": 40,
         "missed": false
       },
       {
-        "week": 10,
+        "week": "10",
         "points": 6,
         "total": 46,
         "missed": false
       },
       {
-        "week": 11,
+        "week": "11",
         "points": 2,
         "total": 48,
         "missed": false
       },
       {
-        "week": 12,
+        "week": "12.1",
         "points": 1,
         "total": 49,
         "missed": false
       },
       {
-        "week": 13,
+        "week": "12.2",
         "points": 2,
         "total": 51,
         "missed": false
@@ -577,79 +577,79 @@
     ],
     "Dan": [
       {
-        "week": 1,
+        "week": "1",
         "points": 4,
         "total": 4,
         "missed": false
       },
       {
-        "week": 2,
+        "week": "2",
         "points": 6,
         "total": 10,
         "missed": false
       },
       {
-        "week": 3,
+        "week": "3",
         "points": 6,
         "total": 16,
         "missed": false
       },
       {
-        "week": 4,
+        "week": "4",
         "points": 2,
         "total": 18,
         "missed": false
       },
       {
-        "week": 5,
+        "week": "5",
         "points": 3,
         "total": 21,
         "missed": false
       },
       {
-        "week": 6,
+        "week": "6",
         "points": 4,
         "total": 25,
         "missed": false
       },
       {
-        "week": 7,
+        "week": "7",
         "points": 4,
         "total": 29,
         "missed": false
       },
       {
-        "week": 8,
+        "week": "8",
         "points": 6,
         "total": 35,
         "missed": false
       },
       {
-        "week": 9,
+        "week": "9",
         "points": 5,
         "total": 40,
         "missed": false
       },
       {
-        "week": 10,
+        "week": "10",
         "points": 7,
         "total": 47,
         "missed": false
       },
       {
-        "week": 11,
+        "week": "11",
         "points": 2,
         "total": 49,
         "missed": false
       },
       {
-        "week": 12,
+        "week": "12.1",
         "points": 0,
         "total": 49,
         "missed": false
       },
       {
-        "week": 13,
+        "week": "12.2",
         "points": 4,
         "total": 53,
         "missed": false
@@ -657,79 +657,79 @@
     ],
     "Zach": [
       {
-        "week": 1,
+        "week": "1",
         "points": 5,
         "total": 5,
         "missed": false
       },
       {
-        "week": 2,
+        "week": "2",
         "points": 8,
         "total": 13,
         "missed": false
       },
       {
-        "week": 3,
+        "week": "3",
         "points": 3,
         "total": 16,
         "missed": false
       },
       {
-        "week": 4,
+        "week": "4",
         "points": 2,
         "total": 18,
         "missed": false
       },
       {
-        "week": 5,
+        "week": "5",
         "points": 7,
         "total": 25,
         "missed": false
       },
       {
-        "week": 6,
+        "week": "6",
         "points": 2,
         "total": 27,
         "missed": false
       },
       {
-        "week": 7,
+        "week": "7",
         "points": 4,
         "total": 31,
         "missed": false
       },
       {
-        "week": 8,
+        "week": "8",
         "points": 4,
         "total": 35,
         "missed": false
       },
       {
-        "week": 9,
+        "week": "9",
         "points": 5,
         "total": 40,
         "missed": false
       },
       {
-        "week": 10,
+        "week": "10",
         "points": 4,
         "total": 44,
         "missed": false
       },
       {
-        "week": 11,
+        "week": "11",
         "points": 5,
         "total": 49,
         "missed": false
       },
       {
-        "week": 12,
+        "week": "12.1",
         "points": 2,
         "total": 51,
         "missed": false
       },
       {
-        "week": 13,
+        "week": "12.2",
         "points": 5,
         "total": 56,
         "missed": false
@@ -737,79 +737,79 @@
     ],
     "Snow": [
       {
-        "week": 1,
+        "week": "1",
         "points": 4,
         "total": 4,
         "missed": false
       },
       {
-        "week": 2,
+        "week": "2",
         "points": 6,
         "total": 10,
         "missed": false
       },
       {
-        "week": 3,
+        "week": "3",
         "points": 5,
         "total": 15,
         "missed": false
       },
       {
-        "week": 4,
+        "week": "4",
         "points": 4,
         "total": 19,
         "missed": false
       },
       {
-        "week": 5,
+        "week": "5",
         "points": 5,
         "total": 24,
         "missed": false
       },
       {
-        "week": 6,
+        "week": "6",
         "points": 2,
         "total": 26,
         "missed": false
       },
       {
-        "week": 7,
+        "week": "7",
         "points": 2,
         "total": 28,
         "missed": false
       },
       {
-        "week": 8,
+        "week": "8",
         "points": 4,
         "total": 32,
         "missed": false
       },
       {
-        "week": 9,
+        "week": "9",
         "points": 6,
         "total": 38,
         "missed": false
       },
       {
-        "week": 10,
+        "week": "10",
         "points": 4,
         "total": 42,
         "missed": false
       },
       {
-        "week": 11,
+        "week": "11",
         "points": 6,
         "total": 48,
         "missed": false
       },
       {
-        "week": 12,
+        "week": "12.1",
         "points": 3,
         "total": 51,
         "missed": false
       },
       {
-        "week": 13,
+        "week": "12.2",
         "points": 2,
         "total": 53,
         "missed": false
@@ -817,79 +817,79 @@
     ],
     "Marc": [
       {
-        "week": 1,
+        "week": "1",
         "points": 1,
         "total": 1,
         "missed": false
       },
       {
-        "week": 2,
+        "week": "2",
         "points": 5,
         "total": 6,
         "missed": false
       },
       {
-        "week": 3,
+        "week": "3",
         "points": 4,
         "total": 10,
         "missed": false
       },
       {
-        "week": 4,
+        "week": "4",
         "points": 5,
         "total": 15,
         "missed": false
       },
       {
-        "week": 5,
+        "week": "5",
         "points": 2,
         "total": 17,
         "missed": false
       },
       {
-        "week": 6,
+        "week": "6",
         "points": 4,
         "total": 21,
         "missed": false
       },
       {
-        "week": 7,
+        "week": "7",
         "points": 3,
         "total": 24,
         "missed": false
       },
       {
-        "week": 8,
+        "week": "8",
         "points": 5,
         "total": 29,
         "missed": false
       },
       {
-        "week": 9,
+        "week": "9",
         "points": 5,
         "total": 34,
         "missed": false
       },
       {
-        "week": 10,
+        "week": "10",
         "points": 7,
         "total": 41,
         "missed": false
       },
       {
-        "week": 11,
+        "week": "11",
         "points": 5,
         "total": 46,
         "missed": false
       },
       {
-        "week": 12,
+        "week": "12.1",
         "points": 1,
         "total": 47,
         "missed": false
       },
       {
-        "week": 13,
+        "week": "12.2",
         "points": 7,
         "total": 54,
         "missed": false
@@ -897,79 +897,79 @@
     ],
     "Kranker": [
       {
-        "week": 1,
+        "week": "1",
         "points": 5,
         "total": 5,
         "missed": false
       },
       {
-        "week": 2,
+        "week": "2",
         "points": 4,
         "total": 9,
         "missed": false
       },
       {
-        "week": 3,
+        "week": "3",
         "points": 4,
         "total": 13,
         "missed": false
       },
       {
-        "week": 4,
+        "week": "4",
         "points": 3,
         "total": 16,
         "missed": false
       },
       {
-        "week": 5,
+        "week": "5",
         "points": 6,
         "total": 22,
         "missed": false
       },
       {
-        "week": 6,
+        "week": "6",
         "points": 0,
         "total": 22,
         "missed": true
       },
       {
-        "week": 7,
+        "week": "7",
         "points": 2,
         "total": 24,
         "missed": false
       },
       {
-        "week": 8,
+        "week": "8",
         "points": 2,
         "total": 26,
         "missed": false
       },
       {
-        "week": 9,
+        "week": "9",
         "points": 7,
         "total": 33,
         "missed": false
       },
       {
-        "week": 10,
+        "week": "10",
         "points": 6,
         "total": 39,
         "missed": false
       },
       {
-        "week": 11,
+        "week": "11",
         "points": 5,
         "total": 44,
         "missed": false
       },
       {
-        "week": 12,
+        "week": "12.1",
         "points": 3,
         "total": 47,
         "missed": false
       },
       {
-        "week": 13,
+        "week": "12.2",
         "points": 4,
         "total": 51,
         "missed": false
@@ -979,7 +979,7 @@
   "yardage": {
     "props": [
       {
-        "week": 1,
+        "week": "1",
         "players": "Gibbs",
         "statType": "rush+rec",
         "actual": 186,
@@ -987,7 +987,7 @@
         "winners": [ "Spencer" ]
       },
       {
-        "week": 2,
+        "week": "2",
         "players": "Henry",
         "statType": "rush+rec",
         "actual": 87,
@@ -995,7 +995,7 @@
         "winners": [ "Marc" ]
       },
       {
-        "week": 3,
+        "week": "3",
         "players": "K9",
         "statType": "rush+rec",
         "actual": 73,
@@ -1003,7 +1003,7 @@
         "winners": [ "Beast" ]
       },
       {
-        "week": 4,
+        "week": "4",
         "players": "Bowers",
         "statType": "rec yds",
         "actual": 86,
@@ -1011,7 +1011,7 @@
         "winners": [ "Beast" ]
       },
       {
-        "week": 5,
+        "week": "5",
         "players": "Bijan",
         "statType": "rush+rec",
         "actual": 118,
@@ -1019,7 +1019,7 @@
         "winners": [ "Jeff", "Zach" ]
       },
       {
-        "week": 6,
+        "week": "6",
         "players": "Warren",
         "statType": "rush+rec",
         "actual": 78,
@@ -1027,7 +1027,7 @@
         "winners": [ "Brandon" ]
       },
       {
-        "week": 7,
+        "week": "7",
         "players": "Puka",
         "statType": "rec yds",
         "actual": 68,
@@ -1035,7 +1035,7 @@
         "winners": [ "Tyler" ]
       },
       {
-        "week": 8,
+        "week": "8",
         "players": "Chase + Tee",
         "statType": "rush+rec",
         "actual": 296,
@@ -1043,7 +1043,7 @@
         "winners": [ "Spencer" ]
       },
       {
-        "week": 9,
+        "week": "9",
         "players": "Bucky",
         "statType": "rush+rec",
         "actual": 125,
@@ -1051,7 +1051,7 @@
         "winners": [ "Zach" ]
       },
       {
-        "week": 10,
+        "week": "10",
         "players": "McBride",
         "statType": "rec yds",
         "actual": 37,
@@ -1059,7 +1059,7 @@
         "winners": [ "Jeff" ]
       },
       {
-        "week": 11,
+        "week": "11",
         "players": "Cook",
         "statType": "rush+rec",
         "actual": 92,
@@ -1067,7 +1067,7 @@
         "winners": [ "Marc", "Snow" ]
       },
       {
-        "week": 12,
+        "week": "12.1",
         "players": "Mahomes",
         "statType": "pass yds",
         "actual": 174,
@@ -1078,590 +1078,590 @@
     "guesses": {
       "Spencer": [
         {
-          "week": 1,
+          "week": "1",
           "yards": 169
         },
         {
-          "week": 2,
+          "week": "2",
           "yards": 169
         },
         {
-          "week": 3,
+          "week": "3",
           "yards": 275
         },
         {
-          "week": 4,
+          "week": "4",
           "yards": 99
         },
         {
-          "week": 5,
+          "week": "5",
           "yards": 121
         },
         {
-          "week": 6,
+          "week": "6",
           "yards": 151
         },
         {
-          "week": 7,
+          "week": "7",
           "yards": 147
         },
         {
-          "week": 8,
+          "week": "8",
           "yards": 222
         },
         {
-          "week": 9,
+          "week": "9",
           "yards": 69
         },
         {
-          "week": 10,
+          "week": "10",
           "yards": 87
         },
         {
-          "week": 11,
+          "week": "11",
           "yards": 111
         },
         {
-          "week": 12,
+          "week": "12.1",
           "yards": 212
         }
       ],
       "Brandon": [
         {
-          "week": 1,
+          "week": "1",
           "yards": 147
         },
         {
-          "week": 2,
+          "week": "2",
           "yards": 118
         },
         {
-          "week": 3,
+          "week": "3",
           "yards": 132
         },
         {
-          "week": 4,
+          "week": "4",
           "yards": 57
         },
         {
-          "week": 5,
+          "week": "5",
           "yards": 134
         },
         {
-          "week": 6,
+          "week": "6",
           "yards": 78
         },
         {
-          "week": 7,
+          "week": "7",
           "yards": 112
         },
         {
-          "week": 8,
+          "week": "8",
           "yards": 187
         },
         {
-          "week": 9,
+          "week": "9",
           "yards": 146
         },
         {
-          "week": 10,
+          "week": "10",
           "yards": 87
         },
         {
-          "week": 11,
+          "week": "11",
           "yards": 154
         },
         {
-          "week": 12,
+          "week": "12.1",
           "yards": 246
         }
       ],
       "Gools": [
         {
-          "week": 1,
+          "week": "1",
           "yards": 99
         },
         {
-          "week": 2,
+          "week": "2",
           "yards": 135
         },
         {
-          "week": 3,
+          "week": "3",
           "yards": 149
         },
         {
-          "week": 4,
+          "week": "4",
           "yards": 74
         },
         {
-          "week": 5,
+          "week": "5",
           "yards": 131
         },
         {
-          "week": 6,
+          "week": "6",
           "yards": 115
         },
         {
-          "week": 7,
+          "week": "7",
           "yards": 101
         },
         {
-          "week": 8,
+          "week": "8",
           "yards": 125
         },
         {
-          "week": 9,
+          "week": "9",
           "yards": 77
         },
         {
-          "week": 10,
+          "week": "10",
           "yards": 101
         },
         {
-          "week": 11,
+          "week": "11",
           "yards": 141
         },
         {
-          "week": 12,
+          "week": "12.1",
           "yards": 181
         }
       ],
       "Bailey": [
         {
-          "week": 1,
+          "week": "1",
           "yards": 120
         },
         {
-          "week": 2,
+          "week": "2",
           "yards": 110
         },
         {
-          "week": 3,
+          "week": "3",
           "yards": 105
         },
         {
-          "week": 4,
+          "week": "4",
           "yards": 74
         },
         {
-          "week": 5,
+          "week": "5",
           "yards": 115
         },
         {
-          "week": 6,
+          "week": "6",
           "yards": 70
         },
         {
-          "week": 7,
+          "week": "7",
           "yards": 110
         },
         {
-          "week": 8,
+          "week": "8",
           "yards": 140
         },
         {
-          "week": 9,
+          "week": "9",
           "yards": 86
         },
         {
-          "week": 10,
+          "week": "10",
           "yards": 84
         },
         {
-          "week": 11,
+          "week": "11",
           "yards": 111
         },
         {
-          "week": 12,
+          "week": "12.1",
           "yards": 248
         }
       ],
       "Jeff": [
         {
-          "week": 1,
+          "week": "1",
           "yards": 125
         },
         {
-          "week": 2,
+          "week": "2",
           "yards": 100
         },
         {
-          "week": 3,
+          "week": "3",
           "yards": 125
         },
         {
-          "week": 4,
+          "week": "4",
           "yards": null,
           "isInfinite": true
         },
         {
-          "week": 5,
+          "week": "5",
           "yards": 120
         },
         {
-          "week": 6,
+          "week": "6",
           "yards": 60
         },
         {
-          "week": 7,
+          "week": "7",
           "yards": 82
         },
         {
-          "week": 8,
+          "week": "8",
           "yards": 150
         },
         {
-          "week": 9,
+          "week": "9",
           "yards": 50
         },
         {
-          "week": 10,
+          "week": "10",
           "yards": 46
         },
         {
-          "week": 11,
+          "week": "11",
           "yards": 200
         },
         {
-          "week": 12,
+          "week": "12.1",
           "yards": 325
         }
       ],
       "Tyler": [
         {
-          "week": 1,
+          "week": "1",
           "yards": 114
         },
         {
-          "week": 2,
+          "week": "2",
           "yards": 112
         },
         {
-          "week": 3,
+          "week": "3",
           "yards": 121
         },
         {
-          "week": 4,
+          "week": "4",
           "yards": 69
         },
         {
-          "week": 5,
+          "week": "5",
           "yards": 153
         },
         {
-          "week": 6,
+          "week": "6",
           "yards": 43
         },
         {
-          "week": 7,
+          "week": "7",
           "yards": 69
         },
         {
-          "week": 8,
+          "week": "8",
           "yards": 204
         },
         {
-          "week": 9,
+          "week": "9",
           "yards": 78
         },
         {
-          "week": 10,
+          "week": "10",
           "yards": 57
         },
         {
-          "week": 11,
+          "week": "11",
           "yards": 72
         },
         {
-          "week": 12,
+          "week": "12.1",
           "yards": 268
         }
       ],
       "Beast": [
         {
-          "week": 1,
+          "week": "1",
           "yards": 117
         },
         {
-          "week": 2,
+          "week": "2",
           "yards": 129
         },
         {
-          "week": 3,
+          "week": "3",
           "yards": 77
         },
         {
-          "week": 4,
+          "week": "4",
           "yards": 86
         },
         {
-          "week": 5,
+          "week": "5",
           "yards": 123
         },
         {
-          "week": 6,
+          "week": "6",
           "yards": 91
         },
         {
-          "week": 7,
+          "week": "7",
           "yards": 74
         },
         {
-          "week": 8,
+          "week": "8",
           "yards": 165
         },
         {
-          "week": 9,
+          "week": "9",
           "yards": 92
         },
         {
-          "week": 10,
+          "week": "10",
           "yards": 77
         },
         {
-          "week": 11,
+          "week": "11",
           "yards": 111
         },
         {
-          "week": 12,
+          "week": "12.1",
           "yards": 301
         }
       ],
       "Dan": [
         {
-          "week": 1,
+          "week": "1",
           "yards": 121
         },
         {
-          "week": 2,
+          "week": "2",
           "yards": 98
         },
         {
-          "week": 3,
+          "week": "3",
           "yards": 145
         },
         {
-          "week": 4,
+          "week": "4",
           "yards": 75
         },
         {
-          "week": 5,
+          "week": "5",
           "yards": 128
         },
         {
-          "week": 6,
+          "week": "6",
           "yards": 48
         },
         {
-          "week": 7,
+          "week": "7",
           "yards": 112
         },
         {
-          "week": 8,
+          "week": "8",
           "yards": 166
         },
         {
-          "week": 9,
+          "week": "9",
           "yards": 99
         },
         {
-          "week": 10,
+          "week": "10",
           "yards": 76
         },
         {
-          "week": 11,
+          "week": "11",
           "yards": 111
         },
         {
-          "week": 12,
+          "week": "12.1",
           "yards": 289
         }
       ],
       "Zach": [
         {
-          "week": 1,
+          "week": "1",
           "yards": 130
         },
         {
-          "week": 2,
+          "week": "2",
           "yards": 85
         },
         {
-          "week": 3,
+          "week": "3",
           "yards": 100
         },
         {
-          "week": 4,
+          "week": "4",
           "yards": 85
         },
         {
-          "week": 5,
+          "week": "5",
           "yards": 120
         },
         {
-          "week": 6,
+          "week": "6",
           "yards": 75
         },
         {
-          "week": 7,
+          "week": "7",
           "yards": 115
         },
         {
-          "week": 8,
+          "week": "8",
           "yards": 200
         },
         {
-          "week": 9,
+          "week": "9",
           "yards": 115
         },
         {
-          "week": 10,
+          "week": "10",
           "yards": 85
         },
         {
-          "week": 11,
+          "week": "11",
           "yards": 135
         },
         {
-          "week": 12,
+          "week": "12.1",
           "yards": 234
         }
       ],
       "Snow": [
         {
-          "week": 1,
+          "week": "1",
           "yards": 121
         },
         {
-          "week": 2,
+          "week": "2",
           "yards": 97
         },
         {
-          "week": 3,
+          "week": "3",
           "yards": 124
         },
         {
-          "week": 4,
+          "week": "4",
           "yards": 88
         },
         {
-          "week": 5,
+          "week": "5",
           "yards": 134
         },
         {
-          "week": 6,
+          "week": "6",
           "yards": 84
         },
         {
-          "week": 7,
+          "week": "7",
           "yards": 161
         },
         {
-          "week": 8,
+          "week": "8",
           "yards": 199
         },
         {
-          "week": 9,
+          "week": "9",
           "yards": 77
         },
         {
-          "week": 10,
+          "week": "10",
           "yards": 86
         },
         {
-          "week": 11,
+          "week": "11",
           "yards": 91
         },
         {
-          "week": 12,
+          "week": "12.1",
           "yards": 328
         }
       ],
       "Marc": [
         {
-          "week": 1,
+          "week": "1",
           "yards": 116
         },
         {
-          "week": 2,
+          "week": "2",
           "yards": 86
         },
         {
-          "week": 3,
+          "week": "3",
           "yards": 132
         },
         {
-          "week": 4,
+          "week": "4",
           "yards": 87
         },
         {
-          "week": 5,
+          "week": "5",
           "yards": 111
         },
         {
-          "week": 6,
+          "week": "6",
           "yards": 87
         },
         {
-          "week": 7,
+          "week": "7",
           "yards": 0
         },
         {
-          "week": 8,
+          "week": "8",
           "yards": 131
         },
         {
-          "week": 9,
+          "week": "9",
           "yards": 87
         },
         {
-          "week": 10,
+          "week": "10",
           "yards": 87
         },
         {
-          "week": 11,
+          "week": "11",
           "yards": 93
         },
         {
-          "week": 12,
+          "week": "12.1",
           "yards": 327
         }
       ],
       "Kranker": [
         {
-          "week": 1,
+          "week": "1",
           "yards": 150
         },
         {
-          "week": 2,
+          "week": "2",
           "yards": 120
         },
         {
-          "week": 3,
+          "week": "3",
           "yards": 125
         },
         {
-          "week": 4,
+          "week": "4",
           "yards": 65
         },
         {
-          "week": 5,
+          "week": "5",
           "yards": 160
         },
         {
-          "week": 9,
+          "week": "9",
           "yards": 85
         },
         {
-          "week": 10,
+          "week": "10",
           "yards": 65
         },
         {
-          "week": 11,
+          "week": "11",
           "yards": 155
         },
         {
-          "week": 12,
+          "week": "12.1",
           "yards": 267
         }
       ]

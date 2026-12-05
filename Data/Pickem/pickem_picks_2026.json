@@ -1,7 +1,7 @@
 {
   "Bailey": [
     {
-      "week": 1,
+      "week": "1",
       "keyPick": "DAL @ NYG",
       "yardagePick": 120,
       "parlayPick": "Gibbs",
@@ -21,7 +21,7 @@
       }
     },
     {
-      "week": 2,
+      "week": "2",
       "keyPick": "WAS @ DAL",
       "yardagePick": 110,
       "parlayPick": "Puka",
@@ -39,7 +39,7 @@
       }
     },
     {
-      "week": 3,
+      "week": "3",
       "keyPick": "LAC @ BUF",
       "yardagePick": 105,
       "parlayPick": "Amon ra",
@@ -57,7 +57,7 @@
       }
     },
     {
-      "week": 4,
+      "week": "4",
       "keyPick": "DET @ CAR",
       "yardagePick": 74,
       "parlayPick": "K9",
@@ -75,7 +75,7 @@
       }
     },
     {
-      "week": 5,
+      "week": "5",
       "keyPick": "BUF @ LAR",
       "yardagePick": 115,
       "parlayPick": "Josh Allen",
@@ -93,7 +93,7 @@
       }
     },
     {
-      "week": 6,
+      "week": "6",
       "keyPick": "DAL @ GB",
       "yardagePick": 70,
       "parlayPick": "CD",
@@ -111,7 +111,7 @@
       }
     },
     {
-      "week": 7,
+      "week": "7",
       "keyPick": "DEN @ ARI",
       "yardagePick": 110,
       "parlayPick": "Judkins",
@@ -129,7 +129,7 @@
       }
     },
     {
-      "week": 8,
+      "week": "8",
       "keyPick": "BAL @ BUF",
       "yardagePick": 140,
       "parlayPick": "Henry",
@@ -147,7 +147,7 @@
       }
     },
     {
-      "week": 9,
+      "week": "9",
       "keyPick": "LAR @ WAS",
       "yardagePick": 86,
       "parlayPick": "London",
@@ -165,7 +165,7 @@
       }
     },
     {
-      "week": 10,
+      "week": "10",
       "keyPick": "MIN @ GB",
       "yardagePick": 84,
       "parlayPick": "Jetta",
@@ -183,7 +183,7 @@
       }
     },
     {
-      "week": 11,
+      "week": "11",
       "keyPick": "MIN v SF",
       "yardagePick": 111,
       "parlayPick": "CMC",
@@ -201,7 +201,7 @@
       }
     },
     {
-      "week": 12,
+      "week": "12.1",
       "keyPick": "CHI @ DET",
       "yardagePick": 248,
       "parlayPick": "Josh Allen",
@@ -216,7 +216,7 @@
       }
     },
     {
-      "week": 13,
+      "week": "12.2",
       "keyPick": "ATL @ MIN",
       "yardagePick": 313,
       "parlayPick": "Skat",
@@ -236,7 +236,7 @@
   ],
   "Beast": [
     {
-      "week": 1,
+      "week": "1",
       "keyPick": "SF v LAR",
       "yardagePick": 117,
       "parlayPick": "Henry",
@@ -256,7 +256,7 @@
       }
     },
     {
-      "week": 2,
+      "week": "2",
       "keyPick": "WAS @ DAL",
       "yardagePick": 129,
       "parlayPick": "Olave",
@@ -274,7 +274,7 @@
       }
     },
     {
-      "week": 3,
+      "week": "3",
       "keyPick": "PHI @ CHI",
       "yardagePick": 77,
       "parlayPick": "Chase Brown",
@@ -292,7 +292,7 @@
       }
     },
     {
-      "week": 4,
+      "week": "4",
       "keyPick": "DET @ CAR",
       "yardagePick": 86,
       "parlayPick": "Chase Brown",
@@ -310,7 +310,7 @@
       }
     },
     {
-      "week": 5,
+      "week": "5",
       "keyPick": "BUF @ LAR",
       "yardagePick": 123,
       "parlayPick": "Gesicki",
@@ -328,7 +328,7 @@
       }
     },
     {
-      "week": 6,
+      "week": "6",
       "keyPick": "NO @ NYG",
       "yardagePick": 91,
       "parlayPick": "Carnell Tate",
@@ -346,7 +346,7 @@
       }
     },
     {
-      "week": 7,
+      "week": "7",
       "keyPick": "KC @ SEA",
       "yardagePick": 74,
       "parlayPick": "Perine",
@@ -364,7 +364,7 @@
       }
     },
     {
-      "week": 8,
+      "week": "8",
       "keyPick": "CHI @ SEA",
       "yardagePick": 165,
       "parlayPick": "Jeanty",
@@ -382,7 +382,7 @@
       }
     },
     {
-      "week": 9,
+      "week": "9",
       "keyPick": "Minshew @ Lock",
       "yardagePick": 92,
       "parlayPick": "Ladd",
@@ -400,7 +400,7 @@
       }
     },
     {
-      "week": 10,
+      "week": "10",
       "keyPick": "MIA @ IND",
       "yardagePick": 77,
       "parlayPick": "Chase Brown",
@@ -418,7 +418,7 @@
       }
     },
     {
-      "week": 11,
+      "week": "11",
       "keyPick": "CIN @ WAS",
       "yardagePick": 111,
       "parlayPick": "Kelce",
@@ -436,7 +436,7 @@
       }
     },
     {
-      "week": 12,
+      "week": "12.1",
       "keyPick": "DEN @ PIT",
       "yardagePick": 301,
       "parlayPick": "Gesicki",
@@ -451,7 +451,7 @@
       }
     },
     {
-      "week": 13,
+      "week": "12.2",
       "keyPick": "CAR @ TB",
       "yardagePick": 300,
       "parlayPick": "Kittle",
@@ -471,7 +471,7 @@
   ],
   "Brandon": [
     {
-      "week": 1,
+      "week": "1",
       "keyPick": "BUF @ HOU",
       "yardagePick": 147,
       "parlayPick": "CD",
@@ -491,7 +491,7 @@
       }
     },
     {
-      "week": 2,
+      "week": "2",
       "keyPick": "NYG @ LAR",
       "yardagePick": 118,
       "parlayPick": "J Chase",
@@ -509,7 +509,7 @@
       }
     },
     {
-      "week": 3,
+      "week": "3",
       "keyPick": "NYJ @ DET",
       "yardagePick": 132,
       "parlayPick": "Hubbard",
@@ -527,7 +527,7 @@
       }
     },
     {
-      "week": 4,
+      "week": "4",
       "keyPick": "DET @ CAR",
       "yardagePick": 57,
       "parlayPick": "Ladd",
@@ -545,7 +545,7 @@
       }
     },
     {
-      "week": 5,
+      "week": "5",
       "keyPick": "LV @ NE",
       "yardagePick": 134,
       "parlayPick": "Treveon",
@@ -563,7 +563,7 @@
       }
     },
     {
-      "week": 6,
+      "week": "6",
       "keyPick": "TEN @ IND",
       "yardagePick": 78,
       "parlayPick": "Rhamondre",
@@ -581,7 +581,7 @@
       }
     },
     {
-      "week": 7,
+      "week": "7",
       "keyPick": "SF @ ATL",
       "yardagePick": 112,
       "parlayPick": "CeeDee",
@@ -599,7 +599,7 @@
       }
     },
     {
-      "week": 8,
+      "week": "8",
       "keyPick": "KC @ DEN",
       "yardagePick": 187,
       "parlayPick": "McBride",
@@ -617,7 +617,7 @@
       }
     },
     {
-      "week": 9,
+      "week": "9",
       "keyPick": "DEN @ CAR",
       "yardagePick": 146,
       "parlayPick": "CeeDee",
@@ -635,7 +635,7 @@
       }
     },
     {
-      "week": 10,
+      "week": "10",
       "keyPick": "LAC @ BAL",
       "yardagePick": 87,
       "parlayPick": "Judkins",
@@ -653,7 +653,7 @@
       }
     },
     {
-      "week": 11,
+      "week": "11",
       "keyPick": "BAL @ CAR",
       "yardagePick": 154,
       "parlayPick": "Javonte williams",
@@ -671,7 +671,7 @@
       }
     },
     {
-      "week": 12,
+      "week": "12.1",
       "keyPick": "DEN @ PIT",
       "yardagePick": 246,
       "parlayPick": "Rashee",
@@ -686,7 +686,7 @@
       }
     },
     {
-      "week": 13,
+      "week": "12.2",
       "keyPick": "CAR @ TB",
       "yardagePick": 246,
       "parlayPick": "Judkins",
@@ -706,7 +706,7 @@
   ],
   "Dan": [
     {
-      "week": 1,
+      "week": "1",
       "keyPick": "TB @ CIN",
       "yardagePick": 121,
       "parlayPick": "Pollard",
@@ -726,7 +726,7 @@
       }
     },
     {
-      "week": 2,
+      "week": "2",
       "keyPick": "MIN @ CHI",
       "yardagePick": 98,
       "parlayPick": "JSN",
@@ -744,7 +744,7 @@
       }
     },
     {
-      "week": 3,
+      "week": "3",
       "keyPick": "MIN @ TB",
       "yardagePick": 145,
       "parlayPick": "Running JSN back",
@@ -762,7 +762,7 @@
       }
     },
     {
-      "week": 4,
+      "week": "4",
       "keyPick": "DAL @ HOU",
       "yardagePick": 75,
       "parlayPick": "Aaron Jones",
@@ -780,7 +780,7 @@
       }
     },
     {
-      "week": 5,
+      "week": "5",
       "keyPick": "PHI v JAX",
       "yardagePick": 128,
       "parlayPick": "Juwan Johnson",
@@ -798,7 +798,7 @@
       }
     },
     {
-      "week": 6,
+      "week": "6",
       "keyPick": "CHI @ ATL",
       "yardagePick": 48,
       "parlayPick": "Higbee",
@@ -816,7 +816,7 @@
       }
     },
     {
-      "week": 7,
+      "week": "7",
       "keyPick": "GB @ DET",
       "yardagePick": 112,
       "parlayPick": "Tre Tucker",
@@ -834,7 +834,7 @@
       }
     },
     {
-      "week": 8,
+      "week": "8",
       "keyPick": "ARI @ DAL",
       "yardagePick": 166,
       "parlayPick": "Gesicki",
@@ -852,7 +852,7 @@
       }
     },
     {
-      "week": 9,
+      "week": "9",
       "keyPick": "DET @ MIA",
       "yardagePick": 99,
       "parlayPick": "Woody Marks",
@@ -870,7 +870,7 @@
       }
     },
     {
-      "week": 10,
+      "week": "10",
       "keyPick": "NE v DET",
       "yardagePick": 76,
       "parlayPick": "Pollard",
@@ -888,7 +888,7 @@
       }
     },
     {
-      "week": 11,
+      "week": "11",
       "keyPick": "PIT @ PHI",
       "yardagePick": 111,
       "parlayPick": "Josh Allen",
@@ -906,7 +906,7 @@
       }
     },
     {
-      "week": 12,
+      "week": "12.1",
       "keyPick": "DEN @ PIT",
       "yardagePick": 289,
       "parlayPick": "Josh Allen",
@@ -921,7 +921,7 @@
       }
     },
     {
-      "week": 13,
+      "week": "12.2",
       "keyPick": "SEA @ SF",
       "yardagePick": 215,
       "parlayPick": "JSN",
@@ -941,7 +941,7 @@
   ],
   "Gools": [
     {
-      "week": 1,
+      "week": "1",
       "keyPick": "BUF @ HOU",
       "yardagePick": 99,
       "parlayPick": "Henry",
@@ -961,7 +961,7 @@
       }
     },
     {
-      "week": 2,
+      "week": "2",
       "keyPick": "CAR @ ATL",
       "yardagePick": 135,
       "parlayPick": "Cook",
@@ -979,7 +979,7 @@
       }
     },
     {
-      "week": 3,
+      "week": "3",
       "keyPick": "LV @ NO",
       "yardagePick": 149,
       "parlayPick": "Chubbard Huba",
@@ -997,7 +997,7 @@
       }
     },
     {
-      "week": 4,
+      "week": "4",
       "keyPick": "NYJ @ CHI",
       "yardagePick": 74,
       "parlayPick": "alvin kamara",
@@ -1015,7 +1015,7 @@
       }
     },
     {
-      "week": 5,
+      "week": "5",
       "keyPick": "MIN @ NO",
       "yardagePick": 131,
       "parlayPick": "Luther Burden",
@@ -1033,7 +1033,7 @@
       }
     },
     {
-      "week": 6,
+      "week": "6",
       "keyPick": "CAR @ PHI",
       "yardagePick": 115,
       "parlayPick": "Kelce",
@@ -1051,7 +1051,7 @@
       }
     },
     {
-      "week": 7,
+      "week": "7",
       "keyPick": "CLE @ TEN",
       "yardagePick": 101,
       "parlayPick": "josh jacobs",
@@ -1069,7 +1069,7 @@
       }
     },
     {
-      "week": 8,
+      "week": "8",
       "keyPick": "BAL @ BUF",
       "yardagePick": 125,
       "parlayPick": "Raashaad White",
@@ -1087,7 +1087,7 @@
       }
     },
     {
-      "week": 9,
+      "week": "9",
       "keyPick": "GB @ NE",
       "yardagePick": 77,
       "parlayPick": "QJud",
@@ -1105,7 +1105,7 @@
       }
     },
     {
-      "week": 10,
+      "week": "10",
       "keyPick": "SF @ DAL",
       "yardagePick": 101,
       "parlayPick": "Trey",
@@ -1123,7 +1123,7 @@
       }
     },
     {
-      "week": 11,
+      "week": "11",
       "keyPick": "BAL @ CAR",
       "yardagePick": 141,
       "parlayPick": "Mike Gesickwitit",
@@ -1141,7 +1141,7 @@
       }
     },
     {
-      "week": 12,
+      "week": "12.1",
       "keyPick": "DEN @ PIT",
       "yardagePick": 181,
       "parlayPick": "CeeDee",
@@ -1156,7 +1156,7 @@
       }
     },
     {
-      "week": 13,
+      "week": "12.2",
       "keyPick": "NE @ LAC",
       "yardagePick": 299,
       "parlayPick": "Travis Etienne Jr.",
@@ -1176,7 +1176,7 @@
   ],
   "Jeff": [
     {
-      "week": 1,
+      "week": "1",
       "keyPick": "GB @ MIN",
       "yardagePick": 125,
       "parlayPick": "Hampton",
@@ -1196,7 +1196,7 @@
       }
     },
     {
-      "week": 2,
+      "week": "2",
       "keyPick": null,
       "yardagePick": 100,
       "parlayPick": "Jefferson",
@@ -1214,7 +1214,7 @@
       }
     },
     {
-      "week": 3,
+      "week": "3",
       "keyPick": "LAR @ DEN",
       "yardagePick": 125,
       "parlayPick": "Javonte",
@@ -1232,7 +1232,7 @@
       }
     },
     {
-      "week": 4,
+      "week": "4",
       "keyPick": "JAX @ CIN",
       "yardagePick": null,
       "parlayPick": "ASB",
@@ -1250,7 +1250,7 @@
       }
     },
     {
-      "week": 5,
+      "week": "5",
       "keyPick": "BUF @ LAR",
       "yardagePick": 120,
       "parlayPick": "Swift",
@@ -1268,7 +1268,7 @@
       }
     },
     {
-      "week": 6,
+      "week": "6",
       "keyPick": "CHI @ ATL",
       "yardagePick": 60,
       "parlayPick": "Kyren",
@@ -1286,7 +1286,7 @@
       }
     },
     {
-      "week": 7,
+      "week": "7",
       "keyPick": "GB @ DET",
       "yardagePick": 82,
       "parlayPick": "Marv Harrison",
@@ -1304,7 +1304,7 @@
       }
     },
     {
-      "week": 8,
+      "week": "8",
       "keyPick": "BAL @ BUF",
       "yardagePick": 150,
       "parlayPick": "PWash",
@@ -1322,7 +1322,7 @@
       }
     },
     {
-      "week": 9,
+      "week": "9",
       "keyPick": "DET @ MIA",
       "yardagePick": 50,
       "parlayPick": "Taylor",
@@ -1340,7 +1340,7 @@
       }
     },
     {
-      "week": 10,
+      "week": "10",
       "keyPick": "NE v DET",
       "yardagePick": 46,
       "parlayPick": "Warren",
@@ -1358,7 +1358,7 @@
       }
     },
     {
-      "week": 11,
+      "week": "11",
       "keyPick": "MIN v SF",
       "yardagePick": 200,
       "parlayPick": "Swift",
@@ -1376,7 +1376,7 @@
       }
     },
     {
-      "week": 12,
+      "week": "12.1",
       "keyPick": "KC @ BUF",
       "yardagePick": 325,
       "parlayPick": "ASB",
@@ -1391,7 +1391,7 @@
       }
     },
     {
-      "week": 13,
+      "week": "12.2",
       "keyPick": "SEA @ SF",
       "yardagePick": 225,
       "parlayPick": "Nico",
@@ -1411,7 +1411,7 @@
   ],
   "Kranker": [
     {
-      "week": 1,
+      "week": "1",
       "keyPick": "GB @ MIN",
       "yardagePick": 150,
       "parlayPick": "Dowdle",
@@ -1431,7 +1431,7 @@
       }
     },
     {
-      "week": 2,
+      "week": "2",
       "keyPick": "CAR @ ATL",
       "yardagePick": 120,
       "parlayPick": "Omarion",
@@ -1449,7 +1449,7 @@
       }
     },
     {
-      "week": 3,
+      "week": "3",
       "keyPick": "NYJ @ DET",
       "yardagePick": 125,
       "parlayPick": "King Henry",
@@ -1467,7 +1467,7 @@
       }
     },
     {
-      "week": 4,
+      "week": "4",
       "keyPick": "KC @ LV",
       "yardagePick": 65,
       "parlayPick": "A A Ron Jones SR",
@@ -1485,7 +1485,7 @@
       }
     },
     {
-      "week": 5,
+      "week": "5",
       "keyPick": "SF @ SEA",
       "yardagePick": 160,
       "parlayPick": "Judkins",
@@ -1503,7 +1503,7 @@
       }
     },
     {
-      "week": 9,
+      "week": "9",
       "keyPick": "DEN @ CAR",
       "yardagePick": 85,
       "parlayPick": "Fuck it Ollie Gordon",
@@ -1521,7 +1521,7 @@
       }
     },
     {
-      "week": 10,
+      "week": "10",
       "keyPick": "NE v DET",
       "yardagePick": 65,
       "parlayPick": "THE Blake corum",
@@ -1539,7 +1539,7 @@
       }
     },
     {
-      "week": 11,
+      "week": "11",
       "keyPick": "CIN @ WAS",
       "yardagePick": 155,
       "parlayPick": "Javonte Williams",
@@ -1557,7 +1557,7 @@
       }
     },
     {
-      "week": 12,
+      "week": "12.1",
       "keyPick": "GB @ LAR",
       "yardagePick": 267,
       "parlayPick": "Corum",
@@ -1572,7 +1572,7 @@
       }
     },
     {
-      "week": 13,
+      "week": "12.2",
       "keyPick": "ATL @ MIN",
       "yardagePick": 258,
       "parlayPick": "Bucky",
@@ -1592,7 +1592,7 @@
   ],
   "Marc": [
     {
-      "week": 1,
+      "week": "1",
       "keyPick": "NO @ DET",
       "yardagePick": 116,
       "parlayPick": "Amon ra",
@@ -1612,7 +1612,7 @@
       }
     },
     {
-      "week": 2,
+      "week": "2",
       "keyPick": "MIN @ CHI",
       "yardagePick": 86,
       "parlayPick": "Jamo",
@@ -1630,7 +1630,7 @@
       }
     },
     {
-      "week": 3,
+      "week": "3",
       "keyPick": "PHI @ CHI",
       "yardagePick": 132,
       "parlayPick": "Amon ra",
@@ -1648,7 +1648,7 @@
       }
     },
     {
-      "week": 4,
+      "week": "4",
       "keyPick": "JAX @ CIN",
       "yardagePick": 87,
       "parlayPick": "Bowers",
@@ -1666,7 +1666,7 @@
       }
     },
     {
-      "week": 5,
+      "week": "5",
       "keyPick": "MIN @ NO",
       "yardagePick": 111,
       "parlayPick": "Marvin Harrison",
@@ -1684,7 +1684,7 @@
       }
     },
     {
-      "week": 6,
+      "week": "6",
       "keyPick": "DAL @ GB",
       "yardagePick": 87,
       "parlayPick": "Marv",
@@ -1702,7 +1702,7 @@
       }
     },
     {
-      "week": 7,
+      "week": "7",
       "keyPick": "KC @ SEA",
       "yardagePick": 0,
       "parlayPick": "Bijan",
@@ -1720,7 +1720,7 @@
       }
     },
     {
-      "week": 8,
+      "week": "8",
       "keyPick": "ATL @ TB",
       "yardagePick": 131,
       "parlayPick": "Pitts",
@@ -1738,7 +1738,7 @@
       }
     },
     {
-      "week": 9,
+      "week": "9",
       "keyPick": "DET @ MIA",
       "yardagePick": 87,
       "parlayPick": "Jeanty",
@@ -1756,7 +1756,7 @@
       }
     },
     {
-      "week": 10,
+      "week": "10",
       "keyPick": "SF @ DAL",
       "yardagePick": 87,
       "parlayPick": "Amon ra",
@@ -1774,7 +1774,7 @@
       }
     },
     {
-      "week": 11,
+      "week": "11",
       "keyPick": "TB @ DET",
       "yardagePick": 93,
       "parlayPick": "Josh allen",
@@ -1792,7 +1792,7 @@
       }
     },
     {
-      "week": 12,
+      "week": "12.1",
       "keyPick": "CHI @ DET",
       "yardagePick": 327,
       "parlayPick": "Jonah coleman",
@@ -1807,7 +1807,7 @@
       }
     },
     {
-      "week": 13,
+      "week": "12.2",
       "keyPick": "ATL @ MIN",
       "yardagePick": 245,
       "parlayPick": "Jettas",
@@ -1827,7 +1827,7 @@
   ],
   "Snow": [
     {
-      "week": 1,
+      "week": "1",
       "keyPick": "DAL @ NYG",
       "yardagePick": 121,
       "parlayPick": "Ladd",
@@ -1847,7 +1847,7 @@
       }
     },
     {
-      "week": 2,
+      "week": "2",
       "keyPick": "JAX @ DEN",
       "yardagePick": 97,
       "parlayPick": "CMC",
@@ -1865,7 +1865,7 @@
       }
     },
     {
-      "week": 3,
+      "week": "3",
       "keyPick": "LV @ NO",
       "yardagePick": 124,
       "parlayPick": "Chuba",
@@ -1883,7 +1883,7 @@
       }
     },
     {
-      "week": 4,
+      "week": "4",
       "keyPick": "DEN @ SF",
       "yardagePick": 88,
       "parlayPick": "The good J Love",
@@ -1901,7 +1901,7 @@
       }
     },
     {
-      "week": 5,
+      "week": "5",
       "keyPick": "IND @ PIT",
       "yardagePick": 134,
       "parlayPick": "J Warren",
@@ -1919,7 +1919,7 @@
       }
     },
     {
-      "week": 6,
+      "week": "6",
       "keyPick": "TEN @ IND",
       "yardagePick": 84,
       "parlayPick": "London",
@@ -1937,7 +1937,7 @@
       }
     },
     {
-      "week": 7,
+      "week": "7",
       "keyPick": "LAR @ LV",
       "yardagePick": 161,
       "parlayPick": "Nico",
@@ -1955,7 +1955,7 @@
       }
     },
     {
-      "week": 8,
+      "week": "8",
       "keyPick": "ATL @ TB",
       "yardagePick": 199,
       "parlayPick": "Garrett Wilson",
@@ -1973,7 +1973,7 @@
       }
     },
     {
-      "week": 9,
+      "week": "9",
       "keyPick": "NYG @ Milton",
       "yardagePick": 77,
       "parlayPick": "J. Cole",
@@ -1991,7 +1991,7 @@
       }
     },
     {
-      "week": 10,
+      "week": "10",
       "keyPick": "SF @ DAL",
       "yardagePick": 86,
       "parlayPick": "Chase Brown",
@@ -2009,7 +2009,7 @@
       }
     },
     {
-      "week": 11,
+      "week": "11",
       "keyPick": "BAL @ CAR",
       "yardagePick": 91,
       "parlayPick": "Loveland",
@@ -2027,7 +2027,7 @@
       }
     },
     {
-      "week": 12,
+      "week": "12.1",
       "keyPick": "DEN @ PIT",
       "yardagePick": 328,
       "parlayPick": "Emmett",
@@ -2042,7 +2042,7 @@
       }
     },
     {
-      "week": 13,
+      "week": "12.2",
       "keyPick": "NE @ LAC",
       "yardagePick": 259,
       "parlayPick": "CHIG",
@@ -2062,7 +2062,7 @@
   ],
   "Spencer": [
     {
-      "week": 1,
+      "week": "1",
       "keyPick": "BUF @ HOU",
       "yardagePick": 169,
       "parlayPick": "Bijan",
@@ -2082,7 +2082,7 @@
       }
     },
     {
-      "week": 2,
+      "week": "2",
       "keyPick": "DET @ BUF",
       "yardagePick": 169,
       "parlayPick": "Croskey-Merritt",
@@ -2100,7 +2100,7 @@
       }
     },
     {
-      "week": 3,
+      "week": "3",
       "keyPick": "NYJ @ DET",
       "yardagePick": 275,
       "parlayPick": "Cook",
@@ -2118,7 +2118,7 @@
       }
     },
     {
-      "week": 4,
+      "week": "4",
       "keyPick": "NYJ @ CHI",
       "yardagePick": 99,
       "parlayPick": "Monangai",
@@ -2136,7 +2136,7 @@
       }
     },
     {
-      "week": 5,
+      "week": "5",
       "keyPick": "MIN @ NO",
       "yardagePick": 121,
       "parlayPick": "McBride",
@@ -2154,7 +2154,7 @@
       }
     },
     {
-      "week": 6,
+      "week": "6",
       "keyPick": "CAR @ PHI",
       "yardagePick": 151,
       "parlayPick": "Christian Watson",
@@ -2172,7 +2172,7 @@
       }
     },
     {
-      "week": 7,
+      "week": "7",
       "keyPick": "GB @ DET",
       "yardagePick": 147,
       "parlayPick": "Corum",
@@ -2190,7 +2190,7 @@
       }
     },
     {
-      "week": 8,
+      "week": "8",
       "keyPick": "CHI @ SEA",
       "yardagePick": 222,
       "parlayPick": "Fournoy",
@@ -2208,7 +2208,7 @@
       }
     },
     {
-      "week": 9,
+      "week": "9",
       "keyPick": "DEN @ CAR",
       "yardagePick": 69,
       "parlayPick": "Joe Milton Rush for 2 yd TD",
@@ -2226,7 +2226,7 @@
       }
     },
     {
-      "week": 10,
+      "week": "10",
       "keyPick": "NE v DET",
       "yardagePick": 87,
       "parlayPick": "Hubbard",
@@ -2244,7 +2244,7 @@
       }
     },
     {
-      "week": 11,
+      "week": "11",
       "keyPick": "TB @ DET",
       "yardagePick": 111,
       "parlayPick": "Bucky Irving",
@@ -2262,7 +2262,7 @@
       }
     },
     {
-      "week": 12,
+      "week": "12.1",
       "keyPick": "KC @ BUF",
       "yardagePick": 212,
       "parlayPick": "Golden",
@@ -2277,7 +2277,7 @@
       }
     },
     {
-      "week": 13,
+      "week": "12.2",
       "keyPick": "LV @ CLE",
       "yardagePick": 159,
       "parlayPick": "Waller",
@@ -2297,7 +2297,7 @@
   ],
   "Tyler": [
     {
-      "week": 1,
+      "week": "1",
       "keyPick": "BUF @ HOU",
       "yardagePick": 114,
       "parlayPick": "Gibbs",
@@ -2317,7 +2317,7 @@
       }
     },
     {
-      "week": 2,
+      "week": "2",
       "keyPick": "MIN @ CHI",
       "yardagePick": 112,
       "parlayPick": "Derrick Henry",
@@ -2335,7 +2335,7 @@
       }
     },
     {
-      "week": 3,
+      "week": "3",
       "keyPick": "LAR @ DEN",
       "yardagePick": 121,
       "parlayPick": "KWIII",
@@ -2353,7 +2353,7 @@
       }
     },
     {
-      "week": 4,
+      "week": "4",
       "keyPick": "DET @ CAR",
       "yardagePick": 69,
       "parlayPick": "Brock bowers",
@@ -2371,7 +2371,7 @@
       }
     },
     {
-      "week": 5,
+      "week": "5",
       "keyPick": "DET @ ARI",
       "yardagePick": 153,
       "parlayPick": "Bijan",
@@ -2389,7 +2389,7 @@
       }
     },
     {
-      "week": 6,
+      "week": "6",
       "keyPick": "CAR @ PHI",
       "yardagePick": 43,
       "parlayPick": "Jaylen warren",
@@ -2407,7 +2407,7 @@
       }
     },
     {
-      "week": 7,
+      "week": "7",
       "keyPick": "CIN @ BAL",
       "yardagePick": 69,
       "parlayPick": "Hunter henry",
@@ -2425,7 +2425,7 @@
       }
     },
     {
-      "week": 8,
+      "week": "8",
       "keyPick": "KC @ DEN",
       "yardagePick": 204,
       "parlayPick": "Tee higgins",
@@ -2443,7 +2443,7 @@
       }
     },
     {
-      "week": 9,
+      "week": "9",
       "keyPick": "Shedeur @ NO",
       "yardagePick": 78,
       "parlayPick": "Bucky",
@@ -2461,7 +2461,7 @@
       }
     },
     {
-      "week": 10,
+      "week": "10",
       "keyPick": "KC @ ATL",
       "yardagePick": 57,
       "parlayPick": "McBride",
@@ -2479,7 +2479,7 @@
       }
     },
     {
-      "week": 11,
+      "week": "11",
       "keyPick": "CIN @ WAS",
       "yardagePick": 72,
       "parlayPick": "James cook",
@@ -2497,7 +2497,7 @@
       }
     },
     {
-      "week": 12,
+      "week": "12.1",
       "keyPick": "GB @ LAR",
       "yardagePick": 268,
       "parlayPick": "Kelce",
@@ -2512,7 +2512,7 @@
       }
     },
     {
-      "week": 13,
+      "week": "12.2",
       "keyPick": "SEA @ SF",
       "yardagePick": 268,
       "parlayPick": "Mike Evans",
@@ -2532,7 +2532,7 @@
   ],
   "Zach": [
     {
-      "week": 1,
+      "week": "1",
       "keyPick": "BUF @ HOU",
       "yardagePick": 130,
       "parlayPick": "Hurts",
@@ -2552,7 +2552,7 @@
       }
     },
     {
-      "week": 2,
+      "week": "2",
       "keyPick": "JAX @ DEN",
       "yardagePick": 85,
       "parlayPick": "Kelce",
@@ -2570,7 +2570,7 @@
       }
     },
     {
-      "week": 3,
+      "week": "3",
       "keyPick": "LAC @ BUF",
       "yardagePick": 100,
       "parlayPick": "Jamo williams",
@@ -2588,7 +2588,7 @@
       }
     },
     {
-      "week": 4,
+      "week": "4",
       "keyPick": "LAC @ SEA",
       "yardagePick": 85,
       "parlayPick": "Amon ra",
@@ -2606,7 +2606,7 @@
       }
     },
     {
-      "week": 5,
+      "week": "5",
       "keyPick": "PHI v JAX",
       "yardagePick": 120,
       "parlayPick": "Hurts",
@@ -2624,7 +2624,7 @@
       }
     },
     {
-      "week": 6,
+      "week": "6",
       "keyPick": "DAL @ GB",
       "yardagePick": 75,
       "parlayPick": "Goedert",
@@ -2642,7 +2642,7 @@
       }
     },
     {
-      "week": 7,
+      "week": "7",
       "keyPick": "KC @ SEA",
       "yardagePick": 115,
       "parlayPick": "Jamarr",
@@ -2660,7 +2660,7 @@
       }
     },
     {
-      "week": 8,
+      "week": "8",
       "keyPick": "KC @ DEN",
       "yardagePick": 200,
       "parlayPick": "Michael wilson",
@@ -2678,7 +2678,7 @@
       }
     },
     {
-      "week": 9,
+      "week": "9",
       "keyPick": "Shedeur @ NO",
       "yardagePick": 115,
       "parlayPick": "Charbonnet",
@@ -2696,7 +2696,7 @@
       }
     },
     {
-      "week": 10,
+      "week": "10",
       "keyPick": "LAC @ BAL",
       "yardagePick": 85,
       "parlayPick": "Allegier",
@@ -2714,7 +2714,7 @@
       }
     },
     {
-      "week": 11,
+      "week": "11",
       "keyPick": "MIA @ BUF",
       "yardagePick": 135,
       "parlayPick": "Laporta",
@@ -2732,7 +2732,7 @@
       }
     },
     {
-      "week": 12,
+      "week": "12.1",
       "keyPick": "CHI @ DET",
       "yardagePick": 234,
       "parlayPick": "J allen",
@@ -2747,7 +2747,7 @@
       }
     },
     {
-      "week": 13,
+      "week": "12.2",
       "keyPick": "SEA @ SF",
       "yardagePick": 263,
       "parlayPick": "Bowers",

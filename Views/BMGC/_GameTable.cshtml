@@ -18,6 +18,7 @@
                 var picker = kvp.Key;
                 var pickemScore = kvp.Value;
                 var keyPicksCorrect = 0;
+                var totalKeyPicks = 0;
                 <tr>
                     <th>@picker</th>
                     @foreach (var week in Model.Weeks)
@@ -25,6 +26,7 @@
                         pickemScore.WeekResults.TryGetValue(week.ToString(), out var result);
                         if (result != null)
                         {
+                            totalKeyPicks++;
                             <td>
                                 @result.GamePoints
                                 @if (result.KeyPickCorrect)
@@ -41,7 +43,7 @@
                     }
                     <td>
                         @pickemScore.GamePoints<br />
-                        (@keyPicksCorrect/@Model.Weeks.Max())
+                        (@keyPicksCorrect/@totalKeyPicks)
                     </td>
                 </tr>
             }

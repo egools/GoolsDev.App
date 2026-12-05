@@ -247,11 +247,11 @@
                     "text-anchor": "middle",
                     class: "bc-axis"
                 });
-            weekText.textContent = `Week ${w}`;
+            weekText.textContent = w;
             const propPlayerText = svgEl("text", svg,
                 {
                     x: xFromWeek(wi),
-                    y: Height - margin.bottom + 36,
+                    y: Height - margin.bottom + 34,
                     "text-anchor": "middle",
                     class: "bc-axis-sub"
                 });
@@ -260,7 +260,7 @@
             const propStatText = svgEl("text", svg,
                 {
                     x: xFromWeek(wi),
-                    y: Height - margin.bottom + 52,
+                    y: Height - margin.bottom + 48,
                     "text-anchor": "middle",
                     class: "bc-axis-sub"
                 });

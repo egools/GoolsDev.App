@@ -3,7 +3,7 @@ namespace GoolsDev.App.Models
 {
     public class PickemData
     {
-        public List<int> Weeks { get; set; }
+        public List<string> Weeks { get; set; }
         public List<string> PickerNames { get; set; }
         public string ChartDataJson { get; set; }
         public Dictionary<string, List<Pick>> Picks { get; set; }
@@ -13,7 +13,7 @@ namespace GoolsDev.App.Models
     }
 
     public record Pick(
-        int Week,
+        string Week,
         string KeyPick,
         int? YardagePick,
         string ParlayPick,
@@ -23,13 +23,13 @@ namespace GoolsDev.App.Models
     );
 
     public record ParlayPick(
-       int Week,
+       string Week,
        string Player,
        bool Scored
     );
 
     public record PickemScoreboard(
-        List<int> Weeks,
+        List<string> Weeks,
         List<string> Pickers,
         Dictionary<string, PropResult> PropResults,
         Dictionary<string, PickemScore> PickemScores);

@@ -1287,7 +1287,7 @@
         "pushPicks": []
       }
     },
-    "12": {
+    "12.1": {
       "GB @ LAR": {
         "awayTeam": "GB",
         "homeTeam": "LAR",
@@ -1360,7 +1360,7 @@
         "pushPicks": []
       }
     },
-    "13": {
+    "12.2": {
       "NYG @ IND": {
         "awayTeam": "NYG",
         "homeTeam": "IND",
@@ -1631,7 +1631,7 @@
       ],
       "actualYards": 92
     },
-    "12": {
+    "12.1": {
       "header": "Mahomes pass yds",
       "statType": "pass yds",
       "game": "KC @ BUF",
@@ -1644,7 +1644,7 @@
       ],
       "actualYards": 174
     },
-    "13": {
+    "12.2": {
       "header": "Purdy pass yds",
       "statType": "pass yds",
       "game": "SEA @ SF",

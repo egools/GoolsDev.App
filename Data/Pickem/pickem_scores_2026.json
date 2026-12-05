@@ -1,5 +1,5 @@
 {
-  "weeks": [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13 ],
+  "weeks": [ "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12.1", "12.2" ],
   "pickers": [
     "Spencer",
     "Brandon",
@@ -255,7 +255,7 @@
         "Jeff": 200
       }
     },
-    "12": {
+    "12.1": {
       "prop": "Mahomes pass yds",
       "actualYardage": 174,
       "closestMiss": 7,
@@ -358,14 +358,14 @@
           "weekTotal": 2,
           "keyPickCorrect": false
         },
-        "12": {
+        "12.1": {
           "gamePoints": 2,
           "yardageGuess": 212,
           "propPoints": 0,
           "weekTotal": 2,
           "keyPickCorrect": false
         },
-        "13": {
+        "12.2": {
           "gamePoints": 2,
           "yardageGuess": 159,
           "propPoints": 0,
@@ -456,14 +456,14 @@
           "weekTotal": 7,
           "keyPickCorrect": true
         },
-        "12": {
+        "12.1": {
           "gamePoints": 1,
           "yardageGuess": 246,
           "propPoints": 0,
           "weekTotal": 1,
           "keyPickCorrect": false
         },
-        "13": {
+        "12.2": {
           "gamePoints": 7,
           "yardageGuess": 246,
           "propPoints": 0,
@@ -554,14 +554,14 @@
           "weekTotal": 2,
           "keyPickCorrect": false
         },
-        "12": {
+        "12.1": {
           "gamePoints": 2,
           "yardageGuess": 181,
           "propPoints": 2,
           "weekTotal": 4,
           "keyPickCorrect": false
         },
-        "13": {
+        "12.2": {
           "gamePoints": 6,
           "yardageGuess": 299,
           "propPoints": 0,
@@ -652,14 +652,14 @@
           "weekTotal": 8,
           "keyPickCorrect": true
         },
-        "12": {
+        "12.1": {
           "gamePoints": 0,
           "yardageGuess": 248,
           "propPoints": 0,
           "weekTotal": 0,
           "keyPickCorrect": false
         },
-        "13": {
+        "12.2": {
           "gamePoints": 4,
           "yardageGuess": 313,
           "propPoints": 0,
@@ -750,14 +750,14 @@
           "weekTotal": 5,
           "keyPickCorrect": true
         },
-        "12": {
+        "12.1": {
           "gamePoints": 1,
           "yardageGuess": 325,
           "propPoints": 0,
           "weekTotal": 1,
           "keyPickCorrect": false
         },
-        "13": {
+        "12.2": {
           "gamePoints": 6,
           "yardageGuess": 225,
           "propPoints": 0,
@@ -848,14 +848,14 @@
           "weekTotal": 4,
           "keyPickCorrect": false
         },
-        "12": {
+        "12.1": {
           "gamePoints": 2,
           "yardageGuess": 268,
           "propPoints": 0,
           "weekTotal": 2,
           "keyPickCorrect": true
         },
-        "13": {
+        "12.2": {
           "gamePoints": 4,
           "yardageGuess": 268,
           "propPoints": 0,
@@ -946,14 +946,14 @@
           "weekTotal": 2,
           "keyPickCorrect": false
         },
-        "12": {
+        "12.1": {
           "gamePoints": 1,
           "yardageGuess": 301,
           "propPoints": 0,
           "weekTotal": 1,
           "keyPickCorrect": false
         },
-        "13": {
+        "12.2": {
           "gamePoints": 2,
           "yardageGuess": 300,
           "propPoints": 0,
@@ -1044,14 +1044,14 @@
           "weekTotal": 2,
           "keyPickCorrect": false
         },
-        "12": {
+        "12.1": {
           "gamePoints": 0,
           "yardageGuess": 289,
           "propPoints": 0,
           "weekTotal": 0,
           "keyPickCorrect": false
         },
-        "13": {
+        "12.2": {
           "gamePoints": 4,
           "yardageGuess": 215,
           "propPoints": 0,
@@ -1142,14 +1142,14 @@
           "weekTotal": 5,
           "keyPickCorrect": true
         },
-        "12": {
+        "12.1": {
           "gamePoints": 2,
           "yardageGuess": 234,
           "propPoints": 0,
           "weekTotal": 2,
           "keyPickCorrect": false
         },
-        "13": {
+        "12.2": {
           "gamePoints": 5,
           "yardageGuess": 263,
           "propPoints": 0,
@@ -1240,14 +1240,14 @@
           "weekTotal": 6,
           "keyPickCorrect": true
         },
-        "12": {
+        "12.1": {
           "gamePoints": 3,
           "yardageGuess": 328,
           "propPoints": 0,
           "weekTotal": 3,
           "keyPickCorrect": false
         },
-        "13": {
+        "12.2": {
           "gamePoints": 2,
           "yardageGuess": 259,
           "propPoints": 0,
@@ -1338,14 +1338,14 @@
           "weekTotal": 5,
           "keyPickCorrect": true
         },
-        "12": {
+        "12.1": {
           "gamePoints": 1,
           "yardageGuess": 327,
           "propPoints": 0,
           "weekTotal": 1,
           "keyPickCorrect": false
         },
-        "13": {
+        "12.2": {
           "gamePoints": 7,
           "yardageGuess": 245,
           "propPoints": 0,
@@ -1429,14 +1429,14 @@
           "weekTotal": 5,
           "keyPickCorrect": false
         },
-        "12": {
+        "12.1": {
           "gamePoints": 3,
           "yardageGuess": 267,
           "propPoints": 0,
           "weekTotal": 3,
           "keyPickCorrect": true
         },
-        "13": {
+        "12.2": {
           "gamePoints": 4,
           "yardageGuess": 258,
           "propPoints": 0,
