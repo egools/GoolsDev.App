@@ -7,7 +7,7 @@
       "parlayPick": "Gibbs",
       "bigTenSurvivor": "Michigan St",
       "nflSurvivor": "Chargers",
-      "picks": {
+      "nflPicks": {
         "NE @ SEA": "NE +3.5",
         "SF v LAR": "SF +4.5",
         "NO @ DET": "DET -7",
@@ -27,7 +27,7 @@
       "parlayPick": "Puka",
       "bigTenSurvivor": "Illinois",
       "nflSurvivor": "Bucs",
-      "picks": {
+      "nflPicks": {
         "DET @ BUF": "DET +4.5",
         "NO @ BAL": "NO +8.5",
         "CIN @ HOU": "CIN +2.5",
@@ -45,7 +45,7 @@
       "parlayPick": "Amon ra",
       "bigTenSurvivor": "Rutgers",
       "nflSurvivor": "Chiefs",
-      "picks": {
+      "nflPicks": {
         "NYJ @ DET": "DET -6.5",
         "LAC @ BUF": "LAC +7",
         "NE @ JAX": "NE +3",
@@ -63,7 +63,7 @@
       "parlayPick": "K9",
       "bigTenSurvivor": "Nebraska",
       "nflSurvivor": "Vikings",
-      "picks": {
+      "nflPicks": {
         "JAX @ CIN": "CIN -2.5",
         "DAL @ HOU": "DAL +2.5",
         "NYJ @ CHI": "CHI -3.5",
@@ -81,7 +81,7 @@
       "parlayPick": "Josh Allen",
       "bigTenSurvivor": "Northwestern",
       "nflSurvivor": "Texans",
-      "picks": {
+      "nflPicks": {
         "PHI v JAX": "PHI +7",
         "MIN @ NO": "MIN -1.5",
         "IND @ PIT": "IND +2.5",
@@ -99,7 +99,7 @@
       "parlayPick": "CD",
       "bigTenSurvivor": "Oregon",
       "nflSurvivor": "Pats",
-      "picks": {
+      "nflPicks": {
         "CHI @ ATL": "CHI -1.5",
         "BAL @ CLE": "BAL -5.5",
         "TEN @ IND": "IND -7",
@@ -117,7 +117,7 @@
       "parlayPick": "Judkins",
       "bigTenSurvivor": "UCLA",
       "nflSurvivor": "Broncos",
-      "picks": {
+      "nflPicks": {
         "NE @ CHI": "NE +3",
         "SF @ ATL": "SF -3",
         "CLE @ TEN": "CLE -1.5",
@@ -135,7 +135,7 @@
       "parlayPick": "Henry",
       "bigTenSurvivor": "Michigan",
       "nflSurvivor": "Bengals",
-      "picks": {
+      "nflPicks": {
         "CLE @ PIT": "PIT -3.5",
         "BAL @ BUF": "BAL +3",
         "MIN @ DET": "DET -3.5",
@@ -153,7 +153,7 @@
       "parlayPick": "London",
       "bigTenSurvivor": "Wisconsin",
       "nflSurvivor": "Niners",
-      "picks": {
+      "nflPicks": {
         "CIN v ATL": "CIN -3",
         "DET @ MIA": "DET -7",
         "Shedeur @ NO": "CLE +3",
@@ -171,7 +171,7 @@
       "parlayPick": "Jetta",
       "bigTenSurvivor": "Iowa",
       "nflSurvivor": "Jags",
-      "picks": {
+      "nflPicks": {
         "NE v DET": "DET -2.5",
         "HOU @ CLE": "HOU -4.5",
         "KC @ ATL": "KC -3.5",
@@ -189,7 +189,7 @@
       "parlayPick": "CMC",
       "bigTenSurvivor": "USC",
       "nflSurvivor": "Cowboys",
-      "picks": {
+      "nflPicks": {
         "MIA @ BUF": "BUF -16.5",
         "TEN @ DAL": "DAL -8.5",
         "TB @ DET": "DET -7",
@@ -207,7 +207,7 @@
       "parlayPick": "Josh Allen",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "GB @ LAR": "GB +2.5",
         "CHI @ DET": "DET +2.5",
         "PHI @ DAL": "DAL -8.5",
@@ -222,7 +222,7 @@
       "parlayPick": "Skat",
       "bigTenSurvivor": "Indiana",
       "nflSurvivor": "Giants",
-      "picks": {
+      "nflPicks": {
         "NYG @ IND": "NYG -6.5",
         "ATL @ MIN": "MIN -6.5",
         "BAL @ HOU": "HOU -6.5",
@@ -242,7 +242,7 @@
       "parlayPick": "Henry",
       "bigTenSurvivor": "Michigan St",
       "nflSurvivor": "Chargers",
-      "picks": {
+      "nflPicks": {
         "NE @ SEA": "SEA -3.5",
         "SF v LAR": "LAR -4.5",
         "NO @ DET": "DET -7",
@@ -262,7 +262,7 @@
       "parlayPick": "Olave",
       "bigTenSurvivor": "Minnesota",
       "nflSurvivor": "Eagles",
-      "picks": {
+      "nflPicks": {
         "DET @ BUF": "BUF -4.5",
         "NO @ BAL": "NO +8.5",
         "CIN @ HOU": "CIN +2.5",
@@ -280,7 +280,7 @@
       "parlayPick": "Chase Brown",
       "bigTenSurvivor": "Rutgers",
       "nflSurvivor": "Chiefs",
-      "picks": {
+      "nflPicks": {
         "NYJ @ DET": "DET -6.5",
         "LAC @ BUF": "BUF -7",
         "NE @ JAX": "NE +3",
@@ -298,7 +298,7 @@
       "parlayPick": "Chase Brown",
       "bigTenSurvivor": "Nebraska",
       "nflSurvivor": "Ravens",
-      "picks": {
+      "nflPicks": {
         "JAX @ CIN": "CIN -2.5",
         "DAL @ HOU": "DAL +2.5",
         "NYJ @ CHI": "NYJ +3.5",
@@ -316,7 +316,7 @@
       "parlayPick": "Gesicki",
       "bigTenSurvivor": "Northwestern",
       "nflSurvivor": "Bengals",
-      "picks": {
+      "nflPicks": {
         "PHI v JAX": "JAX -7",
         "MIN @ NO": "NO +1.5",
         "IND @ PIT": "IND +2.5",
@@ -334,7 +334,7 @@
       "parlayPick": "Carnell Tate",
       "bigTenSurvivor": "Oregon",
       "nflSurvivor": "Rams",
-      "picks": {
+      "nflPicks": {
         "CHI @ ATL": "ATL +1.5",
         "BAL @ CLE": "BAL -5.5",
         "TEN @ IND": "IND -7",
@@ -352,7 +352,7 @@
       "parlayPick": "Perine",
       "bigTenSurvivor": "UCLA",
       "nflSurvivor": "Texans",
-      "picks": {
+      "nflPicks": {
         "NE @ CHI": "CHI -3",
         "SF @ ATL": "SF -3",
         "CLE @ TEN": "CLE -1.5",
@@ -370,7 +370,7 @@
       "parlayPick": "Jeanty",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "CLE @ PIT": "PIT -3.5",
         "BAL @ BUF": "BUF -3",
         "MIN @ DET": "DET -3.5",
@@ -388,7 +388,7 @@
       "parlayPick": "Ladd",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "CIN v ATL": "CIN -3",
         "DET @ MIA": "DET -7",
         "Shedeur @ NO": "NO -3",
@@ -406,7 +406,7 @@
       "parlayPick": "Chase Brown",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "NE v DET": "DET -2.5",
         "HOU @ CLE": "HOU -4.5",
         "KC @ ATL": "KC -3.5",
@@ -424,7 +424,7 @@
       "parlayPick": "Kelce",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "MIA @ BUF": "MIA +16.5",
         "TEN @ DAL": "TEN +8.5",
         "TB @ DET": "TB +7",
@@ -442,7 +442,7 @@
       "parlayPick": "Gesicki",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "GB @ LAR": "LAR -2.5",
         "CHI @ DET": "DET +2.5",
         "PHI @ DAL": "DAL -8.5",
@@ -457,7 +457,7 @@
       "parlayPick": "Kittle",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "NYG @ IND": "NYG -6.5",
         "ATL @ MIN": "MIN -6.5",
         "BAL @ HOU": "HOU -6.5",
@@ -477,7 +477,7 @@
       "parlayPick": "CD",
       "bigTenSurvivor": "Wisconsin",
       "nflSurvivor": "Jags",
-      "picks": {
+      "nflPicks": {
         "NE @ SEA": "NE +3.5",
         "SF v LAR": "LAR -4.5",
         "NO @ DET": "DET -7",
@@ -497,7 +497,7 @@
       "parlayPick": "J Chase",
       "bigTenSurvivor": "Minnesota",
       "nflSurvivor": "Niners",
-      "picks": {
+      "nflPicks": {
         "DET @ BUF": "BUF -4.5",
         "NO @ BAL": "NO +8.5",
         "CIN @ HOU": "CIN +2.5",
@@ -515,7 +515,7 @@
       "parlayPick": "Hubbard",
       "bigTenSurvivor": "Rutgers",
       "nflSurvivor": "Chiefs",
-      "picks": {
+      "nflPicks": {
         "NYJ @ DET": "DET -6.5",
         "LAC @ BUF": "BUF -7",
         "NE @ JAX": "NE +3",
@@ -533,7 +533,7 @@
       "parlayPick": "Ladd",
       "bigTenSurvivor": "Illinois",
       "nflSurvivor": "Bears",
-      "picks": {
+      "nflPicks": {
         "JAX @ CIN": "JAX +2.5",
         "DAL @ HOU": "DAL +2.5",
         "NYJ @ CHI": "CHI -3.5",
@@ -551,7 +551,7 @@
       "parlayPick": "Treveon",
       "bigTenSurvivor": "Northwestern",
       "nflSurvivor": "Texans",
-      "picks": {
+      "nflPicks": {
         "PHI v JAX": "PHI +7",
         "MIN @ NO": "MIN -1.5",
         "IND @ PIT": "IND +2.5",
@@ -569,7 +569,7 @@
       "parlayPick": "Rhamondre",
       "bigTenSurvivor": "Oregon",
       "nflSurvivor": "Colts",
-      "picks": {
+      "nflPicks": {
         "CHI @ ATL": "ATL +1.5",
         "BAL @ CLE": "CLE +5.5",
         "TEN @ IND": "IND -7",
@@ -587,7 +587,7 @@
       "parlayPick": "CeeDee",
       "bigTenSurvivor": "Indiana",
       "nflSurvivor": "Cowboys",
-      "picks": {
+      "nflPicks": {
         "NE @ CHI": "NE +3",
         "SF @ ATL": "SF -3",
         "CLE @ TEN": "CLE -1.5",
@@ -605,7 +605,7 @@
       "parlayPick": "McBride",
       "bigTenSurvivor": "UCLA",
       "nflSurvivor": "Pats",
-      "picks": {
+      "nflPicks": {
         "CLE @ PIT": "PIT -3.5",
         "BAL @ BUF": "BUF -3",
         "MIN @ DET": "DET -3.5",
@@ -623,7 +623,7 @@
       "parlayPick": "CeeDee",
       "bigTenSurvivor": "Michigan",
       "nflSurvivor": "Lions",
-      "picks": {
+      "nflPicks": {
         "CIN v ATL": "ATL +3",
         "DET @ MIA": "DET -7",
         "Shedeur @ NO": "NO -3",
@@ -641,7 +641,7 @@
       "parlayPick": "Judkins",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "NE v DET": "DET -2.5",
         "HOU @ CLE": "HOU -4.5",
         "KC @ ATL": "KC -3.5",
@@ -659,7 +659,7 @@
       "parlayPick": "Javonte williams",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "MIA @ BUF": "BUF -16.5",
         "TEN @ DAL": "TEN +8.5",
         "TB @ DET": "DET -7",
@@ -677,7 +677,7 @@
       "parlayPick": "Rashee",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "GB @ LAR": "GB +2.5",
         "CHI @ DET": "DET +2.5",
         "PHI @ DAL": "PHI +8.5",
@@ -692,7 +692,7 @@
       "parlayPick": "Judkins",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "NYG @ IND": "NYG -6.5",
         "ATL @ MIN": "MIN -6.5",
         "BAL @ HOU": "BAL +6.5",
@@ -712,7 +712,7 @@
       "parlayPick": "Pollard",
       "bigTenSurvivor": "Michigan St",
       "nflSurvivor": "Jags",
-      "picks": {
+      "nflPicks": {
         "NE @ SEA": "SEA -3.5",
         "SF v LAR": "SF +4.5",
         "NO @ DET": "DET -7",
@@ -732,7 +732,7 @@
       "parlayPick": "JSN",
       "bigTenSurvivor": "Nebraska",
       "nflSurvivor": "Bucs",
-      "picks": {
+      "nflPicks": {
         "DET @ BUF": "DET +4.5",
         "NO @ BAL": "NO +8.5",
         "CIN @ HOU": "HOU -2.5",
@@ -750,7 +750,7 @@
       "parlayPick": "Running JSN back",
       "bigTenSurvivor": "Washington",
       "nflSurvivor": "Bills",
-      "picks": {
+      "nflPicks": {
         "NYJ @ DET": "NYJ +6.5",
         "LAC @ BUF": "BUF -7",
         "NE @ JAX": "JAX -3",
@@ -768,7 +768,7 @@
       "parlayPick": "Aaron Jones",
       "bigTenSurvivor": "Illinois",
       "nflSurvivor": "Vikings",
-      "picks": {
+      "nflPicks": {
         "JAX @ CIN": "CIN -2.5",
         "DAL @ HOU": "HOU -2.5",
         "NYJ @ CHI": "NYJ +3.5",
@@ -786,7 +786,7 @@
       "parlayPick": "Juwan Johnson",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "PHI v JAX": "JAX -7",
         "MIN @ NO": "NO +1.5",
         "IND @ PIT": "PIT -2.5",
@@ -804,7 +804,7 @@
       "parlayPick": "Higbee",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "CHI @ ATL": "ATL +1.5",
         "BAL @ CLE": "CLE +5.5",
         "TEN @ IND": "TEN +7",
@@ -822,7 +822,7 @@
       "parlayPick": "Tre Tucker",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "NE @ CHI": "NE +3",
         "SF @ ATL": "SF -3",
         "CLE @ TEN": "CLE -1.5",
@@ -840,7 +840,7 @@
       "parlayPick": "Gesicki",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "CLE @ PIT": "PIT -3.5",
         "BAL @ BUF": "BAL +3",
         "MIN @ DET": "DET -3.5",
@@ -858,7 +858,7 @@
       "parlayPick": "Woody Marks",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "CIN v ATL": "CIN -3",
         "DET @ MIA": "DET -7",
         "Shedeur @ NO": "NO -3",
@@ -876,7 +876,7 @@
       "parlayPick": "Pollard",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "NE v DET": "DET -2.5",
         "HOU @ CLE": "CLE +4.5",
         "KC @ ATL": "KC -3.5",
@@ -894,7 +894,7 @@
       "parlayPick": "Josh Allen",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "MIA @ BUF": "MIA +16.5",
         "TEN @ DAL": "DAL -8.5",
         "TB @ DET": "TB +7",
@@ -912,7 +912,7 @@
       "parlayPick": "Josh Allen",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "GB @ LAR": "GB +2.5",
         "CHI @ DET": "DET +2.5",
         "PHI @ DAL": "DAL -8.5",
@@ -927,7 +927,7 @@
       "parlayPick": "JSN",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "NYG @ IND": "NYG -6.5",
         "ATL @ MIN": "MIN -6.5",
         "BAL @ HOU": "HOU -6.5",
@@ -947,7 +947,7 @@
       "parlayPick": "Henry",
       "bigTenSurvivor": "Michigan St",
       "nflSurvivor": "Jags",
-      "picks": {
+      "nflPicks": {
         "NE @ SEA": "NE +3.5",
         "SF v LAR": "LAR -4.5",
         "NO @ DET": "NO +7",
@@ -967,7 +967,7 @@
       "parlayPick": "Cook",
       "bigTenSurvivor": "Nebraska",
       "nflSurvivor": "Eagles",
-      "picks": {
+      "nflPicks": {
         "DET @ BUF": "DET +4.5",
         "NO @ BAL": "NO +8.5",
         "CIN @ HOU": "CIN +2.5",
@@ -985,7 +985,7 @@
       "parlayPick": "Chubbard Huba",
       "bigTenSurvivor": "Rutgers",
       "nflSurvivor": "Seahawks",
-      "picks": {
+      "nflPicks": {
         "NYJ @ DET": "DET -6.5",
         "LAC @ BUF": "BUF -7",
         "NE @ JAX": "JAX -3",
@@ -1003,7 +1003,7 @@
       "parlayPick": "alvin kamara",
       "bigTenSurvivor": "Illinois",
       "nflSurvivor": "Ravens",
-      "picks": {
+      "nflPicks": {
         "JAX @ CIN": "JAX +2.5",
         "DAL @ HOU": "DAL +2.5",
         "NYJ @ CHI": "CHI -3.5",
@@ -1021,7 +1021,7 @@
       "parlayPick": "Luther Burden",
       "bigTenSurvivor": "Northwestern",
       "nflSurvivor": "Bengals",
-      "picks": {
+      "nflPicks": {
         "PHI v JAX": "JAX -7",
         "MIN @ NO": "MIN -1.5",
         "IND @ PIT": "IND +2.5",
@@ -1039,7 +1039,7 @@
       "parlayPick": "Kelce",
       "bigTenSurvivor": "Oregon",
       "nflSurvivor": "Rams",
-      "picks": {
+      "nflPicks": {
         "CHI @ ATL": "CHI -1.5",
         "BAL @ CLE": "BAL -5.5",
         "TEN @ IND": "TEN +7",
@@ -1057,7 +1057,7 @@
       "parlayPick": "josh jacobs",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "NE @ CHI": "CHI -3",
         "SF @ ATL": "SF -3",
         "CLE @ TEN": "CLE -1.5",
@@ -1075,7 +1075,7 @@
       "parlayPick": "Raashaad White",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "CLE @ PIT": "CLE +3.5",
         "BAL @ BUF": "BUF -3",
         "MIN @ DET": "MIN +3.5",
@@ -1093,7 +1093,7 @@
       "parlayPick": "QJud",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "CIN v ATL": "CIN -3",
         "DET @ MIA": "DET -7",
         "Shedeur @ NO": "CLE +3",
@@ -1111,7 +1111,7 @@
       "parlayPick": "Trey",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "NE v DET": "DET -2.5",
         "HOU @ CLE": "CLE +4.5",
         "KC @ ATL": "KC -3.5",
@@ -1129,7 +1129,7 @@
       "parlayPick": "Mike Gesickwitit",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "MIA @ BUF": "BUF -16.5",
         "TEN @ DAL": "TEN +8.5",
         "TB @ DET": "TB +7",
@@ -1147,7 +1147,7 @@
       "parlayPick": "CeeDee",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "GB @ LAR": "LAR -2.5",
         "CHI @ DET": "DET +2.5",
         "PHI @ DAL": "PHI +8.5",
@@ -1162,7 +1162,7 @@
       "parlayPick": "Travis Etienne Jr.",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "NYG @ IND": "NYG -6.5",
         "ATL @ MIN": "MIN -6.5",
         "BAL @ HOU": "BAL +6.5",
@@ -1182,7 +1182,7 @@
       "parlayPick": "Hampton",
       "bigTenSurvivor": "Michigan St",
       "nflSurvivor": "Steelers",
-      "picks": {
+      "nflPicks": {
         "NE @ SEA": "NE +3.5",
         "SF v LAR": "SF +4.5",
         "NO @ DET": "NO +7",
@@ -1202,7 +1202,7 @@
       "parlayPick": "Jefferson",
       "bigTenSurvivor": "Minnesota",
       "nflSurvivor": "Bucs",
-      "picks": {
+      "nflPicks": {
         "DET @ BUF": "BUF -4.5",
         "NO @ BAL": "NO +8.5",
         "CIN @ HOU": "HOU -2.5",
@@ -1220,7 +1220,7 @@
       "parlayPick": "Javonte",
       "bigTenSurvivor": "Rutgers",
       "nflSurvivor": "Chiefs",
-      "picks": {
+      "nflPicks": {
         "NYJ @ DET": "DET -6.5",
         "LAC @ BUF": "BUF -7",
         "NE @ JAX": "JAX -3",
@@ -1238,7 +1238,7 @@
       "parlayPick": "ASB",
       "bigTenSurvivor": "Nebraska",
       "nflSurvivor": "Vikings",
-      "picks": {
+      "nflPicks": {
         "JAX @ CIN": "JAX +2.5",
         "DAL @ HOU": "HOU -2.5",
         "NYJ @ CHI": "NYJ +3.5",
@@ -1256,7 +1256,7 @@
       "parlayPick": "Swift",
       "bigTenSurvivor": "Northwestern",
       "nflSurvivor": "Cowboys",
-      "picks": {
+      "nflPicks": {
         "PHI v JAX": "JAX -7",
         "MIN @ NO": "MIN -1.5",
         "IND @ PIT": "IND +2.5",
@@ -1274,7 +1274,7 @@
       "parlayPick": "Kyren",
       "bigTenSurvivor": "Oregon",
       "nflSurvivor": "Rams",
-      "picks": {
+      "nflPicks": {
         "CHI @ ATL": "ATL +1.5",
         "BAL @ CLE": "CLE +5.5",
         "TEN @ IND": "IND -7",
@@ -1292,7 +1292,7 @@
       "parlayPick": "Marv Harrison",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "NE @ CHI": "NE +3",
         "SF @ ATL": "ATL +3",
         "CLE @ TEN": "CLE -1.5",
@@ -1310,7 +1310,7 @@
       "parlayPick": "PWash",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "CLE @ PIT": "CLE +3.5",
         "BAL @ BUF": "BUF -3",
         "MIN @ DET": "MIN +3.5",
@@ -1328,7 +1328,7 @@
       "parlayPick": "Taylor",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "CIN v ATL": "CIN -3",
         "DET @ MIA": "DET -7",
         "Shedeur @ NO": "CLE +3",
@@ -1346,7 +1346,7 @@
       "parlayPick": "Warren",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "NE v DET": "DET -2.5",
         "HOU @ CLE": "HOU -4.5",
         "KC @ ATL": "ATL +3.5",
@@ -1364,7 +1364,7 @@
       "parlayPick": "Swift",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "MIA @ BUF": "MIA +16.5",
         "TEN @ DAL": "DAL -8.5",
         "TB @ DET": "TB +7",
@@ -1382,7 +1382,7 @@
       "parlayPick": "ASB",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "GB @ LAR": "LAR -2.5",
         "CHI @ DET": "DET +2.5",
         "PHI @ DAL": "DAL -8.5",
@@ -1397,7 +1397,7 @@
       "parlayPick": "Nico",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "NYG @ IND": "NYG -6.5",
         "ATL @ MIN": "ATL +6.5",
         "BAL @ HOU": "HOU -6.5",
@@ -1417,7 +1417,7 @@
       "parlayPick": "Dowdle",
       "bigTenSurvivor": "Michigan St",
       "nflSurvivor": "Raiders",
-      "picks": {
+      "nflPicks": {
         "NE @ SEA": "NE +3.5",
         "SF v LAR": "LAR -4.5",
         "NO @ DET": "NO +7",
@@ -1437,7 +1437,7 @@
       "parlayPick": "Omarion",
       "bigTenSurvivor": "Minnesota",
       "nflSurvivor": "Bucs",
-      "picks": {
+      "nflPicks": {
         "DET @ BUF": "DET +4.5",
         "NO @ BAL": "NO +8.5",
         "CIN @ HOU": "HOU -2.5",
@@ -1455,7 +1455,7 @@
       "parlayPick": "King Henry",
       "bigTenSurvivor": "Maryland",
       "nflSurvivor": "Titans",
-      "picks": {
+      "nflPicks": {
         "NYJ @ DET": "DET -6.5",
         "LAC @ BUF": "BUF -7",
         "NE @ JAX": "NE +3",
@@ -1473,7 +1473,7 @@
       "parlayPick": "A A Ron Jones SR",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "JAX @ CIN": "CIN -2.5",
         "DAL @ HOU": "DAL +2.5",
         "NYJ @ CHI": "CHI -3.5",
@@ -1491,7 +1491,7 @@
       "parlayPick": "Judkins",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "PHI v JAX": "JAX -7",
         "MIN @ NO": "MIN -1.5",
         "IND @ PIT": "PIT -2.5",
@@ -1509,7 +1509,7 @@
       "parlayPick": "Fuck it Ollie Gordon",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "CIN v ATL": "CIN -3",
         "DET @ MIA": "DET -7",
         "Shedeur @ NO": "NO -3",
@@ -1527,7 +1527,7 @@
       "parlayPick": "THE Blake corum",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "NE v DET": "DET -2.5",
         "HOU @ CLE": "CLE +4.5",
         "KC @ ATL": "ATL +3.5",
@@ -1545,7 +1545,7 @@
       "parlayPick": "Javonte Williams",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "MIA @ BUF": "MIA +16.5",
         "TEN @ DAL": "TEN +8.5",
         "TB @ DET": "DET -7",
@@ -1563,7 +1563,7 @@
       "parlayPick": "Corum",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "GB @ LAR": "LAR -2.5",
         "CHI @ DET": "DET +2.5",
         "PHI @ DAL": "PHI +8.5",
@@ -1578,7 +1578,7 @@
       "parlayPick": "Bucky",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "NYG @ IND": "NYG -6.5",
         "ATL @ MIN": "MIN -6.5",
         "BAL @ HOU": "HOU -6.5",
@@ -1598,7 +1598,7 @@
       "parlayPick": "Amon ra",
       "bigTenSurvivor": "Michigan St",
       "nflSurvivor": "Jags",
-      "picks": {
+      "nflPicks": {
         "NE @ SEA": "SEA -3.5",
         "SF v LAR": "LAR -4.5",
         "NO @ DET": "DET -7",
@@ -1618,7 +1618,7 @@
       "parlayPick": "Jamo",
       "bigTenSurvivor": "Minnesota",
       "nflSurvivor": "Niners",
-      "picks": {
+      "nflPicks": {
         "DET @ BUF": "BUF -4.5",
         "NO @ BAL": "NO +8.5",
         "CIN @ HOU": "HOU -2.5",
@@ -1636,7 +1636,7 @@
       "parlayPick": "Amon ra",
       "bigTenSurvivor": "Ohio St",
       "nflSurvivor": "Chiefs",
-      "picks": {
+      "nflPicks": {
         "NYJ @ DET": "DET -6.5",
         "LAC @ BUF": "BUF -7",
         "NE @ JAX": "JAX -3",
@@ -1654,7 +1654,7 @@
       "parlayPick": "Bowers",
       "bigTenSurvivor": "Indiana",
       "nflSurvivor": "Ravens",
-      "picks": {
+      "nflPicks": {
         "JAX @ CIN": "JAX +2.5",
         "DAL @ HOU": "HOU -2.5",
         "NYJ @ CHI": "CHI -3.5",
@@ -1672,7 +1672,7 @@
       "parlayPick": "Marvin Harrison",
       "bigTenSurvivor": "Northwestern",
       "nflSurvivor": "Cowboys",
-      "picks": {
+      "nflPicks": {
         "PHI v JAX": "JAX -7",
         "MIN @ NO": "NO +1.5",
         "IND @ PIT": "IND +2.5",
@@ -1690,7 +1690,7 @@
       "parlayPick": "Marv",
       "bigTenSurvivor": "Oregon",
       "nflSurvivor": "Colts",
-      "picks": {
+      "nflPicks": {
         "CHI @ ATL": "CHI -1.5",
         "BAL @ CLE": "BAL -5.5",
         "TEN @ IND": "IND -7",
@@ -1708,7 +1708,7 @@
       "parlayPick": "Bijan",
       "bigTenSurvivor": "UCLA",
       "nflSurvivor": "Vikings",
-      "picks": {
+      "nflPicks": {
         "NE @ CHI": "NE +3",
         "SF @ ATL": "SF -3",
         "CLE @ TEN": "TEN +1.5",
@@ -1726,7 +1726,7 @@
       "parlayPick": "Pitts",
       "bigTenSurvivor": "Michigan",
       "nflSurvivor": "Pats",
-      "picks": {
+      "nflPicks": {
         "CLE @ PIT": "CLE +3.5",
         "BAL @ BUF": "BUF -3",
         "MIN @ DET": "MIN +3.5",
@@ -1744,7 +1744,7 @@
       "parlayPick": "Jeanty",
       "bigTenSurvivor": "Wisconsin",
       "nflSurvivor": "Lions",
-      "picks": {
+      "nflPicks": {
         "CIN v ATL": "ATL +3",
         "DET @ MIA": "DET -7",
         "Shedeur @ NO": "CLE +3",
@@ -1762,7 +1762,7 @@
       "parlayPick": "Amon ra",
       "bigTenSurvivor": "Iowa",
       "nflSurvivor": "Rams",
-      "picks": {
+      "nflPicks": {
         "NE v DET": "DET -2.5",
         "HOU @ CLE": "CLE +4.5",
         "KC @ ATL": "KC -3.5",
@@ -1780,7 +1780,7 @@
       "parlayPick": "Josh allen",
       "bigTenSurvivor": "USC",
       "nflSurvivor": "Bills",
-      "picks": {
+      "nflPicks": {
         "MIA @ BUF": "MIA +16.5",
         "TEN @ DAL": "TEN +8.5",
         "TB @ DET": "DET -7",
@@ -1798,7 +1798,7 @@
       "parlayPick": "Jonah coleman",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "GB @ LAR": "GB +2.5",
         "CHI @ DET": "DET +2.5",
         "PHI @ DAL": "PHI +8.5",
@@ -1813,7 +1813,7 @@
       "parlayPick": "Jettas",
       "bigTenSurvivor": "Penn St",
       "nflSurvivor": "Bengals",
-      "picks": {
+      "nflPicks": {
         "NYG @ IND": "NYG -6.5",
         "ATL @ MIN": "MIN -6.5",
         "BAL @ HOU": "HOU -6.5",
@@ -1833,7 +1833,7 @@
       "parlayPick": "Ladd",
       "bigTenSurvivor": "Michigan St",
       "nflSurvivor": "Jags",
-      "picks": {
+      "nflPicks": {
         "NE @ SEA": "NE +3.5",
         "SF v LAR": "SF +4.5",
         "NO @ DET": "DET -7",
@@ -1853,7 +1853,7 @@
       "parlayPick": "CMC",
       "bigTenSurvivor": "Illinois",
       "nflSurvivor": "Bucs",
-      "picks": {
+      "nflPicks": {
         "DET @ BUF": "BUF -4.5",
         "NO @ BAL": "NO +8.5",
         "CIN @ HOU": "HOU -2.5",
@@ -1871,7 +1871,7 @@
       "parlayPick": "Chuba",
       "bigTenSurvivor": "Rutgers",
       "nflSurvivor": "Saints",
-      "picks": {
+      "nflPicks": {
         "NYJ @ DET": "DET -6.5",
         "LAC @ BUF": "BUF -7",
         "NE @ JAX": "JAX -3",
@@ -1889,7 +1889,7 @@
       "parlayPick": "The good J Love",
       "bigTenSurvivor": "Nebraska",
       "nflSurvivor": "Ravens",
-      "picks": {
+      "nflPicks": {
         "JAX @ CIN": "CIN -2.5",
         "DAL @ HOU": "HOU -2.5",
         "NYJ @ CHI": "NYJ +3.5",
@@ -1907,7 +1907,7 @@
       "parlayPick": "J Warren",
       "bigTenSurvivor": "Northwestern",
       "nflSurvivor": "Cowboys",
-      "picks": {
+      "nflPicks": {
         "PHI v JAX": "JAX -7",
         "MIN @ NO": "NO +1.5",
         "IND @ PIT": "PIT -2.5",
@@ -1925,7 +1925,7 @@
       "parlayPick": "London",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "CHI @ ATL": "ATL +1.5",
         "BAL @ CLE": "BAL -5.5",
         "TEN @ IND": "IND -7",
@@ -1943,7 +1943,7 @@
       "parlayPick": "Nico",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "NE @ CHI": "NE +3",
         "SF @ ATL": "ATL +3",
         "CLE @ TEN": "CLE -1.5",
@@ -1961,7 +1961,7 @@
       "parlayPick": "Garrett Wilson",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "CLE @ PIT": "CLE +3.5",
         "BAL @ BUF": "BUF -3",
         "MIN @ DET": "MIN +3.5",
@@ -1979,7 +1979,7 @@
       "parlayPick": "J. Cole",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "CIN v ATL": "ATL +3",
         "DET @ MIA": "DET -7",
         "Shedeur @ NO": "NO -3",
@@ -1997,7 +1997,7 @@
       "parlayPick": "Chase Brown",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "NE v DET": "DET -2.5",
         "HOU @ CLE": "HOU -4.5",
         "KC @ ATL": "ATL +3.5",
@@ -2015,7 +2015,7 @@
       "parlayPick": "Loveland",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "MIA @ BUF": "MIA +16.5",
         "TEN @ DAL": "TEN +8.5",
         "TB @ DET": "TB +7",
@@ -2033,7 +2033,7 @@
       "parlayPick": "Emmett",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "GB @ LAR": "LAR -2.5",
         "CHI @ DET": "CHI -2.5",
         "PHI @ DAL": "PHI +8.5",
@@ -2048,7 +2048,7 @@
       "parlayPick": "CHIG",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "NYG @ IND": "IND +6.5",
         "ATL @ MIN": "ATL +6.5",
         "BAL @ HOU": "HOU -6.5",
@@ -2068,7 +2068,7 @@
       "parlayPick": "Bijan",
       "bigTenSurvivor": "Nebraska",
       "nflSurvivor": "Chargers",
-      "picks": {
+      "nflPicks": {
         "NE @ SEA": "SEA -3.5",
         "SF v LAR": "SF +4.5",
         "NO @ DET": "NO +7",
@@ -2088,7 +2088,7 @@
       "parlayPick": "Croskey-Merritt",
       "bigTenSurvivor": "Illinois",
       "nflSurvivor": "Niners",
-      "picks": {
+      "nflPicks": {
         "DET @ BUF": "BUF -4.5",
         "NO @ BAL": "NO +8.5",
         "CIN @ HOU": "CIN +2.5",
@@ -2106,7 +2106,7 @@
       "parlayPick": "Cook",
       "bigTenSurvivor": "Ohio St",
       "nflSurvivor": "Lions",
-      "picks": {
+      "nflPicks": {
         "NYJ @ DET": "DET -6.5",
         "LAC @ BUF": "BUF -7",
         "NE @ JAX": "JAX -3",
@@ -2124,7 +2124,7 @@
       "parlayPick": "Monangai",
       "bigTenSurvivor": "Indiana",
       "nflSurvivor": "Vikings",
-      "picks": {
+      "nflPicks": {
         "JAX @ CIN": "CIN -2.5",
         "DAL @ HOU": "DAL +2.5",
         "NYJ @ CHI": "CHI -3.5",
@@ -2142,7 +2142,7 @@
       "parlayPick": "McBride",
       "bigTenSurvivor": "Northwestern",
       "nflSurvivor": "Bengals",
-      "picks": {
+      "nflPicks": {
         "PHI v JAX": "JAX -7",
         "MIN @ NO": "MIN -1.5",
         "IND @ PIT": "IND +2.5",
@@ -2160,7 +2160,7 @@
       "parlayPick": "Christian Watson",
       "bigTenSurvivor": "Purdue",
       "nflSurvivor": "Rams",
-      "picks": {
+      "nflPicks": {
         "CHI @ ATL": "CHI -1.5",
         "BAL @ CLE": "CLE +5.5",
         "TEN @ IND": "TEN +7",
@@ -2178,7 +2178,7 @@
       "parlayPick": "Corum",
       "bigTenSurvivor": "Michigan St",
       "nflSurvivor": "Dolphins",
-      "picks": {
+      "nflPicks": {
         "NE @ CHI": "CHI -3",
         "SF @ ATL": "SF -3",
         "CLE @ TEN": "CLE -1.5",
@@ -2196,7 +2196,7 @@
       "parlayPick": "Fournoy",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "CLE @ PIT": "PIT -3.5",
         "BAL @ BUF": "BUF -3",
         "MIN @ DET": "DET -3.5",
@@ -2214,7 +2214,7 @@
       "parlayPick": "Joe Milton Rush for 2 yd TD",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "CIN v ATL": "CIN -3",
         "DET @ MIA": "DET -7",
         "Shedeur @ NO": "NO -3",
@@ -2232,7 +2232,7 @@
       "parlayPick": "Hubbard",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "NE v DET": "DET -2.5",
         "HOU @ CLE": "CLE +4.5",
         "KC @ ATL": "ATL +3.5",
@@ -2250,7 +2250,7 @@
       "parlayPick": "Bucky Irving",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "MIA @ BUF": "MIA +16.5",
         "TEN @ DAL": "TEN +8.5",
         "TB @ DET": "TB +7",
@@ -2268,7 +2268,7 @@
       "parlayPick": "Golden",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "GB @ LAR": "GB +2.5",
         "CHI @ DET": "CHI -2.5",
         "PHI @ DAL": "PHI +8.5",
@@ -2283,7 +2283,7 @@
       "parlayPick": "Waller",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "NYG @ IND": "IND +6.5",
         "ATL @ MIN": "ATL +6.5",
         "BAL @ HOU": "BAL +6.5",
@@ -2303,7 +2303,7 @@
       "parlayPick": "Gibbs",
       "bigTenSurvivor": "UCLA",
       "nflSurvivor": "Steelers",
-      "picks": {
+      "nflPicks": {
         "NE @ SEA": "SEA -3.5",
         "SF v LAR": "LAR -4.5",
         "NO @ DET": "DET -7",
@@ -2323,7 +2323,7 @@
       "parlayPick": "Derrick Henry",
       "bigTenSurvivor": "Minnesota",
       "nflSurvivor": "Packers",
-      "picks": {
+      "nflPicks": {
         "DET @ BUF": "DET +4.5",
         "NO @ BAL": "BAL -8.5",
         "CIN @ HOU": "HOU -2.5",
@@ -2341,7 +2341,7 @@
       "parlayPick": "KWIII",
       "bigTenSurvivor": "Rutgers",
       "nflSurvivor": "Seahawks",
-      "picks": {
+      "nflPicks": {
         "NYJ @ DET": "DET -6.5",
         "LAC @ BUF": "BUF -7",
         "NE @ JAX": "JAX -3",
@@ -2359,7 +2359,7 @@
       "parlayPick": "Brock bowers",
       "bigTenSurvivor": "Nebraska",
       "nflSurvivor": "Ravens",
-      "picks": {
+      "nflPicks": {
         "JAX @ CIN": "JAX +2.5",
         "DAL @ HOU": "DAL +2.5",
         "NYJ @ CHI": "CHI -3.5",
@@ -2377,7 +2377,7 @@
       "parlayPick": "Bijan",
       "bigTenSurvivor": "Northwestern",
       "nflSurvivor": "Cowboys",
-      "picks": {
+      "nflPicks": {
         "PHI v JAX": "PHI +7",
         "MIN @ NO": "MIN -1.5",
         "IND @ PIT": "PIT -2.5",
@@ -2395,7 +2395,7 @@
       "parlayPick": "Jaylen warren",
       "bigTenSurvivor": "Michigan",
       "nflSurvivor": "Pats",
-      "picks": {
+      "nflPicks": {
         "CHI @ ATL": "CHI -1.5",
         "BAL @ CLE": "BAL -5.5",
         "TEN @ IND": "IND -7",
@@ -2413,7 +2413,7 @@
       "parlayPick": "Hunter henry",
       "bigTenSurvivor": "Oregon",
       "nflSurvivor": "Vikings",
-      "picks": {
+      "nflPicks": {
         "NE @ CHI": "NE +3",
         "SF @ ATL": "SF -3",
         "CLE @ TEN": "CLE -1.5",
@@ -2431,7 +2431,7 @@
       "parlayPick": "Tee higgins",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "CLE @ PIT": "CLE +3.5",
         "BAL @ BUF": "BUF -3",
         "MIN @ DET": "DET -3.5",
@@ -2449,7 +2449,7 @@
       "parlayPick": "Bucky",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "CIN v ATL": "CIN -3",
         "DET @ MIA": "DET -7",
         "Shedeur @ NO": "NO -3",
@@ -2467,7 +2467,7 @@
       "parlayPick": "McBride",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "NE v DET": "DET -2.5",
         "HOU @ CLE": "HOU -4.5",
         "KC @ ATL": "KC -3.5",
@@ -2485,7 +2485,7 @@
       "parlayPick": "James cook",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "MIA @ BUF": "BUF -16.5",
         "TEN @ DAL": "TEN +8.5",
         "TB @ DET": "DET -7",
@@ -2503,7 +2503,7 @@
       "parlayPick": "Kelce",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "GB @ LAR": "LAR -2.5",
         "CHI @ DET": "DET +2.5",
         "PHI @ DAL": "DAL -8.5",
@@ -2518,7 +2518,7 @@
       "parlayPick": "Mike Evans",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "NYG @ IND": "NYG -6.5",
         "ATL @ MIN": "MIN -6.5",
         "BAL @ HOU": "BAL +6.5",
@@ -2538,7 +2538,7 @@
       "parlayPick": "Hurts",
       "bigTenSurvivor": "Wisconsin",
       "nflSurvivor": "Eagles",
-      "picks": {
+      "nflPicks": {
         "NE @ SEA": "NE +3.5",
         "SF v LAR": "SF +4.5",
         "NO @ DET": "DET -7",
@@ -2558,7 +2558,7 @@
       "parlayPick": "Kelce",
       "bigTenSurvivor": "Minnesota",
       "nflSurvivor": "Niners",
-      "picks": {
+      "nflPicks": {
         "DET @ BUF": "DET +4.5",
         "NO @ BAL": "NO +8.5",
         "CIN @ HOU": "CIN +2.5",
@@ -2576,7 +2576,7 @@
       "parlayPick": "Jamo williams",
       "bigTenSurvivor": "Rutgers",
       "nflSurvivor": "Chiefs",
-      "picks": {
+      "nflPicks": {
         "NYJ @ DET": "DET -6.5",
         "LAC @ BUF": "LAC +7",
         "NE @ JAX": "NE +3",
@@ -2594,7 +2594,7 @@
       "parlayPick": "Amon ra",
       "bigTenSurvivor": "Nebraska",
       "nflSurvivor": "Ravens",
-      "picks": {
+      "nflPicks": {
         "JAX @ CIN": "CIN -2.5",
         "DAL @ HOU": "HOU -2.5",
         "NYJ @ CHI": "NYJ +3.5",
@@ -2612,7 +2612,7 @@
       "parlayPick": "Hurts",
       "bigTenSurvivor": "Northwestern",
       "nflSurvivor": "Bengals",
-      "picks": {
+      "nflPicks": {
         "PHI v JAX": "PHI +7",
         "MIN @ NO": "NO +1.5",
         "IND @ PIT": "IND +2.5",
@@ -2630,7 +2630,7 @@
       "parlayPick": "Goedert",
       "bigTenSurvivor": "Oregon",
       "nflSurvivor": "Colts",
-      "picks": {
+      "nflPicks": {
         "CHI @ ATL": "ATL +1.5",
         "BAL @ CLE": "CLE +5.5",
         "TEN @ IND": "IND -7",
@@ -2648,7 +2648,7 @@
       "parlayPick": "Jamarr",
       "bigTenSurvivor": "UCLA",
       "nflSurvivor": "Texans",
-      "picks": {
+      "nflPicks": {
         "NE @ CHI": "NE +3",
         "SF @ ATL": "ATL +3",
         "CLE @ TEN": "TEN +1.5",
@@ -2666,7 +2666,7 @@
       "parlayPick": "Michael wilson",
       "bigTenSurvivor": "Indiana",
       "nflSurvivor": "Jags",
-      "picks": {
+      "nflPicks": {
         "CLE @ PIT": "CLE +3.5",
         "BAL @ BUF": "BUF -3",
         "MIN @ DET": "MIN +3.5",
@@ -2684,7 +2684,7 @@
       "parlayPick": "Charbonnet",
       "bigTenSurvivor": "Michigan",
       "nflSurvivor": "Lions",
-      "picks": {
+      "nflPicks": {
         "CIN v ATL": "ATL +3",
         "DET @ MIA": "DET -7",
         "Shedeur @ NO": "NO -3",
@@ -2702,7 +2702,7 @@
       "parlayPick": "Allegier",
       "bigTenSurvivor": "Illinois",
       "nflSurvivor": "Commies",
-      "picks": {
+      "nflPicks": {
         "NE v DET": "DET -2.5",
         "HOU @ CLE": "HOU -4.5",
         "KC @ ATL": "KC -3.5",
@@ -2720,7 +2720,7 @@
       "parlayPick": "Laporta",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "MIA @ BUF": "BUF -16.5",
         "TEN @ DAL": "TEN +8.5",
         "TB @ DET": "DET -7",
@@ -2738,7 +2738,7 @@
       "parlayPick": "J allen",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "GB @ LAR": "LAR -2.5",
         "CHI @ DET": "DET +2.5",
         "PHI @ DAL": "DAL -8.5",
@@ -2753,7 +2753,7 @@
       "parlayPick": "Bowers",
       "bigTenSurvivor": null,
       "nflSurvivor": null,
-      "picks": {
+      "nflPicks": {
         "NYG @ IND": "IND +6.5",
         "ATL @ MIN": "MIN -6.5",
         "BAL @ HOU": "HOU -6.5",
