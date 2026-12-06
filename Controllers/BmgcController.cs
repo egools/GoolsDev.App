@@ -103,9 +103,10 @@ namespace GoolsDev.App.Controllers
 
                             if (gameResult.Status.Period > 0)
                             {
+                                needsUpdate = true;
+                                game.Started = true;
                                 foreach (var spreadText in game.PickResults.Keys)
                                 {
-                                    game.Started = true;
                                     if (TryParseSpread(spreadText, out var team, out var spread))
                                     {
                                         var currentSpread = game.HomeTeam == team
