@@ -33,12 +33,15 @@ namespace GoolsDev.App.Services.Cosmos
 
     public class NflGameResults
     {
+        public string GameId { get; set; }
         public string AwayTeam { get; set; }
         public string HomeTeam { get; set; }
-        public int AwayScore { get; set; }
-        public int HomeScore { get; set; }
+        public double AwayScore { get; set; }
+        public double HomeScore { get; set; }
+        public string Status { get; set; }
         public Dictionary<string, string> PickResults { get; set; }
         public bool Complete { get; set; }
+        public bool Started { get; set; }
     }
 }
 

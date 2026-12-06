@@ -7,45 +7,30 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.OutputCaching;
 using System.Collections.Generic;
 using System.Diagnostics;
+using System.Globalization;
 using System.IO;
+using System.Linq;
 using System.Text.Json;
+using System.Text.RegularExpressions;
 using System.Threading.Tasks;
 
 namespace GoolsDev.App.Controllers
 {
-    public class BmgcController(
-        IWebHostEnvironment env,
+    public partial class BmgcController(
         ICosmosPickemGames cosmosPickemGames,
         IEspnNflService espnNflService,
         PickemDataService pickemDataService) : Controller
     {
         private readonly ICosmosPickemGames _cosmosPickemGames = cosmosPickemGames;
         private readonly IEspnNflService _espnNflService = espnNflService;
-        private readonly IWebHostEnvironment _env = env;
         private readonly PickemDataService _pickemDataService = pickemDataService;
-        private readonly string _rootDataPath = Path.Combine(env.ContentRootPath, "Data", "Pickem");
-        private readonly JsonSerializerOptions _jsonOptions = new()
-        {
-            PropertyNameCaseInsensitive = true
-        };
+
+        [GeneratedRegex(@"^\s*(?<team>\S+)\s+(?<spread>[+-]?\d+(?:\.\d+)?)\s*$", RegexOptions.Compiled)]
+        private static partial Regex SpreadPattern();
 
         public IActionResult Index()
         {
             return Redirect("bmgc/playoffs");
-        }
-
-        [Route("bmgc/loadgames")]
-        public async Task<IActionResult> LoadGames()
-        {
-            var weeks = GetDataFile<List<PickemGamesDocument>>("pickem_games_2026.json");
-
-            foreach (var weekPicks in weeks)
-            {
-                weekPicks.Id = $"{weekPicks.Year}.{weekPicks.PickWeek}";
-                await _cosmosPickemGames.UpsertPickemGames(weekPicks);
-            }
-
-            return Redirect("pickem");
         }
 
         [Route("bmgc/pickem")]
@@ -56,17 +41,19 @@ namespace GoolsDev.App.Controllers
 
             model.ChartDataJson = await _pickemDataService.GetRawAsync("pickem/2026/chart_data.json");
 
-            var parlayResults = GetDataFile<Dictionary<string, List<ParlayPick>>>("pickem_parlays_2026.json");
+            var parlayResults = await _pickemDataService.GetAsync<Dictionary<string, List<ParlayPick>>>("pickem/2026/parlays.json");
             model.ParlayResults = parlayResults;
 
-            var picks = GetDataFile<Dictionary<string, List<Pick>>>("pickem_picks_2026.json");
+            var picks = await _pickemDataService.GetAsync<Dictionary<string, List<Pick>>>("pickem/2026/picks.json");
             model.Picks = picks;
 
-            var pickemScoreboard = GetDataFile<PickemScoreboard>("pickem_scores_2026.json");
+            var pickemScoreboard = await _pickemDataService.GetAsync<PickemScoreboard>("pickem/2026/scores.json");
             model.Weeks = pickemScoreboard.Weeks;
             model.PickerNames = pickemScoreboard.Pickers;
             model.PropResults = pickemScoreboard.PropResults;
             model.PickemScores = pickemScoreboard.PickemScores;
+            model.NflGameResults =  await GetCurrentGames(2026, 13);
+            model.CurrentWeek = "13";
 
             return View("Pickem", model);
         }
@@ -77,11 +64,115 @@ namespace GoolsDev.App.Controllers
             return View(new ErrorViewModel { RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier });
         }
 
-        private T GetDataFile<T>(string fileName)
+        private async Task<Dictionary<string, NflGameResults>> GetCurrentGames(int year, int week)
         {
-            var filePath = Path.Combine(_rootDataPath, fileName);
-            var fileText = System.IO.File.ReadAllText(filePath);
-            return JsonSerializer.Deserialize<T>(fileText, _jsonOptions);
+            var games = await _cosmosPickemGames.GetPickemGames(year, week);
+            var espnResult = await _espnNflService.GetNflRegularSeasonGames(year, week);
+            var results = new Dictionary<string, NflGameResults>();
+
+            if (espnResult.Success)
+            {
+                var gameResults = espnResult.Data;
+                var weekGames = games.Where(g => g.Week == week && g.Year == year);
+                foreach (var gameDoc in weekGames)
+                {
+                    foreach (var kvp in gameDoc.NflGameResults)
+                    {
+                        var game = kvp.Value;
+                        NflGame gameResult;
+                        if (!string.IsNullOrEmpty(game.GameId))
+                        {
+                            gameResult = gameResults.FirstOrDefault(g => g.GameId == game.GameId);
+                        }
+                        else
+                        {
+                            gameResult = gameResults.FirstOrDefault(g =>
+                                g.HomeTeam.ShortName == game.HomeTeam &&
+                                g.AwayTeam.ShortName == game.AwayTeam);
+                        }
+
+                        if (gameResult != null)
+                        {
+                            game.GameId = gameResult.GameId;
+                            game.AwayScore = gameResult.AwayTeam.Score;
+                            game.HomeScore = gameResult.HomeTeam.Score;
+                            game.Complete = gameResult.Status.Complete;
+                            game.Status = GetGameStatus(gameResult.Status);
+                            game.Started = false;
+
+                            if (gameResult.Status.Period > 0)
+                            {
+                                foreach (var spreadText in game.PickResults.Keys)
+                                {
+                                    game.Started = true;
+                                    if (TryParseSpread(spreadText, out var team, out var spread))
+                                    {
+                                        var currentSpread = game.HomeTeam == team
+                                            ? game.HomeScore - game.AwayScore
+                                            : game.AwayScore - game.HomeScore;
+                                        var r = currentSpread + spread;
+
+                                        var newResult = r switch
+                                        {
+                                            0 => "push",
+                                            > 0 => "win",
+                                            < 0 => "loss",
+                                            _ => "not started"
+                                        };
+                                        game.PickResults[spreadText] = newResult;
+                                    }
+                                }
+                            }
+                        }
+                        results.Add(kvp.Key, game);
+                    }
+
+                    gameDoc.Id = $"{gameDoc.Year}.{gameDoc.PickWeek}";
+                    //await _cosmosPickemGames.UpsertPickemGames(gameDoc);
+                }
+            }
+
+            return results;
+        }
+
+        private static bool TryParseSpread(string input, out string team, out double spread)
+        {
+            team = null;
+            spread = 0;
+
+            if (string.IsNullOrWhiteSpace(input))
+                return false;
+
+            var match = SpreadPattern().Match(input);
+            if (!match.Success)
+                return false;
+
+            team = match.Groups["team"].Value;
+            return double.TryParse(
+                match.Groups["spread"].Value,
+                NumberStyles.Float,
+                CultureInfo.InvariantCulture,
+                out spread);
+        }
+
+        private string GetGameStatus(EspnDataService.NflGameStatus status)
+        {
+            if(status.Complete)
+            {
+                return "Final";
+            }
+            else
+            {
+                return status.Period switch
+                {
+                    1 => $"1st {status.Clock}",
+                    2 => $"2nd {status.Clock}",
+                    3 => $"3rd {status.Clock}",
+                    4 => $"4th {status.Clock}",
+                    5 => $"OT {status.Clock}",
+                    _ => status.StartDate.ToString("ddd h:mm tt")
+                };
+            }
         }
     }
 }

@@ -2,6 +2,7 @@
 using Microsoft.Extensions.Caching.Memory;
 using System;
 using System.Collections.Concurrent;
+using System.Text.Json;
 using System.Threading;
 using System.Threading.Tasks;
 
@@ -12,6 +13,10 @@ namespace GoolsDev.App.Services
         private readonly BlobContainerClient _container;
         private readonly IMemoryCache _cache;
         private readonly ConcurrentDictionary<string, SemaphoreSlim> _locks = new();
+        private readonly JsonSerializerOptions _jsonOptions = new()
+        {
+            PropertyNameCaseInsensitive = true
+        };
 
         public PickemDataService(BlobServiceClient client, IMemoryCache cache)
         {
@@ -33,7 +38,7 @@ namespace GoolsDev.App.Services
                     return cached;
 
                 var response = await _container.GetBlobClient(blobName).DownloadContentAsync();
-                var value = response.Value.Content.ToObjectFromJson<T>();
+                var value = response.Value.Content.ToObjectFromJson<T>(_jsonOptions);
 
                 _cache.Set(blobName, value, TimeSpan.FromHours(6));
                 return value;

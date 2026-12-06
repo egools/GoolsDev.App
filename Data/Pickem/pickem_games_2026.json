@@ -1405,5 +1405,123 @@
         "complete": true
       }
     }
+  },
+  {
+    "week": 13,
+    "pickWeek": "13",
+    "year": 2026,
+    "yardagePropResults": {
+      "header": "Joe Milton pass+rush",
+      "playerId": "4360698",
+      "statType": "pass+rush",
+      "game": "PHI @ ARI",
+      "players": [
+        {
+          "name": "Joe Milton",
+          "team": "PHI",
+          "passingYards": 0,
+          "rushingYards": 0
+        }
+      ],
+      "actualYards": 0
+    },
+    "nflGameResults": {
+      "CIN @ CLE": {
+        "gameId": "",
+        "awayTeam": "CIN",
+        "homeTeam": "CLE",
+        "awayScore": 0,
+        "homeScore": 0,
+        "pickResults": {
+          "CIN -7": "not started",
+          "CLE +7": "not started"
+        },
+        "complete": false
+      },
+      "DET @ ATL": {
+        "gameId": "",
+        "awayTeam": "DET",
+        "homeTeam": "ATL",
+        "awayScore": 0,
+        "homeScore": 0,
+        "pickResults": {
+          "DET -5.5": "not started",
+          "ATL +5.5": "not started"
+        },
+        "complete": false
+      },
+      "SF @ NYG": {
+        "gameId": "",
+        "awayTeam": "SF",
+        "homeTeam": "NYG",
+        "awayScore": 0,
+        "homeScore": 0,
+        "pickResults": {
+          "SF -6.5": "not started",
+          "NYG +6.5": "not started"
+        },
+        "complete": false
+      },
+      "JAX @ CHI": {
+        "gameId": "",
+        "awayTeam": "JAX",
+        "homeTeam": "CHI",
+        "awayScore": 0,
+        "homeScore": 0,
+        "pickResults": {
+          "JAX +3": "not started",
+          "CHI -3": "not started"
+        },
+        "complete": false
+      },
+      "PHI @ ARI": {
+        "gameId": "",
+        "awayTeam": "PHI",
+        "homeTeam": "ARI",
+        "awayScore": 0,
+        "homeScore": 0,
+        "pickResults": {
+          "PHI -4.5": "not started",
+          "ARI +4.5": "not started"
+        },
+        "complete": false
+      },
+      "CAR @ MIN": {
+        "gameId": "",
+        "awayTeam": "CAR",
+        "homeTeam": "MIN",
+        "awayScore": 0,
+        "homeScore": 0,
+        "pickResults": {
+          "CAR +7": "not started",
+          "MIN -7": "not started"
+        },
+        "complete": false
+      },
+      "HOU @ PIT": {
+        "gameId": "",
+        "awayTeam": "HOU",
+        "homeTeam": "PIT",
+        "awayScore": 0,
+        "homeScore": 0,
+        "pickResults": {
+          "HOU -2.5": "not started",
+          "PIT +2.5": "not started"
+        },
+        "complete": false
+      },
+      "DAL @ SEA": {
+        "gameId": "",
+        "awayTeam": "DAL",
+        "homeTeam": "SEA",
+        "awayScore": 0,
+        "homeScore": 0,
+        "pickResults": {
+          "DAL +6.5": "not started",
+          "SEA -6.5": "not started"
+        },
+        "complete": false
+      }
+    }
   }
 ]

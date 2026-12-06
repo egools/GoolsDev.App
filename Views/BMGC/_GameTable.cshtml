@@ -1,5 +1,72 @@
 ﻿@model PickemData
 
+<h2 class="pickem-header">Active Games</h2>
+<div class="baldy-table">
+    <table>
+        <thead>
+            <tr>
+                <th rowspan="2"></th>
+                @foreach (var game in Model.NflGameResults)
+                {
+                    <th width="110px">@game.Key</th>
+                }
+            </tr>
+            <tr>
+                @foreach (var game in Model.NflGameResults)
+                {
+                    <td style="text-align: center;">
+                        @if (game.Value.Started)
+                        {
+                            <span>@game.Value.HomeTeam @game.Value.HomeScore - @game.Value.AwayTeam @game.Value.AwayScore</span>
+                            <br />
+                        }
+                        <span>@game.Value.Status</span>
+                    </td>
+                }
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var picker in Model.Picks)
+            {
+                var weekPicks = picker.Value.FirstOrDefault(p => p.Week == Model.CurrentWeek);
+                <tr>
+                    <th>@picker.Key</th>
+                    @foreach (var game in Model.NflGameResults)
+                    {
+                        weekPicks.NflPicks.TryGetValue(game.Key, out var pick);
+                        if (pick != null)
+                        {
+                            var rowClass = "pick-result ";
+                            if (game.Value.Started)
+                            {
+                                rowClass += game.Value.PickResults[pick];
+                            }
+
+                            if (game.Value.Complete)
+                            {
+                                rowClass += " complete";
+                            }
+                            <td>
+                                <span class="@rowClass">
+                                    @pick
+                                </span>
+                                @if(weekPicks.KeyPick == game.Key)
+                                {
+                                    <span>🔑</span>
+                                }
+                            </td>
+                        }
+                        else
+                        {
+                            <td></td>
+                        }
+                    }
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+
 <div class="baldy-table">
     <table>
         <thead>

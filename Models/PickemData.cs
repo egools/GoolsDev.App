@@ -1,3 +1,4 @@
+using GoolsDev.App.Services.Cosmos;
 using System.Collections.Generic;
 namespace GoolsDev.App.Models
 {
@@ -6,10 +7,12 @@ namespace GoolsDev.App.Models
         public List<string> Weeks { get; set; }
         public List<string> PickerNames { get; set; }
         public string ChartDataJson { get; set; }
+        public string CurrentWeek { get; set; }
         public Dictionary<string, List<Pick>> Picks { get; set; }
-        public Dictionary<string, PropResult> PropResults { get; set;  }
+        public Dictionary<string, PropResult> PropResults { get; set; }
         public Dictionary<string, PickemScore> PickemScores { get; set; }
         public Dictionary<string, List<ParlayPick>> ParlayResults { get; set; }
+        public Dictionary<string, NflGameResults> NflGameResults { get; set; }
     }
 
     public record Pick(
@@ -53,4 +56,11 @@ namespace GoolsDev.App.Models
         int PropPoints,
         int WeekTotal,
         bool KeyPickCorrect);
+
+    public record CurrentPickemGame(
+        string HomeTeam,
+        int HomeScore,
+        string AwayTeam,
+        int AwayScore,
+        string GameStatus);
 }
