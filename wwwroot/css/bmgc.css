@@ -541,13 +541,13 @@ html
 
     .baldy-table .pick-result.win
     {
-        opacity: 0.3;
+        opacity: 0.4;
         color: #76C46C;
     }
 
     .baldy-table .pick-result.loss
     {
-        opacity: 0.3;
+        opacity: 0.4;
         color: #fc5353;
     }
 

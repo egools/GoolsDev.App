@@ -35,33 +35,17 @@
                     @foreach (var game in Model.NflGameResults)
                     {
                         weekPicks.NflPicks.TryGetValue(game.Key, out var pick);
-                        if (pick != null)
-                        {
-                            var rowClass = "pick-result ";
-                            if (game.Value.Started)
-                            {
-                                rowClass += game.Value.PickResults[pick];
-                            }
-
-                            if (game.Value.Complete)
-                            {
-                                rowClass += " complete";
-                            }
-                            <td>
-                                <span class="@rowClass">
-                                    @pick
-                                    @if (weekPicks.KeyPick == game.Key)
-                                    {
-                                        <text>🔑</text>
-                                    }
-                                </span>
+                        game.Value.PickResults.TryGetValue(pick, out var result);
+                        <td>
+                            <span class="pick-result @(result) @(game.Value.Complete ? "complete" : "")">
+                                @pick
+                                @if (weekPicks.KeyPick == game.Key)
+                                {
+                                    <text>🔑</text>
+                                }
+                            </span>
                                 
-                            </td>
-                        }
-                        else
-                        {
-                            <td></td>
-                        }
+                        </td>
                     }
                 </tr>
             }

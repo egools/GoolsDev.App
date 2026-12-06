@@ -34,7 +34,7 @@ namespace GoolsDev.App.Controllers
         }
 
         [Route("bmgc/pickem")]
-        [OutputCache(PolicyName = "Expire60m")]
+        [OutputCache]
         public async Task<IActionResult> Pickem()
         {
             var model = new PickemData();
@@ -52,7 +52,7 @@ namespace GoolsDev.App.Controllers
             model.PickerNames = pickemScoreboard.Pickers;
             model.PropResults = pickemScoreboard.PropResults;
             model.PickemScores = pickemScoreboard.PickemScores;
-            model.NflGameResults =  await GetCurrentGames(2026, 13);
+            model.NflGameResults = await GetCurrentGames(2026, 13);
             model.CurrentWeek = "13";
 
             return View("Pickem", model);
@@ -69,6 +69,7 @@ namespace GoolsDev.App.Controllers
             var games = await _cosmosPickemGames.GetPickemGames(year, week);
             var espnResult = await _espnNflService.GetNflRegularSeasonGames(year, week);
             var results = new Dictionary<string, NflGameResults>();
+            var needsUpdate = false;
 
             if (espnResult.Success)
             {
@@ -91,7 +92,7 @@ namespace GoolsDev.App.Controllers
                                 g.AwayTeam.ShortName == game.AwayTeam);
                         }
 
-                        if (gameResult != null)
+                        if (gameResult != null && !game.Complete)
                         {
                             game.GameId = gameResult.GameId;
                             game.AwayScore = gameResult.AwayTeam.Score;
@@ -117,7 +118,7 @@ namespace GoolsDev.App.Controllers
                                             0 => "push",
                                             > 0 => "win",
                                             < 0 => "loss",
-                                            _ => "not started"
+                                            _ => "pending"
                                         };
                                         game.PickResults[spreadText] = newResult;
                                     }
@@ -127,8 +128,11 @@ namespace GoolsDev.App.Controllers
                         results.Add(kvp.Key, game);
                     }
 
-                    gameDoc.Id = $"{gameDoc.Year}.{gameDoc.PickWeek}";
-                    //await _cosmosPickemGames.UpsertPickemGames(gameDoc);
+                    if (needsUpdate)
+                    {
+                        gameDoc.Id = $"{gameDoc.Year}.{gameDoc.PickWeek}";
+                        await _cosmosPickemGames.UpsertPickemGames(gameDoc);
+                    }
                 }
             }
 
@@ -157,7 +161,7 @@ namespace GoolsDev.App.Controllers
 
         private string GetGameStatus(EspnDataService.NflGameStatus status)
         {
-            if(status.Complete)
+            if (status.Complete)
             {
                 return "Final";
             }
