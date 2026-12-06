@@ -5,13 +5,14 @@
     <table>
         <thead>
             <tr>
-                <th rowspan="2"></th>
+                <th></th>
                 @foreach (var game in Model.NflGameResults)
                 {
-                    <th width="110px">@game.Key</th>
+                    <th style="min-width: 90px">@game.Key</th>
                 }
             </tr>
             <tr>
+                <th></th>
                 @foreach (var game in Model.NflGameResults)
                 {
                     <td style="text-align: center;">
@@ -49,11 +50,12 @@
                             <td>
                                 <span class="@rowClass">
                                     @pick
+                                    @if (weekPicks.KeyPick == game.Key)
+                                    {
+                                        <text>🔑</text>
+                                    }
                                 </span>
-                                @if(weekPicks.KeyPick == game.Key)
-                                {
-                                    <span>🔑</span>
-                                }
+                                
                             </td>
                         }
                         else
