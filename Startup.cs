@@ -1,5 +1,8 @@
-using GoolsDev.App.Cosmos;
+using Azure.Storage.Blobs;
+using EspnDataService;
 using GoolsDev.App.Models;
+using GoolsDev.App.Services;
+using GoolsDev.App.Services.Cosmos;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Hosting;
 using Microsoft.Azure.Cosmos;
@@ -7,6 +10,7 @@ using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 using System;
+using System.Text.Json;
 
 namespace GoolsDev.App
 {
@@ -22,6 +26,7 @@ namespace GoolsDev.App
         public void ConfigureServices(IServiceCollection services)
         {
             services.AddControllersWithViews();
+
             services.AddOptions<BmgcFantasyPlayoffsSettings>()
                 .BindConfiguration("BmgcFantasyPlayoffsSettings");
             services
@@ -43,19 +48,30 @@ namespace GoolsDev.App
                     builder.Expire(TimeSpan.FromMinutes(60)));
             });
 
-            services.AddSingleton<ICosmosGames, CosmosGames>()
+            services.AddMemoryCache()
+            .AddSingleton(_ => new BlobServiceClient(Configuration["StorageConnectionString"]))
+            .AddSingleton<PickemDataService>();
+
+            services
+                .AddSingleton<ICosmosNflGames, CosmosNflGames>()
                 .AddSingleton<ICosmosPlayerStats, CosmosPlayerStats>()
+                .AddSingleton<ICosmosPickemGames, CosmosPickemGames>()
+                .AddSingleton<IEspnNflService, EspnNflService>()
                 .AddSingleton(s =>
-            {
-                var section = Configuration.GetSection("CosmosSettings");
-                var endpoint = section["DbEndPoint"];
-                var key = section["DBKey"];
-                return new CosmosClient(endpoint, key,
-                new CosmosClientOptions
                 {
-                    SerializerOptions = new CosmosSerializationOptions { PropertyNamingPolicy = CosmosPropertyNamingPolicy.CamelCase },
+                    var section = Configuration.GetSection("CosmosSettings");
+                    var endpoint = section["DbEndPoint"];
+                    var key = section["DBKey"];
+                    return new CosmosClient(endpoint, key,
+                    new CosmosClientOptions
+                    {
+                        UseSystemTextJsonSerializerWithOptions = new JsonSerializerOptions
+                        {
+                            PropertyNamingPolicy = JsonNamingPolicy.CamelCase,
+                            DictionaryKeyPolicy = null
+                        }
+                    });
                 });
-            });
         }
 
         public void Configure(IApplicationBuilder app, IWebHostEnvironment env)

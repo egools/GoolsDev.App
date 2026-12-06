@@ -1,4 +1,7 @@
-﻿using GoolsDev.App.Models;
+﻿using EspnDataService;
+using GoolsDev.App.Models;
+using GoolsDev.App.Services;
+using GoolsDev.App.Services.Cosmos;
 using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.OutputCaching;
@@ -6,38 +9,52 @@ using System.Collections.Generic;
 using System.Diagnostics;
 using System.IO;
 using System.Text.Json;
+using System.Threading.Tasks;
 
 namespace GoolsDev.App.Controllers
 {
-    public class BmgcController : Controller
+    public class BmgcController(
+        IWebHostEnvironment env,
+        ICosmosPickemGames cosmosPickemGames,
+        IEspnNflService espnNflService,
+        PickemDataService pickemDataService) : Controller
     {
-        private readonly IWebHostEnvironment _env;
-        private readonly string _rootDataPath;
+        private readonly ICosmosPickemGames _cosmosPickemGames = cosmosPickemGames;
+        private readonly IEspnNflService _espnNflService = espnNflService;
+        private readonly IWebHostEnvironment _env = env;
+        private readonly PickemDataService _pickemDataService = pickemDataService;
+        private readonly string _rootDataPath = Path.Combine(env.ContentRootPath, "Data", "Pickem");
         private readonly JsonSerializerOptions _jsonOptions = new()
         {
             PropertyNameCaseInsensitive = true
         };
-
-        public BmgcController(IWebHostEnvironment env)
-        {
-            _env = env;
-            _rootDataPath = Path.Combine(_env.ContentRootPath, "Data", "Pickem");
-        }
 
         public IActionResult Index()
         {
             return Redirect("bmgc/playoffs");
         }
 
+        [Route("bmgc/loadgames")]
+        public async Task<IActionResult> LoadGames()
+        {
+            var weeks = GetDataFile<List<PickemGamesDocument>>("pickem_games_2026.json");
+
+            foreach (var weekPicks in weeks)
+            {
+                weekPicks.Id = $"{weekPicks.Year}.{weekPicks.PickWeek}";
+                await _cosmosPickemGames.UpsertPickemGames(weekPicks);
+            }
+
+            return Redirect("pickem");
+        }
+
         [Route("bmgc/pickem")]
         [OutputCache(PolicyName = "Expire60m")]
-        public IActionResult Pickem()
+        public async Task<IActionResult> Pickem()
         {
             var model = new PickemData();
-            
 
-            var chartDataPath = Path.Combine(_rootDataPath, "pickem_chart_data_2026.json");
-            model.ChartDataJson = System.IO.File.ReadAllText(chartDataPath);
+            model.ChartDataJson = await _pickemDataService.GetRawAsync("pickem/2026/chart_data.json");
 
             var parlayResults = GetDataFile<Dictionary<string, List<ParlayPick>>>("pickem_parlays_2026.json");
             model.ParlayResults = parlayResults;
@@ -45,7 +62,7 @@ namespace GoolsDev.App.Controllers
             var picks = GetDataFile<Dictionary<string, List<Pick>>>("pickem_picks_2026.json");
             model.Picks = picks;
 
-            var pickemScoreboard =GetDataFile<PickemScoreboard>("pickem_scores_2026.json");
+            var pickemScoreboard = GetDataFile<PickemScoreboard>("pickem_scores_2026.json");
             model.Weeks = pickemScoreboard.Weeks;
             model.PickerNames = pickemScoreboard.Pickers;
             model.PropResults = pickemScoreboard.PropResults;

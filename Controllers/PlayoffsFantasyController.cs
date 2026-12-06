@@ -1,5 +1,5 @@
-﻿using GoolsDev.App.Cosmos;
-using GoolsDev.App.Models;
+﻿using GoolsDev.App.Models;
+using GoolsDev.App.Services.Cosmos;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.OutputCaching;
 using Microsoft.Extensions.Caching.Memory;
@@ -8,7 +8,6 @@ using Microsoft.Extensions.Options;
 using System;
 using System.Collections.Generic;
 using System.Linq;
-using System.Numerics;
 using System.Text.Json;
 using System.Threading.Tasks;
 
@@ -20,14 +19,14 @@ namespace GoolsDev.App.Controllers
     public class PlayoffsFantasyController(
         ILogger<BmgcController> logger,
         ICosmosPlayerStats cosmosPlayerStats,
-        ICosmosGames cosmosGames,
+        ICosmosNflGames cosmosGames,
         IOptions<BmgcFantasyPlayoffsSettings> options,
         IMemoryCache memoryCache
             ) : Controller
     {
         private readonly ILogger<BmgcController> _logger = logger;
         private readonly ICosmosPlayerStats _cosmosPlayerStats = cosmosPlayerStats;
-        private readonly ICosmosGames _cosmosGames = cosmosGames;
+        private readonly ICosmosNflGames _cosmosGames = cosmosGames;
         private readonly BmgcFantasyPlayoffsSettings _settings = options.Value;
         private readonly IMemoryCache _memoryCache = memoryCache;
         private readonly JsonSerializerOptions _jsonOptions = new()
@@ -40,7 +39,7 @@ namespace GoolsDev.App.Controllers
             var fantasySeason = GetFantasySeason(_settings.CurrentNflSeason);
             var playerIDs = GetUniquePlayerIds(fantasySeason);
             var playerStatDocs = await _cosmosPlayerStats.GetPlayerStats(_settings.CurrentNflSeason, playerIDs);
-            var gameDocs = await _cosmosGames.GetGames(_settings.CurrentNflSeason);
+            var gameDocs = await _cosmosGames.GetNflGames(_settings.CurrentNflSeason);
             PlayoffsFantasyLeaderboard leaderboard = fantasySeason.ScoringType switch
             {
                 ScoringType.Weekly => new PlayoffsFantasyWeeklyLeaderboard(fantasySeason.RosterPositions, (int)_settings.CurrentSeasonType),
@@ -64,7 +63,7 @@ namespace GoolsDev.App.Controllers
 
             var playerIDs = GetUniquePlayerIds(fantasySeason);
             var playerStatDocs = await _cosmosPlayerStats.GetPlayerStats(_settings.CurrentNflSeason, playerIDs);
-            var gameDocs = await _cosmosGames.GetGames(_settings.CurrentNflSeason);
+            var gameDocs = await _cosmosGames.GetNflGames(_settings.CurrentNflSeason);
             PlayoffsFantasyLeaderboard leaderboard = fantasySeason.ScoringType switch
             {
                 ScoringType.Weekly => new PlayoffsFantasyWeeklyLeaderboard(fantasySeason.RosterPositions, (int)_settings.CurrentSeasonType),

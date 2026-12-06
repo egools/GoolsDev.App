@@ -1,8 +1,6 @@
-﻿using GoolsDev.App.Cosmos;
-using System;
+﻿using GoolsDev.App.Services.Cosmos;
 using System.Collections.Generic;
 using System.Linq;
-using System.Numerics;
 
 namespace GoolsDev.App.Models
 {
