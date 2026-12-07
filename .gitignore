@@ -342,3 +342,11 @@ healthchecksdb
 /appsettings.json
 /Properties/ServiceDependencies/goolsdev-webapp - Zip Deploy/profile.arm.json
 /nuget.config
+/src/GoolsDev.Functions.FantasyFootball/local.settings.json
+/src/GoolsDev.Functions.FantasyFootball/Properties/ServiceDependencies
+/src/GoolsDev.Functions.FantasyFootball/Properties/serviceDependencies.func-goolsdev-ff - Zip Deploy.json
+/src/GoolsDev.Functions.FantasyFootball/Properties/serviceDependencies.func-goolsdev-ff - Zip Deploy1.json
+/src/GoolsDev.Functions.FantasyFootball/Properties/serviceDependencies.json
+/src/GoolsDev.Functions.FantasyFootball/Properties/serviceDependencies.local.json
+/src/GoolsDev.App/appsettings.Development.json
+/src/GoolsDev.App/appsettings.json
