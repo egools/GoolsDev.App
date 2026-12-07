@@ -1,6 +1,4 @@
-﻿using System.Collections.Generic;
-
-namespace GoolsDev.Web.Cosmos
+﻿namespace GoolsDev.Data.Cosmos.Models
 {
     public record NflPlayerStatsDocument(
         string Id,

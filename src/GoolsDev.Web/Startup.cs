@@ -1,8 +1,8 @@
 using Azure.Storage.Blobs;
 using EspnDataService;
+using GoolsDev.Data.BlobStorage;
+using GoolsDev.Data.Cosmos;
 using GoolsDev.Web.Models;
-using GoolsDev.Web.Services;
-using GoolsDev.Web.Services.Cosmos;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Hosting;
 using Microsoft.Azure.Cosmos;
@@ -50,7 +50,7 @@ namespace GoolsDev.Web
 
             services.AddMemoryCache()
             .AddSingleton(_ => new BlobServiceClient(Configuration["StorageConnectionString"]))
-            .AddSingleton<PickemDataService>();
+            .AddSingleton<PickemBlobService>();
 
             services
                 .AddSingleton<ICosmosNflGames, CosmosNflGames>()

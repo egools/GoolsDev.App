@@ -1,8 +1,7 @@
-﻿using Microsoft.Azure.Cosmos;
-using System.Collections.Generic;
-using System.Threading.Tasks;
+﻿using GoolsDev.Data.Cosmos.Models;
+using Microsoft.Azure.Cosmos;
 
-namespace GoolsDev.Web.Services.Cosmos
+namespace GoolsDev.Data.Cosmos
 {
     public class CosmosPickemGames(CosmosClient cosmosClient) : ICosmosPickemGames
     {

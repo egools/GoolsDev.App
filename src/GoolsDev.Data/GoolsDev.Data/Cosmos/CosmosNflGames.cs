@@ -1,9 +1,7 @@
-﻿using Microsoft.Azure.Cosmos;
-using System.Collections.Generic;
-using System.Linq;
-using System.Threading.Tasks;
+﻿using GoolsDev.Data.Cosmos.Models;
+using Microsoft.Azure.Cosmos;
 
-namespace GoolsDev.Web.Services.Cosmos
+namespace GoolsDev.Data.Cosmos
 {
     public class CosmosNflGames(CosmosClient cosmosClient) : ICosmosNflGames
     {
@@ -24,7 +22,7 @@ namespace GoolsDev.Web.Services.Cosmos
             while (resultSet.HasMoreResults)
             {
                 var response = await resultSet.ReadNextAsync();
-                games.AddRange(response.ToList());
+                games.AddRange([.. response]);
             }
             return games;
         }

@@ -1,4 +1,4 @@
-using GoolsDev.Web.Services.Cosmos;
+using GoolsDev.Data.Cosmos.Models;
 using System.Collections.Generic;
 namespace GoolsDev.Web.Models
 {

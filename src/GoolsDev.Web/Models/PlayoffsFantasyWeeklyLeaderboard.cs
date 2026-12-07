@@ -1,4 +1,4 @@
-﻿using GoolsDev.Web.Services.Cosmos;
+﻿using GoolsDev.Data.Cosmos.Models;
 using System;
 using System.Collections.Generic;
 using System.Linq;

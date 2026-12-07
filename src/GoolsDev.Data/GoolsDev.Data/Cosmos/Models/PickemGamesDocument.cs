@@ -1,6 +1,4 @@
-﻿using System.Collections.Generic;
-
-namespace GoolsDev.Web.Services.Cosmos
+﻿namespace GoolsDev.Data.Cosmos.Models
 {
     public class PickemGamesDocument
     {

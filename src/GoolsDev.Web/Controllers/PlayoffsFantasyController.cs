@@ -1,5 +1,5 @@
 ﻿using GoolsDev.Web.Models;
-using GoolsDev.Web.Services.Cosmos;
+using GoolsDev.Data.Cosmos;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.OutputCaching;
 using Microsoft.Extensions.Caching.Memory;
@@ -10,6 +10,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text.Json;
 using System.Threading.Tasks;
+using GoolsDev.Data.Cosmos.Models;
 
 namespace GoolsDev.Web.Controllers
 {

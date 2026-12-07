@@ -1,6 +1,4 @@
-﻿using System;
-
-namespace GoolsDev.Web.Cosmos
+﻿namespace GoolsDev.Data.Cosmos.Models
 {
     public record NflGameDocument
     (

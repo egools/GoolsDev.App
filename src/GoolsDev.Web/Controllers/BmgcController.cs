@@ -1,16 +1,14 @@
 ﻿using EspnDataService;
+using GoolsDev.Data.BlobStorage;
+using GoolsDev.Data.Cosmos;
+using GoolsDev.Data.Cosmos.Models;
 using GoolsDev.Web.Models;
-using GoolsDev.Web.Services;
-using GoolsDev.Web.Services.Cosmos;
-using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.OutputCaching;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Globalization;
-using System.IO;
 using System.Linq;
-using System.Text.Json;
 using System.Text.RegularExpressions;
 using System.Threading.Tasks;
 
@@ -19,11 +17,11 @@ namespace GoolsDev.Web.Controllers
     public partial class BmgcController(
         ICosmosPickemGames cosmosPickemGames,
         IEspnNflService espnNflService,
-        PickemDataService pickemDataService) : Controller
+        PickemBlobService pickemDataService) : Controller
     {
         private readonly ICosmosPickemGames _cosmosPickemGames = cosmosPickemGames;
         private readonly IEspnNflService _espnNflService = espnNflService;
-        private readonly PickemDataService _pickemDataService = pickemDataService;
+        private readonly PickemBlobService _pickemDataService = pickemDataService;
 
         [GeneratedRegex(@"^\s*(?<team>\S+)\s+(?<spread>[+-]?\d+(?:\.\d+)?)\s*$", RegexOptions.Compiled)]
         private static partial Regex SpreadPattern();
