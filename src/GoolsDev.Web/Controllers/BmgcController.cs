@@ -5,6 +5,7 @@ using GoolsDev.Data.Cosmos.Models;
 using GoolsDev.Web.Models;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.OutputCaching;
+using System;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Globalization;
@@ -25,6 +26,7 @@ namespace GoolsDev.Web.Controllers
 
         [GeneratedRegex(@"^\s*(?<team>\S+)\s+(?<spread>[+-]?\d+(?:\.\d+)?)\s*$", RegexOptions.Compiled)]
         private static partial Regex SpreadPattern();
+        private readonly TimeZoneInfo _easternStandardTime = TimeZoneInfo.FindSystemTimeZoneById("Eastern Standard Time");
 
         public IActionResult Index()
         {
@@ -173,7 +175,7 @@ namespace GoolsDev.Web.Controllers
                     3 => $"3rd {status.Clock}",
                     4 => $"4th {status.Clock}",
                     5 => $"OT {status.Clock}",
-                    _ => status.StartDate.ToString("ddd h:mm tt")
+                    _ => TimeZoneInfo.ConvertTime(status.StartDate, _easternStandardTime).ToString("ddd h:mmtt")
                 };
             }
         }
