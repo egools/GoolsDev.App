@@ -1,21 +1,16 @@
-﻿using Microsoft.Azure.Cosmos;
-using System.Threading.Tasks;
+﻿using GoolsDev.Data.Cosmos.Models;
+using Microsoft.Azure.Cosmos;
 
-namespace GoolsDev.Functions.FantasyFootball
+namespace GoolsDev.Data.Cosmos
 {
     public interface ICosmosFailedEspnCalls
     {
         Task<ItemResponse<FailedEspnCallDocument>> LogFailedCall(FailedEspnCallDocument failedCall);
     }
 
-    public class CosmosFailedEspnCalls : ICosmosFailedEspnCalls
+    public class CosmosFailedEspnCalls(CosmosClient cosmosClient) : ICosmosFailedEspnCalls
     {
-        private readonly Container _callsContainer;
-
-        public CosmosFailedEspnCalls(CosmosClient cosmosClient)
-        {
-            _callsContainer = cosmosClient.GetContainer("cosmos-bmgc-goolsdev", "failed-espn-calls");
-        }
+        private readonly Container _callsContainer = cosmosClient.GetContainer("cosmos-bmgc-goolsdev", "failed-espn-calls");
 
         public async Task<ItemResponse<FailedEspnCallDocument>> LogFailedCall(FailedEspnCallDocument failedCall)
         {

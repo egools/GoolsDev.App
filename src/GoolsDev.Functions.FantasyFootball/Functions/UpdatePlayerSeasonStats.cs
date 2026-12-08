@@ -1,5 +1,5 @@
 using EspnDataService;
-using GoolsDev.Functions.FantasyFootball.Services;
+using GoolsDev.Data.Cosmos;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Azure.Functions.Worker;

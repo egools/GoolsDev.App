@@ -7,12 +7,14 @@
         string TeamId,
         string TeamShortName,
         string FirstName,
-        string LastName,
-        string JerseyNumber,
-        string PositionId,
-        string Position,
-        List<NflPlayerStatline> Statlines
-    );
+        string LastName
+    )
+    {
+        public string JerseyNumber { get; set; }
+        public string PositionId { get; set; }
+        public string Position { get; set; }
+        public List<NflPlayerStatline> Statlines { get; set; } = [];
+    };
 
     public record NflPlayerStatline
     (
@@ -25,9 +27,11 @@
         int ReceivingYards,
         int ReceivingTouchdowns,
         int ReturnTouchdowns,
-        int FumblesLost,
-        int Week,
-        int SeasonType,
-        double FantasyPoints
-    );
+        int FumblesLost
+    )
+    {
+        public int Week { get; set; } = 0; //99 = total for season type
+        public int SeasonType { get; set; } = 0;
+        public double FantasyPoints { get; set; } = 0;
+    };
 }

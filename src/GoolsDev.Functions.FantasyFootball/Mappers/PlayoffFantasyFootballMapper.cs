@@ -1,4 +1,7 @@
 ﻿using EspnDataService;
+using GoolsDev.Data.Cosmos;
+using GoolsDev.Data.Cosmos.Models;
+using GoolsDev.Functions.FantasyFootball.Services;
 using Riok.Mapperly.Abstractions;
 
 namespace GoolsDev.Functions.FantasyFootball
@@ -9,7 +12,7 @@ namespace GoolsDev.Functions.FantasyFootball
         [MapProperty(nameof(NflGame.GameId), nameof(NflGameDocument.Id))]
         [MapPropertyFromSource(nameof(NflGameDocument.WeekId), Use = nameof(CreateWeekIdFromGame))]
         public partial NflGameDocument Map(NflGame nflGame, bool hadStatsPulled);
-        public string CreateWeekIdFromGame(NflGame nflGame) => Helpers.CreateWeekId(nflGame.Year, (int)nflGame.SeasonType, nflGame.Week);
+        public string CreateWeekIdFromGame(NflGame nflGame) => CosmosNflGames.CreateWeekId(nflGame.Year, (int)nflGame.SeasonType, nflGame.Week);
 
         [MapperIgnoreTarget(nameof(NflPlayerStatsDocument.JerseyNumber))]
         [MapperIgnoreTarget(nameof(NflPlayerStatsDocument.PositionId))]

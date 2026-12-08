@@ -1,16 +1,13 @@
-﻿using EspnDataService;
+﻿
+using EspnDataService;
 using System;
 using System.Collections.Immutable;
 
-namespace GoolsDev.Functions.FantasyFootball
+namespace GoolsDev.Functions.FantasyFootball.Services
 {
     public static class Helpers
     {
         public static ImmutableHashSet<int> OffensiveSkillPositions = ImmutableHashSet.Create(1, 7, 8, 9, 10, 50, 70, 100, 101, 102, 103, 104, 111, 219);
-
-        public static string CreatePlayerId(string playerId, string teamId, int year) => $"{playerId}.{teamId}.{year}";
-
-        public static string CreateWeekId(int year, int seasonType, int week) => $"{year}.{seasonType}.{week}";
 
         public static bool IsOffensivePlayer(this NflRosterPlayer player)
         {

@@ -1,4 +1,5 @@
 using EspnDataService;
+using GoolsDev.Data.Cosmos;
 using GoolsDev.Functions.FantasyFootball;
 using GoolsDev.Functions.FantasyFootball.Models.BigTenSurvivor;
 using GoolsDev.Functions.FantasyFootball.Services;
@@ -42,7 +43,7 @@ var host = new HostBuilder()
         .AddSingleton<IGoogleSheetsService, GoogleSheetsService>()
         .AddSingleton<IBigTenGameDataService, BigTenGameDataService>()
         .AddSingleton<IGitHubCommitHandler, GitHubCommitHandler>()
-        .AddSingleton<ICosmosGames, CosmosGames>()
+        .AddSingleton<ICosmosNflGames, CosmosNflGames>()
         .AddSingleton<ICosmosPlayerStats, CosmosPlayerStats>()
         .AddSingleton<ICosmosFailedEspnCalls, CosmosFailedEspnCalls>()
         .AddSingleton(s =>

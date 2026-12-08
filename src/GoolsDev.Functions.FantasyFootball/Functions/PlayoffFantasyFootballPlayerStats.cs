@@ -1,5 +1,7 @@
 using EspnDataService;
-using GoolsDev.Functions.FantasyFootball.Services;
+using GoolsDev.Data;
+using GoolsDev.Data.Cosmos;
+using GoolsDev.Data.Cosmos.Models;
 using Microsoft.Azure.Functions.Worker;
 using Microsoft.Extensions.Logging;
 using System;
@@ -11,14 +13,14 @@ namespace GoolsDev.Functions.FantasyFootball
     public class PlayoffFantasyFootbalPlayerStats
     {
         private readonly IEspnNflService _espnService;
-        private readonly ICosmosGames _cosmosGames;
+        private readonly ICosmosNflGames _cosmosGames;
         private readonly ICosmosPlayerStats _cosmosPlayerStats;
         private readonly ICosmosFailedEspnCalls _failedCalls;
         private PlayoffFantasyFootballMapper _mapper;
 
         public PlayoffFantasyFootbalPlayerStats(
             IEspnNflService espnService,
-            ICosmosGames cosmosGames,
+            ICosmosNflGames cosmosGames,
             ICosmosPlayerStats cosmosPlayerStats,
             ICosmosFailedEspnCalls failedCalls)
         {
@@ -64,7 +66,7 @@ namespace GoolsDev.Functions.FantasyFootball
                 return;
             }
 
-            var oldGames = await _cosmosGames.GetGames(year, 3, week);
+            var oldGames = await _cosmosGames.GetNflGames(year, 3, week);
             foreach (var oldGame in oldGames)
             {
                 if (oldGame.HadStatsPulled && oldGame.Status.Complete)
@@ -132,7 +134,7 @@ namespace GoolsDev.Functions.FantasyFootball
 
                             playerDoc = _mapper.Map(
                                 player: player,
-                                id: Helpers.CreatePlayerId(player.PlayerId, team.TeamId, newGame.Year),
+                                id: _cosmosPlayerStats.CreatePlayerId(player.PlayerId, team.TeamId, newGame.Year),
                                 year: newGame.Year,
                                 teamId: team.TeamId,
                                 teamShortName: team.ShortName);

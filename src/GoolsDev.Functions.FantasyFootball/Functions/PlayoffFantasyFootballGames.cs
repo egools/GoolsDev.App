@@ -1,4 +1,7 @@
 using EspnDataService;
+using GoolsDev.Data;
+using GoolsDev.Data.Cosmos;
+using GoolsDev.Data.Cosmos.Models;
 using GoolsDev.Functions.FantasyFootball.Services;
 using Microsoft.Azure.Functions.Worker;
 using Microsoft.Extensions.Logging;
@@ -11,12 +14,12 @@ namespace GoolsDev.Functions.FantasyFootball
 {
     public class PlayoffFantasyFootballGames(
         IEspnNflService espnService,
-        ICosmosGames cosmosGames,
+        ICosmosNflGames cosmosGames,
         ICosmosPlayerStats cosmosPlayerStats,
         ICosmosFailedEspnCalls failedCalls)
     {
         private readonly IEspnNflService _espnService = espnService;
-        private readonly ICosmosGames _cosmosGames = cosmosGames;
+        private readonly ICosmosNflGames _cosmosGames = cosmosGames;
         private readonly ICosmosPlayerStats _cosmosPlayerStats = cosmosPlayerStats;
         private readonly ICosmosFailedEspnCalls _failedCalls = failedCalls;
         private PlayoffFantasyFootballMapper _mapper = new();
@@ -64,7 +67,7 @@ namespace GoolsDev.Functions.FantasyFootball
 
                 var existingPlayers = await _cosmosPlayerStats.GetGamePlayerDocs(gameDoc.HomeTeam.TeamId, gameDoc.AwayTeam.TeamId, year);
                 var missingPlayers = new List<NflPlayerStatsDocument>();
-                async Task GetMissingPlayers(NflGameTeam team)
+                async Task GetMissingPlayers(Data.Cosmos.Models.NflGameTeam team)
                 {
                     if (!team.IsActive) return;
 
@@ -76,7 +79,7 @@ namespace GoolsDev.Functions.FantasyFootball
 
                         missingPlayers.Add(_mapper.Map(
                             player: player,
-                            id: Helpers.CreatePlayerId(player.PlayerId, roster.Team.TeamId, year),
+                            id: _cosmosPlayerStats.CreatePlayerId(player.PlayerId, roster.Team.TeamId, year),
                             year: year,
                             teamId: roster.Team.TeamId,
                             teamShortName: roster.Team.ShortName));

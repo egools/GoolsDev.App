@@ -58,7 +58,7 @@ namespace GoolsDev.Web.Models
 
     public record LeaderboardStatline : NflPlayerStatline
     {
-        public LeaderboardStatline() : base(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0) { }
+        public LeaderboardStatline() : base(0, 0, 0, 0, 0, 0, 0, 0, 0, 0) { }
         public LeaderboardStatline(NflPlayerStatline original) : base(original) { }
         public string GameStatus { get; set; }
         public bool HasGame { get; set; }

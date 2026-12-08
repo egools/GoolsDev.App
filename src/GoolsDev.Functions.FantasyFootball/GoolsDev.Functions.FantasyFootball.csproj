@@ -19,6 +19,9 @@
 		<PackageReference Include="YahooFantasyService" Version="1.1.0" />
 	</ItemGroup>
 	<ItemGroup>
+	  <ProjectReference Include="..\GoolsDev.Data\GoolsDev.Data\GoolsDev.Data.csproj" />
+	</ItemGroup>
+	<ItemGroup>
 	  <Reference Include="FantasyComponents">
 	    <HintPath>..\..\..\GoolsDev.Data.FantasyFootball\FantasyRepo.SQL\bin\Release\net7.0\FantasyComponents.dll</HintPath>
 	  </Reference>

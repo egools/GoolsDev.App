@@ -1,6 +1,4 @@
-﻿using System;
-
-namespace GoolsDev.Functions.FantasyFootball
+﻿namespace GoolsDev.Data.Cosmos.Models
 {
     public record FailedEspnCallDocument(
         Guid Id,

@@ -1,4 +1,5 @@
 using EspnDataService;
+using GoolsDev.Data.Cosmos;
 using GoolsDev.Functions.FantasyFootball.Services;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
@@ -47,7 +48,7 @@ namespace GoolsDev.Functions.FantasyFootball.Functions
 
                     var playerDoc = _mapper.Map(
                         player: player,
-                        id: Helpers.CreatePlayerId(player.PlayerId, roster.Team.TeamId, year),
+                        id: _cosmosPlayerStats.CreatePlayerId(player.PlayerId, roster.Team.TeamId, year),
                         year: year,
                         teamId: roster.Team.TeamId,
                         teamShortName: roster.Team.ShortName);
