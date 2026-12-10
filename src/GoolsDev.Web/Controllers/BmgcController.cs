@@ -126,6 +126,6 @@ namespace GoolsDev.Web.Controllers
             return results;
         }
 
-        private void UpdateScores()
+        //private void UpdateScores()
     }
 }

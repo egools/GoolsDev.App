@@ -1,5 +1,5 @@
 {
-  "weeks": [ "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12.1", "12.2" ],
+  "weeks": [ "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12.1", "12.2", "13" ],
   "pickers": [
     "Spencer",
     "Brandon",
@@ -276,6 +276,28 @@
         "Marc": 327,
         "Snow": 328
       }
+    },
+    "13": {
+      "prop": "Milton pass+rush",
+      "actualYardage": 151,
+      "closestMiss": 62,
+      "winners": [
+        "Marc"
+      ],
+      "guesses": {
+        "Marc": 213,
+        "Dan": 234,
+        "Gools": 243,
+        "Kranker": 245,
+        "Brandon": 247,
+        "Jeff": 250,
+        "Spencer": 250,
+        "Snow": 268,
+        "Zach": 276,
+        "Bailey": 282,
+        "Beast": 288,
+        "Tyler": 321
+      }
     }
   },
   "pickemScores": {
@@ -371,11 +393,18 @@
           "propPoints": 0,
           "weekTotal": 2,
           "keyPickCorrect": false
+        },
+        "13": {
+          "gamePoints": 5,
+          "yardageGuess": 250,
+          "propPoints": 0,
+          "weekTotal": 5,
+          "keyPickCorrect": true
         }
       },
-      "gamePoints": 57,
+      "gamePoints": 62,
       "propPoints": 4,
-      "totalPoints": 61
+      "totalPoints": 66
     },
     "Brandon": {
       "weekResults": {
@@ -469,11 +498,18 @@
           "propPoints": 0,
           "weekTotal": 7,
           "keyPickCorrect": true
+        },
+        "13": {
+          "gamePoints": 3,
+          "yardageGuess": 247,
+          "propPoints": 0,
+          "weekTotal": 3,
+          "keyPickCorrect": false
         }
       },
-      "gamePoints": 65,
+      "gamePoints": 68,
       "propPoints": 2,
-      "totalPoints": 67
+      "totalPoints": 70
     },
     "Gools": {
       "weekResults": {
@@ -567,11 +603,18 @@
           "propPoints": 0,
           "weekTotal": 6,
           "keyPickCorrect": true
+        },
+        "13": {
+          "gamePoints": 4,
+          "yardageGuess": 243,
+          "propPoints": 0,
+          "weekTotal": 4,
+          "keyPickCorrect": true
         }
       },
-      "gamePoints": 65,
+      "gamePoints": 69,
       "propPoints": 2,
-      "totalPoints": 67
+      "totalPoints": 71
     },
     "Bailey": {
       "weekResults": {
@@ -665,11 +708,18 @@
           "propPoints": 0,
           "weekTotal": 4,
           "keyPickCorrect": true
+        },
+        "13": {
+          "gamePoints": 3,
+          "yardageGuess": 282,
+          "propPoints": 0,
+          "weekTotal": 3,
+          "keyPickCorrect": false
         }
       },
-      "gamePoints": 64,
+      "gamePoints": 67,
       "propPoints": 0,
-      "totalPoints": 64
+      "totalPoints": 67
     },
     "Jeff": {
       "weekResults": {
@@ -763,11 +813,18 @@
           "propPoints": 0,
           "weekTotal": 6,
           "keyPickCorrect": true
+        },
+        "13": {
+          "gamePoints": 6,
+          "yardageGuess": 250,
+          "propPoints": 0,
+          "weekTotal": 6,
+          "keyPickCorrect": true
         }
       },
-      "gamePoints": 57,
+      "gamePoints": 63,
       "propPoints": 4,
-      "totalPoints": 61
+      "totalPoints": 67
     },
     "Tyler": {
       "weekResults": {
@@ -861,11 +918,18 @@
           "propPoints": 0,
           "weekTotal": 4,
           "keyPickCorrect": false
+        },
+        "13": {
+          "gamePoints": 4,
+          "yardageGuess": 321,
+          "propPoints": 0,
+          "weekTotal": 4,
+          "keyPickCorrect": true
         }
       },
-      "gamePoints": 56,
+      "gamePoints": 60,
       "propPoints": 2,
-      "totalPoints": 58
+      "totalPoints": 62
     },
     "Beast": {
       "weekResults": {
@@ -959,11 +1023,18 @@
           "propPoints": 0,
           "weekTotal": 2,
           "keyPickCorrect": false
+        },
+        "13": {
+          "gamePoints": 5,
+          "yardageGuess": 288,
+          "propPoints": 0,
+          "weekTotal": 5,
+          "keyPickCorrect": false
         }
       },
-      "gamePoints": 47,
+      "gamePoints": 52,
       "propPoints": 4,
-      "totalPoints": 51
+      "totalPoints": 56
     },
     "Dan": {
       "weekResults": {
@@ -1057,11 +1128,18 @@
           "propPoints": 0,
           "weekTotal": 4,
           "keyPickCorrect": true
+        },
+        "13": {
+          "gamePoints": 6,
+          "yardageGuess": 234,
+          "propPoints": 0,
+          "weekTotal": 6,
+          "keyPickCorrect": true
         }
       },
-      "gamePoints": 53,
+      "gamePoints": 59,
       "propPoints": 0,
-      "totalPoints": 53
+      "totalPoints": 59
     },
     "Zach": {
       "weekResults": {
@@ -1155,11 +1233,18 @@
           "propPoints": 0,
           "weekTotal": 5,
           "keyPickCorrect": true
+        },
+        "13": {
+          "gamePoints": 4,
+          "yardageGuess": 276,
+          "propPoints": 0,
+          "weekTotal": 4,
+          "keyPickCorrect": false
         }
       },
-      "gamePoints": 52,
+      "gamePoints": 56,
       "propPoints": 4,
-      "totalPoints": 56
+      "totalPoints": 60
     },
     "Snow": {
       "weekResults": {
@@ -1253,11 +1338,18 @@
           "propPoints": 0,
           "weekTotal": 2,
           "keyPickCorrect": false
+        },
+        "13": {
+          "gamePoints": 2,
+          "yardageGuess": 268,
+          "propPoints": 0,
+          "weekTotal": 2,
+          "keyPickCorrect": false
         }
       },
-      "gamePoints": 51,
+      "gamePoints": 53,
       "propPoints": 2,
-      "totalPoints": 53
+      "totalPoints": 55
     },
     "Marc": {
       "weekResults": {
@@ -1351,11 +1443,18 @@
           "propPoints": 0,
           "weekTotal": 7,
           "keyPickCorrect": true
+        },
+        "13": {
+          "gamePoints": 5,
+          "yardageGuess": 213,
+          "propPoints": 2,
+          "weekTotal": 7,
+          "keyPickCorrect": true
         }
       },
-      "gamePoints": 50,
-      "propPoints": 4,
-      "totalPoints": 54
+      "gamePoints": 55,
+      "propPoints": 6,
+      "totalPoints": 61
     },
     "Kranker": {
       "weekResults": {
@@ -1442,11 +1541,18 @@
           "propPoints": 0,
           "weekTotal": 4,
           "keyPickCorrect": true
+        },
+        "13": {
+          "gamePoints": 5,
+          "yardageGuess": 245,
+          "propPoints": 0,
+          "weekTotal": 5,
+          "keyPickCorrect": true
         }
       },
-      "gamePoints": 51,
+      "gamePoints": 52,
       "propPoints": 0,
-      "totalPoints": 51
+      "totalPoints": 52
     }
   }
 }

@@ -64,6 +64,11 @@
 			"week": "12.2",
 			"player": "Cam Skattebo",
 			"scored": false
+		},
+		{
+			"week": "13",
+			"player": "CeeDee Lamb",
+			"scored": true
 		}
 	],
 	"Beast": [
@@ -131,6 +136,11 @@
 			"week": "12.2",
 			"player": "George Kittle",
 			"scored": true
+		},
+		{
+			"week": "13",
+			"player": "Joe Burrow",
+			"scored": false
 		}
 	],
 	"Brandon": [
@@ -197,6 +207,11 @@
 		{
 			"week": "12.2",
 			"player": "Quinshon Judkins",
+			"scored": false
+		},
+		{
+			"week": "13",
+			"player": "Jadarian Price",
 			"scored": false
 		}
 	],
@@ -265,6 +280,11 @@
 			"week": "12.2",
 			"player": "Jaxon Smith-Njigba",
 			"scored": true
+		},
+		{
+			"week": "13",
+			"player": "Joe Milton",
+			"scored": false
 		}
 	],
 	"Gools": [
@@ -331,6 +351,11 @@
 		{
 			"week": "12.2",
 			"player": "Travis Etienne Jr.",
+			"scored": false
+		},
+		{
+			"week": "13",
+			"player": "Jaylen Waddle",
 			"scored": false
 		}
 	],
@@ -399,6 +424,11 @@
 			"week": "12.2",
 			"player": "Nico Collins",
 			"scored": false
+		},
+		{
+			"week": "13",
+			"player": "Chuba Hubbard",
+			"scored": false
 		}
 	],
 	"Kranker": [
@@ -451,6 +481,11 @@
 			"week": "12.2",
 			"player": "Bucky Irving",
 			"scored": true
+		},
+		{
+			"week": "13",
+			"player": "Josh Jacobs",
+			"scored": false
 		}
 	],
 	"Marc": [
@@ -518,6 +553,11 @@
 			"week": "12.2",
 			"player": "Justin Jefferson",
 			"scored": false
+		},
+		{
+			"week": "13",
+			"player": "Ja'Marr Chase",
+			"scored": false
 		}
 	],
 	"Snow": [
@@ -583,6 +623,11 @@
 		},
 		{
 			"week": "12.2",
+			"player": "Chig Okonkwo",
+			"scored": false
+		},
+		{
+			"week": "13",
 			"player": "Chig Okonkwo",
 			"scored": false
 		}
@@ -652,6 +697,11 @@
 			"week": "12.2",
 			"player": "Darren Waller",
 			"scored": false
+		},
+		{
+			"week": "13",
+			"player": "Rome Odunze",
+			"scored": true
 		}
 	],
 	"Tyler": [
@@ -719,6 +769,11 @@
 			"week": "12.2",
 			"player": "Mike Evans",
 			"scored": false
+		},
+		{
+			"week": "13",
+			"player": "Joe Milton",
+			"scored": false
 		}
 	],
 	"Zach": [
@@ -785,6 +840,11 @@
 		{
 			"week": "12.2",
 			"player": "Brock Bowers",
+			"scored": false
+		},
+		{
+			"week": "13",
+			"player": "Jadarian Price",
 			"scored": false
 		}
 	]

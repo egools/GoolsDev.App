@@ -36,7 +36,7 @@
                     @foreach (var week in Model.Weeks)
                     {
                         var pick = Model.ParlayResults[picker].FirstOrDefault(p => p.Week == week);
-                        if (pick != null)
+                            if (pick != null)
                         {
                             <td class="@(pick.Scored ? "hit" : "miss")">@pick.Player</td>
                         }
