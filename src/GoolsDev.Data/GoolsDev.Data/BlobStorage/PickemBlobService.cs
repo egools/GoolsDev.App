@@ -1,4 +1,5 @@
 ﻿using Azure.Storage.Blobs;
+using Azure.Storage.Blobs.Models;
 using Microsoft.Extensions.Caching.Memory;
 using System.Collections.Concurrent;
 using System.Text.Json;
@@ -23,7 +24,6 @@ namespace GoolsDev.Data.BlobStorage
             await gate.WaitAsync();
             try
             {
-                // Re-check: another request may have filled the cache while we waited
                 if (cache.TryGetValue(blobName, out cached))
                     return cached;
 
@@ -63,6 +63,32 @@ namespace GoolsDev.Data.BlobStorage
             {
                 gate.Release();
             }
+        }
+
+        public async Task UploadAsync<T>(string blobName, T value, CancellationToken ct = default)
+        {
+            var content = BinaryData.FromObjectAsJson(value, _jsonOptions);
+            await UploadBlobAsync(blobName, content, ct);
+        }
+
+        public async Task UploadRawAsync(string blobName, string json, CancellationToken ct = default)
+        {
+            using (JsonDocument.Parse(json)) { }
+
+            await UploadBlobAsync(blobName, BinaryData.FromString(json), ct);
+        }
+
+        private async Task UploadBlobAsync(string blobName, BinaryData content, CancellationToken ct)
+        {
+            var options = new BlobUploadOptions
+            {
+                HttpHeaders = new BlobHttpHeaders { ContentType = "application/json" }
+            };
+
+            await _container.GetBlobClient(blobName).UploadAsync(content, options, ct);
+
+            cache.Remove(blobName);
+            cache.Remove($"raw:{blobName}");
         }
     }
 }

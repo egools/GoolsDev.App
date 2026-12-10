@@ -12,7 +12,7 @@ namespace GoolsDev.Web.Models
         public Dictionary<string, PropResult> PropResults { get; set; }
         public Dictionary<string, PickemScore> PickemScores { get; set; }
         public Dictionary<string, List<ParlayPick>> ParlayResults { get; set; }
-        public Dictionary<string, NflGameResults> NflGameResults { get; set; }
+        public Dictionary<string, NflGamePickemResults> NflGameResults { get; set; }
     }
 
     public record Pick(

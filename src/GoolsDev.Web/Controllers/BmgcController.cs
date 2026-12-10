@@ -1,4 +1,5 @@
 ﻿using EspnDataService;
+using GoolsDev.Data;
 using GoolsDev.Data.BlobStorage;
 using GoolsDev.Data.Cosmos;
 using GoolsDev.Data.Cosmos.Models;
@@ -15,7 +16,7 @@ using System.Threading.Tasks;
 
 namespace GoolsDev.Web.Controllers
 {
-    public partial class BmgcController(
+    public class BmgcController(
         ICosmosPickemGames cosmosPickemGames,
         IEspnNflService espnNflService,
         PickemBlobService pickemDataService) : Controller
@@ -23,10 +24,6 @@ namespace GoolsDev.Web.Controllers
         private readonly ICosmosPickemGames _cosmosPickemGames = cosmosPickemGames;
         private readonly IEspnNflService _espnNflService = espnNflService;
         private readonly PickemBlobService _pickemDataService = pickemDataService;
-
-        [GeneratedRegex(@"^\s*(?<team>\S+)\s+(?<spread>[+-]?\d+(?:\.\d+)?)\s*$", RegexOptions.Compiled)]
-        private static partial Regex SpreadPattern();
-        private readonly TimeZoneInfo _easternStandardTime = TimeZoneInfo.FindSystemTimeZoneById("Eastern Standard Time");
 
         public IActionResult Index()
         {
@@ -37,9 +34,10 @@ namespace GoolsDev.Web.Controllers
         [OutputCache]
         public async Task<IActionResult> Pickem()
         {
-            var model = new PickemData();
-
-            model.ChartDataJson = await _pickemDataService.GetRawAsync("pickem/2026/chart_data.json");
+            var model = new PickemData
+            {
+                ChartDataJson = await _pickemDataService.GetRawAsync("pickem/2026/chart_data.json")
+            };
 
             var parlayResults = await _pickemDataService.GetAsync<Dictionary<string, List<ParlayPick>>>("pickem/2026/parlays.json");
             model.ParlayResults = parlayResults;
@@ -64,11 +62,11 @@ namespace GoolsDev.Web.Controllers
             return View(new ErrorViewModel { RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier });
         }
 
-        private async Task<Dictionary<string, NflGameResults>> GetCurrentGames(int year, int week)
+        private async Task<Dictionary<string, NflGamePickemResults>> GetCurrentGames(int year, int week)
         {
             var games = await _cosmosPickemGames.GetPickemGames(year, week);
             var espnResult = await _espnNflService.GetNflRegularSeasonGames(year, week);
-            var results = new Dictionary<string, NflGameResults>();
+            var results = new Dictionary<string, NflGamePickemResults>();
             var needsUpdate = false;
 
             if (espnResult.Success)
@@ -98,7 +96,11 @@ namespace GoolsDev.Web.Controllers
                             game.AwayScore = gameResult.AwayTeam.Score;
                             game.HomeScore = gameResult.HomeTeam.Score;
                             game.Complete = gameResult.Status.Complete;
-                            game.Status = GetGameStatus(gameResult.Status);
+                            game.Status = NflGameHelper.GetGameStatus(
+                                gameResult.Status.Complete,
+                                gameResult.Status.Period,
+                                gameResult.Status.Clock,
+                                gameResult.Status.StartDate);
                             game.Started = false;
 
                             if (gameResult.Status.Period > 0)
@@ -107,22 +109,7 @@ namespace GoolsDev.Web.Controllers
                                 game.Started = true;
                                 foreach (var spreadText in game.PickResults.Keys)
                                 {
-                                    if (TryParseSpread(spreadText, out var team, out var spread))
-                                    {
-                                        var currentSpread = game.HomeTeam == team
-                                            ? game.HomeScore - game.AwayScore
-                                            : game.AwayScore - game.HomeScore;
-                                        var r = currentSpread + spread;
-
-                                        var newResult = r switch
-                                        {
-                                            0 => "push",
-                                            > 0 => "win",
-                                            < 0 => "loss",
-                                            _ => "pending"
-                                        };
-                                        game.PickResults[spreadText] = newResult;
-                                    }
+                                    game.PickResults[spreadText] = NflGameHelper.EvaluateSpread(game, spreadText);
                                 }
                             }
                         }
@@ -131,7 +118,6 @@ namespace GoolsDev.Web.Controllers
 
                     if (needsUpdate)
                     {
-                        gameDoc.Id = $"{gameDoc.Year}.{gameDoc.PickWeek}";
                         await _cosmosPickemGames.UpsertPickemGames(gameDoc);
                     }
                 }
@@ -140,44 +126,6 @@ namespace GoolsDev.Web.Controllers
             return results;
         }
 
-        private static bool TryParseSpread(string input, out string team, out double spread)
-        {
-            team = null;
-            spread = 0;
-
-            if (string.IsNullOrWhiteSpace(input))
-                return false;
-
-            var match = SpreadPattern().Match(input);
-            if (!match.Success)
-                return false;
-
-            team = match.Groups["team"].Value;
-            return double.TryParse(
-                match.Groups["spread"].Value,
-                NumberStyles.Float,
-                CultureInfo.InvariantCulture,
-                out spread);
-        }
-
-        private string GetGameStatus(EspnDataService.NflGameStatus status)
-        {
-            if (status.Complete)
-            {
-                return "Final";
-            }
-            else
-            {
-                return status.Period switch
-                {
-                    1 => $"1st {status.Clock}",
-                    2 => $"2nd {status.Clock}",
-                    3 => $"3rd {status.Clock}",
-                    4 => $"4th {status.Clock}",
-                    5 => $"OT {status.Clock}",
-                    _ => TimeZoneInfo.ConvertTime(status.StartDate, _easternStandardTime).ToString("ddd h:mmtt")
-                };
-            }
-        }
+        private void UpdateScores()
     }
 }
