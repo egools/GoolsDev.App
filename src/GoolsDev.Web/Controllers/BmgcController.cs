@@ -6,6 +6,7 @@ using GoolsDev.Data.Cosmos.Models;
 using GoolsDev.Web.Models;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.OutputCaching;
+using Microsoft.Extensions.Configuration;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Linq;
@@ -16,15 +17,19 @@ namespace GoolsDev.Web.Controllers;
 public class BmgcController(
     ICosmosPickemGames cosmosPickemGames,
     IEspnNflService espnNflService,
-    PickemBlobService pickemDataService) : Controller
+    IPickemBlobService pickemDataService,
+    IConfiguration config) : Controller
 {
     private readonly ICosmosPickemGames _cosmosPickemGames = cosmosPickemGames;
     private readonly IEspnNflService _espnNflService = espnNflService;
-    private readonly PickemBlobService _pickemDataService = pickemDataService;
+    private readonly IPickemBlobService _pickemDataService = pickemDataService;
+
+    private readonly int _defaultPickemYear = config.GetValue<int?>("DefaultPickemYear") ?? 2026;
+    private readonly int _currentPickemWeek = config.GetValue<int?>("CurrentPickemWeek") ?? 14;
 
     public IActionResult Index()
     {
-        return Redirect("bmgc/playoffs");
+        return Redirect("bmgc/pickem");
     }
 
     [Route("bmgc/pickem")]
@@ -33,28 +38,28 @@ public class BmgcController(
     {
         var model = new PickemData
         {
-            ChartDataJson = await _pickemDataService.GetRawAsync("pickem/2026/chart_data.json")
+            ChartDataJson = await _pickemDataService.GetRawAsync($"pickem/{_defaultPickemYear}/chart_data.json")
         };
 
-        var parlayResults = await _pickemDataService.GetAsync<Dictionary<string, List<ParlayPick>>>("pickem/2026/parlays.json");
+        var parlayResults = await _pickemDataService.GetAsync<Dictionary<string, List<ParlayPick>>>($"pickem/{_defaultPickemYear}/parlays.json");
         model.ParlayResults = parlayResults;
 
-        var picks = await _pickemDataService.GetAsync<Dictionary<string, List<Pick>>>("pickem/2026/picks.json");
+        var picks = await _pickemDataService.GetAsync<Dictionary<string, List<Pick>>>($"pickem/{_defaultPickemYear}/picks.json");
         model.Picks = picks;
 
-        var pickemScoreboard = await _pickemDataService.GetAsync<PickemScoreboard>("pickem/2026/scores.json");
+        var pickemScoreboard = await _pickemDataService.GetAsync<PickemScoreboard>($"pickem/{_defaultPickemYear}/scores.json");
         model.Weeks = pickemScoreboard.Weeks;
         model.PickerNames = pickemScoreboard.Pickers;
         model.PropResults = pickemScoreboard.PropResults;
         model.PickemScores = pickemScoreboard.PickemScores;
-        model.NflGameResults = await GetCurrentGames(2026, 13);
-        model.CurrentWeek = "13";
+        model.NflGameResults = await GetCurrentGames(_defaultPickemYear, _currentPickemWeek);
+        model.CurrentWeek = _currentPickemWeek.ToString();
 
         return View("Pickem", model);
     }
 
     [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
-    public IActionResult Error()
+    public IActionResult Error() 
     {
         return View(new ErrorViewModel { RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier });
     }
@@ -93,7 +98,7 @@ public class BmgcController(
                         game.AwayScore = gameResult.AwayTeam.Score;
                         game.HomeScore = gameResult.HomeTeam.Score;
                         game.Complete = gameResult.Status.Complete;
-                        game.Status = NflGameHelper.GetGameStatus(
+                        game.Status = NflGameHelper.BuildGameStatus(
                             gameResult.Status.Complete,
                             gameResult.Status.Period,
                             gameResult.Status.Clock,
@@ -123,5 +128,4 @@ public class BmgcController(
         return results;
     }
 
-    //private void UpdateScores()
 }

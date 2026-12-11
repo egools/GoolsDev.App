@@ -50,7 +50,7 @@ public class Startup
 
         services.AddMemoryCache()
         .AddSingleton(_ => new BlobServiceClient(Configuration["StorageConnectionString"]))
-        .AddSingleton<PickemBlobService>();
+        .AddSingleton<IPickemBlobService, PickemBlobService>();
 
         services
             .AddSingleton<ICosmosNflGames, CosmosNflGames>()

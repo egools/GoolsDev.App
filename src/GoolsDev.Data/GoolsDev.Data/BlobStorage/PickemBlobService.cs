@@ -6,7 +6,7 @@ using System.Text.Json;
 
 namespace GoolsDev.Data.BlobStorage;
 
-public class PickemBlobService(BlobServiceClient client, IMemoryCache cache)
+public class PickemBlobService(BlobServiceClient client, IMemoryCache cache) : IPickemBlobService
 {
     private readonly BlobContainerClient _container = client.GetBlobContainerClient("bmgc");
     private readonly ConcurrentDictionary<string, SemaphoreSlim> _locks = new();
@@ -90,4 +90,12 @@ public class PickemBlobService(BlobServiceClient client, IMemoryCache cache)
         cache.Remove(blobName);
         cache.Remove($"raw:{blobName}");
     }
+}
+
+public interface IPickemBlobService
+{
+    Task<T?> GetAsync<T>(string blobName);
+    Task<string> GetRawAsync(string blobName);
+    Task UploadAsync<T>(string blobName, T value, CancellationToken ct = default);
+    Task UploadRawAsync(string blobName, string json, CancellationToken ct = default);
 }

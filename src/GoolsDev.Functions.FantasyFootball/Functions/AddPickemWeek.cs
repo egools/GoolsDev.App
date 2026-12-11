@@ -22,24 +22,50 @@ public class AddPickemWeek(
     [Function("AddPickemWeek")]
     public async Task<IActionResult> Run([HttpTrigger(AuthorizationLevel.Admin, "post")]
         HttpRequest req,
-        [FromBody] AddPickemWeekRequest request)
+        [Microsoft.Azure.Functions.Worker.Http.FromBody] AddPickemWeekRequest request)
     {
-        var doc = new PickemGamesDocument
+        var gamesDoc = (await cosmosPickemGames.GetPickemGames(request.Year, request.Week))
+            .FirstOrDefault(g => g.PickWeek == request.PickWeek) ??
+            new PickemGamesDocument
+            {
+                Week = request.Week,
+                PickWeek = request.PickWeek,
+                Year = request.Year
+            };
+
+        if (gamesDoc.YardagePropResults is null)
         {
-            Week = request.Week,
-            PickWeek = request.PickWeek,
-            Year = request.Year,
-            Games = [.. request.Games.Keys],
-            YardagePropResults = new YardagePropResults
+            if (string.IsNullOrEmpty(request.YardageHeader))
+                return new BadRequestObjectResult("YardageHeader required for new week data.");
+            if (string.IsNullOrEmpty(request.YardageStatType))
+                return new BadRequestObjectResult("YardageStatType required for new week data.");
+
+            gamesDoc.YardagePropResults = new YardagePropResults
             {
                 Header = request.YardageHeader,
                 StatType = request.YardageStatType,
-                Game = request.YardageGame,
+                Game = request.YardageGame
+            };
+        }
+        else
+        {
+            gamesDoc.YardagePropResults.Header = request.YardageHeader ?? gamesDoc.YardagePropResults.Header;
+            gamesDoc.YardagePropResults.StatType = request.YardageStatType ?? gamesDoc.YardagePropResults.StatType;
+            gamesDoc.YardagePropResults.Game = request.YardageGame ?? gamesDoc.YardagePropResults.Game;
+        }
+        foreach (var player in request.YardagePlayers)
+        {
+            if (!gamesDoc.YardagePropResults.Players.Any(p => p.Name == player))
+            {
+                gamesDoc.YardagePropResults.Players.Add(new YardagePropPlayer
+                {
+                    Name = player,
+                    Team = request.YardageTeam
+                });
             }
-        };
+        }
 
         var espnResult = await espnNflService.GetNflRegularSeasonGames(request.Year, request.Week);
-        var needsUpdate = false;
 
         if (!espnResult.Success)
         {
@@ -54,11 +80,16 @@ public class AddPickemWeek(
                 return new BadRequestObjectResult($"Invalid matchup: {kvp.Key}");
             }
 
-            var game = new NflGamePickemResults
+            if (!gamesDoc.NflGameResults.TryGetValue(kvp.Key, out var game))
             {
-                HomeTeam = matchup.Home,
-                AwayTeam = matchup.Away
-            };
+                gamesDoc.Games.Add(kvp.Key);
+                game = new NflGamePickemResults
+                {
+                    HomeTeam = matchup.Home,
+                    AwayTeam = matchup.Away
+                };
+            }
+
             foreach (var spread in kvp.Value)
             {
                 game.PickResults.Add(spread, "pending");
@@ -75,7 +106,7 @@ public class AddPickemWeek(
                 game.AwayScore = gameResult.AwayTeam.Score;
                 game.HomeScore = gameResult.HomeTeam.Score;
                 game.Complete = gameResult.Status.Complete;
-                game.Status = NflGameHelper.GetGameStatus(
+                game.Status = NflGameHelper.BuildGameStatus(
                     gameResult.Status.Complete,
                     gameResult.Status.Period,
                     gameResult.Status.Clock,
@@ -84,7 +115,6 @@ public class AddPickemWeek(
 
                 if (gameResult.Status.Period > 0)
                 {
-                    needsUpdate = true;
                     game.Started = true;
                     foreach (var spreadText in game.PickResults.Keys)
                     {
@@ -92,13 +122,12 @@ public class AddPickemWeek(
                     }
                 }
             }
-            doc.NflGameResults.Add(kvp.Key, game);
+            gamesDoc.NflGameResults.Add(kvp.Key, game);
         }
 
-        if (needsUpdate)
-        {
-            await cosmosPickemGames.UpsertPickemGames(doc);
-        }
+        await cosmosPickemGames.UpsertPickemGames(gamesDoc);
+
+        //init/update picks blob
 
         return new OkResult();
 

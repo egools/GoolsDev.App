@@ -16,7 +16,7 @@ public class YardagePropResults
     public required string Header { get; set; }
     public required string StatType { get; set; }
     public string? Game { get; set; }
-    public YardagePropPlayer[] Players { get; set; } = [];
+    public List<YardagePropPlayer> Players { get; set; } = [];
     public int ActualYards { get; set; } = 0;
 }
 

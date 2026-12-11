@@ -34,12 +34,13 @@
                     <th>@picker.Key</th>
                     @foreach (var game in Model.NflGameResults)
                     {
-                        weekPicks.NflPicks.TryGetValue(game.Key, out var pick);
+                        var pick = "???";
+                        weekPicks?.NflPicks.TryGetValue(game.Key, out pick);
                         game.Value.PickResults.TryGetValue(pick, out var result);
                         <td>
                             <span class="pick-result @(result) @(game.Value.Complete ? "complete" : "")">
                                 @pick
-                                @if (weekPicks.KeyPick == game.Key)
+                                @if (weekPicks?.KeyPick == game.Key)
                                 {
                                     <text>🔑</text>
                                 }

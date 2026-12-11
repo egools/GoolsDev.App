@@ -54,7 +54,7 @@ public static partial class NflGameHelper
             out spreadValue);
     }
 
-    public static string GetGameStatus(
+    public static string BuildGameStatus(
         bool complete,
         int period,
         string clock,

@@ -9,6 +9,7 @@ using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 using System;
+using System.Text.Json;
 using YahooFantasyService;
 
 
@@ -45,6 +46,7 @@ var host = new HostBuilder()
         .AddSingleton<IGitHubCommitHandler, GitHubCommitHandler>()
         .AddSingleton<ICosmosNflGames, CosmosNflGames>()
         .AddSingleton<ICosmosPlayerStats, CosmosPlayerStats>()
+        .AddSingleton<ICosmosPickemGames, CosmosPickemGames>()
         .AddSingleton<ICosmosFailedEspnCalls, CosmosFailedEspnCalls>()
         .AddSingleton(s =>
         {
@@ -53,7 +55,11 @@ var host = new HostBuilder()
             return new CosmosClient(endpoint, key,
             new CosmosClientOptions
             {
-                SerializerOptions = new CosmosSerializationOptions { PropertyNamingPolicy = CosmosPropertyNamingPolicy.CamelCase },
+                UseSystemTextJsonSerializerWithOptions = new JsonSerializerOptions
+                {
+                    PropertyNamingPolicy = JsonNamingPolicy.CamelCase,
+                    DictionaryKeyPolicy = null
+                }
             });
         });
     })
