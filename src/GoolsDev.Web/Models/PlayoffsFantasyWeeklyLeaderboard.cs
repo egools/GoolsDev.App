@@ -3,126 +3,124 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 
-namespace GoolsDev.Web.Models
+namespace GoolsDev.Web.Models;
+
+public class PlayoffsFantasyWeeklyLeaderboard : PlayoffsFantasyLeaderboard
 {
-    public class PlayoffsFantasyWeeklyLeaderboard : PlayoffsFantasyLeaderboard
+    public override string ViewName => "WeeklyLeaderboard";
+    public List<WeeklyLeaderboardTeam> FantasyTeams { get; set; } = [];
+
+    public PlayoffsFantasyWeeklyLeaderboard(
+        IEnumerable<string> rosterPositions,
+        int currentSeasonType)
     {
-        public override string ViewName => "WeeklyLeaderboard";
-        public List<WeeklyLeaderboardTeam> FantasyTeams { get; set; } = [];
+        RosterPositions = rosterPositions;
+        CurrentSeasonType = currentSeasonType;
+    }
 
-        public PlayoffsFantasyWeeklyLeaderboard(
-            IEnumerable<string> rosterPositions,
-            int currentSeasonType)
+    public override void Build(
+        FantasySeason fantasySeason,
+        List<NflPlayerStatsDocument> playerDocs,
+        List<NflGameDocument> gameDocs)
+    {
+        Weeks = gameDocs.Select(g => g.Week).Distinct().OrderBy(w => w);
+
+        foreach (var fantasyTeam in fantasySeason.Teams)
         {
-            RosterPositions = rosterPositions;
-            CurrentSeasonType = currentSeasonType;
-        }
-
-        public override void Build(
-            FantasySeason fantasySeason,
-            List<NflPlayerStatsDocument> playerDocs,
-            List<NflGameDocument> gameDocs)
-        {
-            Weeks = gameDocs.Select(g => g.Week).Distinct().OrderBy(w => w);
-
-            foreach (var fantasyTeam in fantasySeason.Teams)
+            var leaderboardTeam = new WeeklyLeaderboardTeam
             {
-                var leaderboardTeam = new WeeklyLeaderboardTeam
+                Name = fantasyTeam.Name,
+                TotalPoints = 0
+            };
+
+            foreach (var week in Weeks)
+            {
+                var weeklyRoster = new List<WeeklyLeaderboardPlayer>();
+                leaderboardTeam.WeeklyRosters.TryAdd(week, weeklyRoster);
+
+                if (!fantasyTeam.WeeklyRosters.TryGetValue(week, out var teamWeek)) continue;
+
+                foreach (var playerId in teamWeek)
                 {
-                    Name = fantasyTeam.Name,
-                    TotalPoints = 0
-                };
+                    var playerDoc = playerDocs.FirstOrDefault(p => p.PlayerId == playerId);
+                    if (playerDoc is null) continue;
 
-                foreach (var week in Weeks)
-                {
-                    var weeklyRoster = new List<WeeklyLeaderboardPlayer>();
-                    leaderboardTeam.WeeklyRosters.TryAdd(week, weeklyRoster);
-
-                    if (!fantasyTeam.WeeklyRosters.TryGetValue(week, out var teamWeek)) continue;
-
-                    foreach (var playerId in teamWeek)
+                    var player = new WeeklyLeaderboardPlayer
                     {
-                        var playerDoc = playerDocs.FirstOrDefault(p => p.PlayerId == playerId);
-                        if (playerDoc is null) continue;
+                        FirstName = playerDoc.FirstName,
+                        LastName = playerDoc.LastName,
+                        TeamShortName = playerDoc.TeamShortName,
+                        JerseyNumber = playerDoc.JerseyNumber,
+                        Position = playerDoc.Position,
+                        RosterPosition = "BN"
+                    };
 
-                        var player = new WeeklyLeaderboardPlayer
+                    var statline = playerDoc.Statlines.FirstOrDefault(s => s.Week == week && s.SeasonType == CurrentSeasonType);
+                    var leaderboardStatline = statline is not null
+                        ? new LeaderboardStatline(statline)
+                        : new LeaderboardStatline()
                         {
-                            FirstName = playerDoc.FirstName,
-                            LastName = playerDoc.LastName,
-                            TeamShortName = playerDoc.TeamShortName,
-                            JerseyNumber = playerDoc.JerseyNumber,
-                            Position = playerDoc.Position,
-                            RosterPosition = "BN"
+                            Week = week,
+                            SeasonType = CurrentSeasonType,
+                            GameStatus = "No Game"
                         };
 
-                        var statline = playerDoc.Statlines.FirstOrDefault(s => s.Week == week && s.SeasonType == CurrentSeasonType);
-                        var leaderboardStatline = statline is not null
-                            ? new LeaderboardStatline(statline)
-                            : new LeaderboardStatline()
-                            {
-                                Week = week,
-                                SeasonType = CurrentSeasonType,
-                                GameStatus = "No Game"
-                            };
-
-                        var playerGameDoc = gameDocs.FirstOrDefault(g => (g.HomeTeam.TeamId == playerDoc.TeamId || g.AwayTeam.TeamId == playerDoc.TeamId) && g.Week == week);
-                        if (playerGameDoc is not null)
-                        {
-                            var team = playerGameDoc.HomeTeam.TeamId == playerDoc.TeamId
-                                 ? playerGameDoc.HomeTeam
-                                 : playerGameDoc.AwayTeam;
-                            leaderboardStatline.GameStatus = team.GameStatus;
-                            if (playerGameDoc.Status.Complete && !team.Winner)
-                            {
-                                player.IsEliminated = true;
-                            }
-                        }
-                        else
+                    var playerGameDoc = gameDocs.FirstOrDefault(g => (g.HomeTeam.TeamId == playerDoc.TeamId || g.AwayTeam.TeamId == playerDoc.TeamId) && g.Week == week);
+                    if (playerGameDoc is not null)
+                    {
+                        var team = playerGameDoc.HomeTeam.TeamId == playerDoc.TeamId
+                             ? playerGameDoc.HomeTeam
+                             : playerGameDoc.AwayTeam;
+                        leaderboardStatline.GameStatus = team.GameStatus;
+                        if (playerGameDoc.Status.Complete && !team.Winner)
                         {
                             player.IsEliminated = true;
                         }
-
-                        player.Statline = leaderboardStatline;
-                        weeklyRoster.Add(player);
                     }
-
-                    foreach (var position in RosterPositions)
+                    else
                     {
-                        Func<WeeklyLeaderboardPlayer, bool> filter = position == "FL"
-                            ? p => (p.Position == "RB" || p.Position == "WR" || p.Position == "TE") && p.RosterPosition == "BN"
-                            : p => p.Position == position && p.RosterPosition == "BN";
-
-                        var bestBall = weeklyRoster.Where(filter).MaxBy(p => p.Statline.FantasyPoints);
-                        if (bestBall is not null)
-                        {
-                            bestBall.RosterPosition = position;
-                        }
+                        player.IsEliminated = true;
                     }
 
-                    leaderboardTeam.TotalPoints += 
-                        weeklyRoster
-                        .Where(p => p.RosterPosition != "BN")
-                        .Sum(p => p.Statline.FantasyPoints);
+                    player.Statline = leaderboardStatline;
+                    weeklyRoster.Add(player);
                 }
-                FantasyTeams.Add(leaderboardTeam);
-            }
 
-            var rank = 1;
-            foreach (var team in FantasyTeams.OrderByDescending(t => t.TotalPoints))
-            {
-                team.Rank = rank++;
+                foreach (var position in RosterPositions)
+                {
+                    Func<WeeklyLeaderboardPlayer, bool> filter = position == "FL"
+                        ? p => (p.Position == "RB" || p.Position == "WR" || p.Position == "TE") && p.RosterPosition == "BN"
+                        : p => p.Position == position && p.RosterPosition == "BN";
+
+                    var bestBall = weeklyRoster.Where(filter).MaxBy(p => p.Statline.FantasyPoints);
+                    if (bestBall is not null)
+                    {
+                        bestBall.RosterPosition = position;
+                    }
+                }
+
+                leaderboardTeam.TotalPoints += 
+                    weeklyRoster
+                    .Where(p => p.RosterPosition != "BN")
+                    .Sum(p => p.Statline.FantasyPoints);
             }
+            FantasyTeams.Add(leaderboardTeam);
+        }
+
+        var rank = 1;
+        foreach (var team in FantasyTeams.OrderByDescending(t => t.TotalPoints))
+        {
+            team.Rank = rank++;
         }
     }
+}
 
-    public class WeeklyLeaderboardTeam : LeaderboardTeam
-    {
-        public Dictionary<int, List<WeeklyLeaderboardPlayer>> WeeklyRosters { get; set; } = [];
-    }
+public class WeeklyLeaderboardTeam : LeaderboardTeam
+{
+    public Dictionary<int, List<WeeklyLeaderboardPlayer>> WeeklyRosters { get; set; } = [];
+}
 
-    public class WeeklyLeaderboardPlayer : LeaderboardPlayer
-    {
-        public LeaderboardStatline Statline { get; set; }
-    }
-
+public class WeeklyLeaderboardPlayer : LeaderboardPlayer
+{
+    public LeaderboardStatline Statline { get; set; }
 }

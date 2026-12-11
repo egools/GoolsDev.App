@@ -4,10 +4,9 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace GoolsDev.Functions.FantasyFootball.Services
+namespace GoolsDev.Functions.FantasyFootball.Services;
+
+public interface IGoogleSheetsService
 {
-    public interface IGoogleSheetsService
-    {
-        Task<IEnumerable<IEnumerable<string>>> GetRows(string sheetName, string startCell, string endCell);
-    }
+    Task<IEnumerable<IEnumerable<string>>> GetRows(string sheetName, string startCell, string endCell);
 }

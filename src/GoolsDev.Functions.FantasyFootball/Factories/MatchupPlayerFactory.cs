@@ -1,6 +1,5 @@
-﻿namespace GoolsDev.Functions.FantasyFootball.Factories
+﻿namespace GoolsDev.Functions.FantasyFootball.Factories;
+
+class MatchupPlayerFactory
 {
-    class MatchupPlayerFactory
-    {
-    }
 }

@@ -10,89 +10,88 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 
-namespace GoolsDev.Functions.FantasyFootball
+namespace GoolsDev.Functions.FantasyFootball;
+
+public class PlayoffFantasyFootballGames(
+    IEspnNflService espnService,
+    ICosmosNflGames cosmosGames,
+    ICosmosPlayerStats cosmosPlayerStats,
+    ICosmosFailedEspnCalls failedCalls)
 {
-    public class PlayoffFantasyFootballGames(
-        IEspnNflService espnService,
-        ICosmosNflGames cosmosGames,
-        ICosmosPlayerStats cosmosPlayerStats,
-        ICosmosFailedEspnCalls failedCalls)
+    private readonly IEspnNflService _espnService = espnService;
+    private readonly ICosmosNflGames _cosmosGames = cosmosGames;
+    private readonly ICosmosPlayerStats _cosmosPlayerStats = cosmosPlayerStats;
+    private readonly ICosmosFailedEspnCalls _failedCalls = failedCalls;
+    private PlayoffFantasyFootballMapper _mapper = new();
+
+    [Function(nameof(PlayoffFantasyFootballGames))]
+    public async Task Run([TimerTrigger("%PlayoffFantasyFootbalGamesTimerSchedule%")] FunctionContext context)
     {
-        private readonly IEspnNflService _espnService = espnService;
-        private readonly ICosmosNflGames _cosmosGames = cosmosGames;
-        private readonly ICosmosPlayerStats _cosmosPlayerStats = cosmosPlayerStats;
-        private readonly ICosmosFailedEspnCalls _failedCalls = failedCalls;
-        private PlayoffFantasyFootballMapper _mapper = new();
+        var logger = context.GetLogger(nameof(PlayoffFantasyFootballGames));
+        logger.LogInformation($"Playoff Fantasy Football Games Trigger executed at: {DateTime.Now}");
 
-        [Function(nameof(PlayoffFantasyFootballGames))]
-        public async Task Run([TimerTrigger("%PlayoffFantasyFootbalGamesTimerSchedule%")] FunctionContext context)
+        context.BindingContext.BindingData.TryGetValue("context", out var dateParam);
+        var dateToUse = DateTime.TryParse(dateParam?.ToString(), out var date) ? date : DateTime.Now;
+        var (week, year) = NflDateHelper.GetPostSeasonWeek(dateToUse);
+
+        if (week < 0 || year < 0)
         {
-            var logger = context.GetLogger(nameof(PlayoffFantasyFootballGames));
-            logger.LogInformation($"Playoff Fantasy Football Games Trigger executed at: {DateTime.Now}");
+            logger.LogInformation("Not an active playoff week.");
+            return;
+        }
 
-            context.BindingContext.BindingData.TryGetValue("context", out var dateParam);
-            var dateToUse = DateTime.TryParse(dateParam?.ToString(), out var date) ? date : DateTime.Now;
-            var (week, year) = NflDateHelper.GetPostSeasonWeek(dateToUse);
-
-            if (week < 0 || year < 0)
+        logger.LogInformation("Fetching playoff games for {Year} - Week {Week}", year, week);
+        var result = await _espnService.GetNflPostSeasonGames(year, week);
+        if (!result.Success)
+        {
+            if (result.Error.ApiResponse != null)
             {
-                logger.LogInformation("Not an active playoff week.");
-                return;
+                logger.LogError(result.Error.Exception, result.Error.Message);
+                await _failedCalls.LogFailedCall(new FailedEspnCallDocument(
+                    Guid.NewGuid(),
+                    $"{year}.3.{week}",
+                    new { year, week },
+                    result.Error.ApiResponse));
+            }
+            else
+            {
+                logger.LogError("Games service call failed with status code {Code}", result.Error.HttpStatusCode);
+            }
+            return;
+        }
+
+        foreach (NflGame game in result.Data)
+        {
+            var gameDoc = _mapper.Map(game, false);
+            await _cosmosGames.UpsertGame(gameDoc);
+
+            var existingPlayers = await _cosmosPlayerStats.GetGamePlayerDocs(gameDoc.HomeTeam.TeamId, gameDoc.AwayTeam.TeamId, year);
+            var missingPlayers = new List<NflPlayerStatsDocument>();
+            async Task GetMissingPlayers(Data.Cosmos.Models.NflGameTeam team)
+            {
+                if (!team.IsActive) return;
+
+                var rosterResult = await _espnService.GetNflRoster(team.TeamId);
+                var roster = rosterResult.Data;
+                foreach (var player in roster.Players)
+                {
+                    if (!player.IsOffensivePlayer() || existingPlayers.Any(p => p.PlayerId == player.PlayerId)) continue;
+
+                    missingPlayers.Add(_mapper.Map(
+                        player: player,
+                        id: _cosmosPlayerStats.CreatePlayerId(player.PlayerId, roster.Team.TeamId, year),
+                        year: year,
+                        teamId: roster.Team.TeamId,
+                        teamShortName: roster.Team.ShortName));
+                }
             }
 
-            logger.LogInformation("Fetching playoff games for {Year} - Week {Week}", year, week);
-            var result = await _espnService.GetNflPostSeasonGames(year, week);
-            if (!result.Success)
-            {
-                if (result.Error.ApiResponse != null)
-                {
-                    logger.LogError(result.Error.Exception, result.Error.Message);
-                    await _failedCalls.LogFailedCall(new FailedEspnCallDocument(
-                        Guid.NewGuid(),
-                        $"{year}.3.{week}",
-                        new { year, week },
-                        result.Error.ApiResponse));
-                }
-                else
-                {
-                    logger.LogError("Games service call failed with status code {Code}", result.Error.HttpStatusCode);
-                }
-                return;
-            }
+            await Task.WhenAll([
+                GetMissingPlayers(gameDoc.HomeTeam),
+                GetMissingPlayers(gameDoc.AwayTeam)
+            ]);
 
-            foreach (NflGame game in result.Data)
-            {
-                var gameDoc = _mapper.Map(game, false);
-                await _cosmosGames.UpsertGame(gameDoc);
-
-                var existingPlayers = await _cosmosPlayerStats.GetGamePlayerDocs(gameDoc.HomeTeam.TeamId, gameDoc.AwayTeam.TeamId, year);
-                var missingPlayers = new List<NflPlayerStatsDocument>();
-                async Task GetMissingPlayers(Data.Cosmos.Models.NflGameTeam team)
-                {
-                    if (!team.IsActive) return;
-
-                    var rosterResult = await _espnService.GetNflRoster(team.TeamId);
-                    var roster = rosterResult.Data;
-                    foreach (var player in roster.Players)
-                    {
-                        if (!player.IsOffensivePlayer() || existingPlayers.Any(p => p.PlayerId == player.PlayerId)) continue;
-
-                        missingPlayers.Add(_mapper.Map(
-                            player: player,
-                            id: _cosmosPlayerStats.CreatePlayerId(player.PlayerId, roster.Team.TeamId, year),
-                            year: year,
-                            teamId: roster.Team.TeamId,
-                            teamShortName: roster.Team.ShortName));
-                    }
-                }
-
-                await Task.WhenAll([
-                    GetMissingPlayers(gameDoc.HomeTeam),
-                    GetMissingPlayers(gameDoc.AwayTeam)
-                ]);
-
-                await Task.WhenAll(missingPlayers.Select(p => _cosmosPlayerStats.UpsertPlayer(p)));
-            }
+            await Task.WhenAll(missingPlayers.Select(p => _cosmosPlayerStats.UpsertPlayer(p)));
         }
     }
 }

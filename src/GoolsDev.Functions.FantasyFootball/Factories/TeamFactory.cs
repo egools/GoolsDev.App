@@ -1,6 +1,5 @@
-﻿namespace GoolsDev.Functions.FantasyFootball.Factories
+﻿namespace GoolsDev.Functions.FantasyFootball.Factories;
+
+public static class TeamFactory
 {
-    public static class TeamFactory
-    {
-    }
 }

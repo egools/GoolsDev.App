@@ -1,6 +1,5 @@
-﻿namespace GoolsDev.Web.Models
+﻿namespace GoolsDev.Web.Models;
+
+public class PlayoffsFantasyLeadingScorers
 {
-    public class PlayoffsFantasyLeadingScorers
-    {
-    }
 }

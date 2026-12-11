@@ -1,11 +1,10 @@
-﻿namespace GoolsDev.Functions.FantasyFootball
+﻿namespace GoolsDev.Functions.FantasyFootball;
+
+public class GoogleSheetsServiceSettings
 {
-    public class GoogleSheetsServiceSettings
-    {
-        public string BaseUrl { get; init; }
+    public string BaseUrl { get; init; }
 
-        public string SpreadsheetId { get; init; }
+    public string SpreadsheetId { get; init; }
 
-        public string ApiKey { get; init; }
-    }
+    public string ApiKey { get; init; }
 }

@@ -16,6 +16,10 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution 
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GoolsDev.Data", "src\GoolsDev.Data\GoolsDev.Data\GoolsDev.Data.csproj", "{FE8F1B7B-F0CB-48BA-B222-BFC4D72FEE08}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{9D317F99-B4A3-47C1-9EDD-07A4FB361C6B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GoolsDev.Functions.FantasyFootball.Tests", "tests\GoolsDev.Functions.FantasyFootball.Tests\GoolsDev.Functions.FantasyFootball.Tests.csproj", "{D979C49C-D730-4E5A-962F-E49AE29A656E}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -62,6 +66,18 @@ Global
 		{FE8F1B7B-F0CB-48BA-B222-BFC4D72FEE08}.Release|x64.Build.0 = Release|Any CPU
 		{FE8F1B7B-F0CB-48BA-B222-BFC4D72FEE08}.Release|x86.ActiveCfg = Release|Any CPU
 		{FE8F1B7B-F0CB-48BA-B222-BFC4D72FEE08}.Release|x86.Build.0 = Release|Any CPU
+		{D979C49C-D730-4E5A-962F-E49AE29A656E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D979C49C-D730-4E5A-962F-E49AE29A656E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D979C49C-D730-4E5A-962F-E49AE29A656E}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{D979C49C-D730-4E5A-962F-E49AE29A656E}.Debug|x64.Build.0 = Debug|Any CPU
+		{D979C49C-D730-4E5A-962F-E49AE29A656E}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{D979C49C-D730-4E5A-962F-E49AE29A656E}.Debug|x86.Build.0 = Debug|Any CPU
+		{D979C49C-D730-4E5A-962F-E49AE29A656E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D979C49C-D730-4E5A-962F-E49AE29A656E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D979C49C-D730-4E5A-962F-E49AE29A656E}.Release|x64.ActiveCfg = Release|Any CPU
+		{D979C49C-D730-4E5A-962F-E49AE29A656E}.Release|x64.Build.0 = Release|Any CPU
+		{D979C49C-D730-4E5A-962F-E49AE29A656E}.Release|x86.ActiveCfg = Release|Any CPU
+		{D979C49C-D730-4E5A-962F-E49AE29A656E}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -70,6 +86,7 @@ Global
 		{16047255-7A1A-465D-95CA-828014153974} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
 		{AB943BC4-2CC7-4A2F-B011-0A46FEBABDC4} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
 		{FE8F1B7B-F0CB-48BA-B222-BFC4D72FEE08} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+		{D979C49C-D730-4E5A-962F-E49AE29A656E} = {9D317F99-B4A3-47C1-9EDD-07A4FB361C6B}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {7302CB72-5E98-4C8B-99B5-F9408F8CED1E}
