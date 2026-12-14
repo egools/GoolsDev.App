@@ -1,27 +1,20 @@
 using Azure.Storage.Blobs;
 using EspnDataService;
 using GoolsDev.Data.BlobStorage;
-using GoolsDev.Data.Cosmos;
+using GoolsDev.Data.Helpers;
 using GoolsDev.Web.Models;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Hosting;
-using Microsoft.Azure.Cosmos;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 using System;
-using System.Text.Json;
 
 namespace GoolsDev.Web;
 
-public class Startup
+public class Startup(IConfiguration configuration)
 {
-    public Startup(IConfiguration configuration)
-    {
-        Configuration = configuration;
-    }
-
-    public IConfiguration Configuration { get; }
+    public IConfiguration Configuration { get; } = configuration;
 
     public void ConfigureServices(IServiceCollection services)
     {
@@ -53,25 +46,9 @@ public class Startup
         .AddSingleton<IPickemBlobService, PickemBlobService>();
 
         services
-            .AddSingleton<ICosmosNflGames, CosmosNflGames>()
-            .AddSingleton<ICosmosPlayerStats, CosmosPlayerStats>()
-            .AddSingleton<ICosmosPickemGames, CosmosPickemGames>()
             .AddSingleton<IEspnNflService, EspnNflService>()
-            .AddSingleton(s =>
-            {
-                var section = Configuration.GetSection("CosmosSettings");
-                var endpoint = section["DbEndPoint"];
-                var key = section["DBKey"];
-                return new CosmosClient(endpoint, key,
-                new CosmosClientOptions
-                {
-                    UseSystemTextJsonSerializerWithOptions = new JsonSerializerOptions
-                    {
-                        PropertyNamingPolicy = JsonNamingPolicy.CamelCase,
-                        DictionaryKeyPolicy = null
-                    }
-                });
-            });
+            .AddDataManagers()
+            .AddCosmosServices(Configuration);
     }
 
     public void Configure(IApplicationBuilder app, IWebHostEnvironment env)

@@ -1,7 +1,7 @@
 using EspnDataService;
-using GoolsDev.Data;
 using GoolsDev.Data.Cosmos;
 using GoolsDev.Data.Cosmos.Models;
+using GoolsDev.Data.Helpers;
 using GoolsDev.Functions.FantasyFootball.Services;
 using Microsoft.Azure.Functions.Worker;
 using Microsoft.Extensions.Logging;

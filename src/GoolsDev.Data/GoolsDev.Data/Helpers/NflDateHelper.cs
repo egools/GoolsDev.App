@@ -1,4 +1,4 @@
-﻿namespace GoolsDev.Data;
+﻿namespace GoolsDev.Data.Helpers;
 
 public static class NflDateHelper
 {

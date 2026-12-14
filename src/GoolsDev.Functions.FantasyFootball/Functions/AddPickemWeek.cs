@@ -2,7 +2,6 @@ using EspnDataService;
 using GoolsDev.Data;
 using GoolsDev.Data.Cosmos;
 using GoolsDev.Data.Cosmos.Models;
-using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Azure.Functions.Worker;
 using Microsoft.Extensions.Logging;
@@ -21,7 +20,6 @@ public class AddPickemWeek(
 
     [Function("AddPickemWeek")]
     public async Task<IActionResult> Run([HttpTrigger(AuthorizationLevel.Admin, "post")]
-        HttpRequest req,
         [Microsoft.Azure.Functions.Worker.Http.FromBody] AddPickemWeekRequest request)
     {
         var gamesDoc = (await cosmosPickemGames.GetPickemGames(request.Year, request.Week))
@@ -129,7 +127,7 @@ public class AddPickemWeek(
 
         //init/update picks blob
 
-        return new OkResult();
+        return new OkObjectResult("Week added.");
 
     }
 }

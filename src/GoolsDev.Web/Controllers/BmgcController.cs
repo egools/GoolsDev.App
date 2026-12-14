@@ -1,8 +1,5 @@
-﻿using EspnDataService;
-using GoolsDev.Data;
-using GoolsDev.Data.BlobStorage;
-using GoolsDev.Data.Cosmos;
-using GoolsDev.Data.Cosmos.Models;
+﻿using GoolsDev.Data.BlobStorage;
+using GoolsDev.Data.Managers;
 using GoolsDev.Web.Models;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.OutputCaching;
@@ -15,15 +12,10 @@ using System.Threading.Tasks;
 namespace GoolsDev.Web.Controllers;
 
 public class BmgcController(
-    ICosmosPickemGames cosmosPickemGames,
-    IEspnNflService espnNflService,
     IPickemBlobService pickemDataService,
+    IPickemDataManager pickemDataManager,
     IConfiguration config) : Controller
 {
-    private readonly ICosmosPickemGames _cosmosPickemGames = cosmosPickemGames;
-    private readonly IEspnNflService _espnNflService = espnNflService;
-    private readonly IPickemBlobService _pickemDataService = pickemDataService;
-
     private readonly int _defaultPickemYear = config.GetValue<int?>("DefaultPickemYear") ?? 2026;
     private readonly int _currentPickemWeek = config.GetValue<int?>("CurrentPickemWeek") ?? 14;
 
@@ -38,21 +30,22 @@ public class BmgcController(
     {
         var model = new PickemData
         {
-            ChartDataJson = await _pickemDataService.GetRawAsync($"pickem/{_defaultPickemYear}/chart_data.json")
+            ChartDataJson = await pickemDataService.GetRawAsync($"pickem/{_defaultPickemYear}/chart_data.json")
         };
 
-        var parlayResults = await _pickemDataService.GetAsync<Dictionary<string, List<ParlayPick>>>($"pickem/{_defaultPickemYear}/parlays.json");
+        var parlayResults = await pickemDataService.GetAsync<Dictionary<string, List<ParlayPick>>>($"pickem/{_defaultPickemYear}/parlays.json");
         model.ParlayResults = parlayResults;
 
-        var picks = await _pickemDataService.GetAsync<Dictionary<string, List<Pick>>>($"pickem/{_defaultPickemYear}/picks.json");
+        var picks = await pickemDataService.GetAsync<Dictionary<string, List<Pick>>>($"pickem/{_defaultPickemYear}/picks.json");
         model.Picks = picks;
 
-        var pickemScoreboard = await _pickemDataService.GetAsync<PickemScoreboard>($"pickem/{_defaultPickemYear}/scores.json");
+        var pickemScoreboard = await pickemDataService.GetAsync<PickemScoreboard>($"pickem/{_defaultPickemYear}/scores.json");
+        var gameDocs = await pickemDataManager.GetCurrentGames(_defaultPickemYear, _currentPickemWeek);
         model.Weeks = pickemScoreboard.Weeks;
         model.PickerNames = pickemScoreboard.Pickers;
         model.PropResults = pickemScoreboard.PropResults;
         model.PickemScores = pickemScoreboard.PickemScores;
-        model.NflGameResults = await GetCurrentGames(_defaultPickemYear, _currentPickemWeek);
+        model.NflGameResults = gameDocs.SelectMany(doc => doc.NflGameResults).ToDictionary();
         model.CurrentWeek = _currentPickemWeek.ToString();
 
         return View("Pickem", model);
@@ -62,70 +55,5 @@ public class BmgcController(
     public IActionResult Error() 
     {
         return View(new ErrorViewModel { RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier });
-    }
-
-    private async Task<Dictionary<string, NflGamePickemResults>> GetCurrentGames(int year, int week)
-    {
-        var games = await _cosmosPickemGames.GetPickemGames(year, week);
-        var espnResult = await _espnNflService.GetNflRegularSeasonGames(year, week);
-        var results = new Dictionary<string, NflGamePickemResults>();
-        var needsUpdate = false;
-
-        if (espnResult.Success)
-        {
-            var gameResults = espnResult.Data;
-            var weekGames = games.Where(g => g.Week == week && g.Year == year);
-            foreach (var gameDoc in weekGames)
-            {
-                foreach (var kvp in gameDoc.NflGameResults)
-                {
-                    var game = kvp.Value;
-                    NflGame gameResult;
-                    if (!string.IsNullOrEmpty(game.GameId))
-                    {
-                        gameResult = gameResults.FirstOrDefault(g => g.GameId == game.GameId);
-                    }
-                    else
-                    {
-                        gameResult = gameResults.FirstOrDefault(g =>
-                            g.HomeTeam.ShortName == game.HomeTeam &&
-                            g.AwayTeam.ShortName == game.AwayTeam);
-                    }
-
-                    if (gameResult != null && !game.Complete)
-                    {
-                        game.GameId = gameResult.GameId;
-                        game.AwayScore = gameResult.AwayTeam.Score;
-                        game.HomeScore = gameResult.HomeTeam.Score;
-                        game.Complete = gameResult.Status.Complete;
-                        game.Status = NflGameHelper.BuildGameStatus(
-                            gameResult.Status.Complete,
-                            gameResult.Status.Period,
-                            gameResult.Status.Clock,
-                            gameResult.Status.StartDate);
-                        game.Started = false;
-
-                        if (gameResult.Status.Period > 0)
-                        {
-                            needsUpdate = true;
-                            game.Started = true;
-                            foreach (var spreadText in game.PickResults.Keys)
-                            {
-                                game.PickResults[spreadText] = NflGameHelper.EvaluateSpread(game, spreadText);
-                            }
-                        }
-                    }
-                    results.Add(kvp.Key, game);
-                }
-
-                if (needsUpdate)
-                {
-                    await _cosmosPickemGames.UpsertPickemGames(gameDoc);
-                }
-            }
-        }
-
-        return results;
-    }
-
+    }  
 }

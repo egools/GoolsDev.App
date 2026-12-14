@@ -1,21 +1,18 @@
 using EspnDataService;
-using GoolsDev.Data.Cosmos;
+using GoolsDev.Data.Helpers;
 using GoolsDev.Functions.FantasyFootball;
 using GoolsDev.Functions.FantasyFootball.Models.BigTenSurvivor;
 using GoolsDev.Functions.FantasyFootball.Services;
 using GoolsDev.Functions.FantasyFootball.Services.GitHub;
-using Microsoft.Azure.Cosmos;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
-using System;
-using System.Text.Json;
 using YahooFantasyService;
 
 
 var host = new HostBuilder()
     .ConfigureFunctionsWebApplication()
-    .ConfigureServices(services =>
+    .ConfigureServices((context, services) =>
     {
         services.AddOptions<BigTenSurvivorSettings>()
         .Configure<IConfiguration>((settings, configuration) =>
@@ -44,24 +41,7 @@ var host = new HostBuilder()
         .AddSingleton<IGoogleSheetsService, GoogleSheetsService>()
         .AddSingleton<IBigTenGameDataService, BigTenGameDataService>()
         .AddSingleton<IGitHubCommitHandler, GitHubCommitHandler>()
-        .AddSingleton<ICosmosNflGames, CosmosNflGames>()
-        .AddSingleton<ICosmosPlayerStats, CosmosPlayerStats>()
-        .AddSingleton<ICosmosPickemGames, CosmosPickemGames>()
-        .AddSingleton<ICosmosFailedEspnCalls, CosmosFailedEspnCalls>()
-        .AddSingleton(s =>
-        {
-            var endpoint = Environment.GetEnvironmentVariable("CosmosDbEndPoint");
-            var key = Environment.GetEnvironmentVariable("CosmosDbKey");
-            return new CosmosClient(endpoint, key,
-            new CosmosClientOptions
-            {
-                UseSystemTextJsonSerializerWithOptions = new JsonSerializerOptions
-                {
-                    PropertyNamingPolicy = JsonNamingPolicy.CamelCase,
-                    DictionaryKeyPolicy = null
-                }
-            });
-        });
+        .AddCosmosServices(context.Configuration);
     })
     .Build();
 
