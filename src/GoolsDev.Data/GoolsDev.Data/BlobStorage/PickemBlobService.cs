@@ -1,5 +1,6 @@
 ﻿using Azure.Storage.Blobs;
 using Azure.Storage.Blobs.Models;
+using GoolsDev.Data.Models;
 using Microsoft.Extensions.Caching.Memory;
 using System.Collections.Concurrent;
 using System.Text.Json;
@@ -14,6 +15,14 @@ public class PickemBlobService(BlobServiceClient client, IMemoryCache cache) : I
     {
         PropertyNameCaseInsensitive = true
     };
+
+    public async Task<Dictionary<string, List<ParlayPick>>> GetParlays(int year) => await GetAsync<Dictionary<string, List<ParlayPick>>>($"pickem/{year}/parlays.json");
+
+    public async Task<Dictionary<string, List<Pick>>> GetPicks(int year) => await GetAsync<Dictionary<string, List<Pick>>>($"pickem/{year}/picks.json");
+
+    public async Task<PickemScoreboard> GetScoreboard(int year) => await GetAsync<PickemScoreboard>($"pickem/{year}/scores.json");
+
+    public async Task<PickemChartData> GetChartData(int year) => await GetAsync<PickemChartData>($"pickem/{year}/chart_data.json");
 
     public async Task<T?> GetAsync<T>(string blobName)
     {
@@ -95,7 +104,11 @@ public class PickemBlobService(BlobServiceClient client, IMemoryCache cache) : I
 public interface IPickemBlobService
 {
     Task<T?> GetAsync<T>(string blobName);
+    Task<PickemChartData> GetChartData(int year);
+    Task<Dictionary<string, List<ParlayPick>>> GetParlays(int year);
+    Task<Dictionary<string, List<Pick>>> GetPicks(int year);
     Task<string> GetRawAsync(string blobName);
+    Task<PickemScoreboard> GetScoreboard(int year);
     Task UploadAsync<T>(string blobName, T value, CancellationToken ct = default);
     Task UploadRawAsync(string blobName, string json, CancellationToken ct = default);
 }

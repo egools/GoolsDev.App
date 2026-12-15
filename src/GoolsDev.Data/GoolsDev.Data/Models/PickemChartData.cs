@@ -1,6 +1,4 @@
-﻿using System.Collections.Generic;
-
-namespace GoolsDev.Web.Models;
+﻿namespace GoolsDev.Data.Models;
 
 public class PickemChartData
 {

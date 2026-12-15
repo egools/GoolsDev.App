@@ -1,10 +1,10 @@
 ﻿using GoolsDev.Data.BlobStorage;
 using GoolsDev.Data.Managers;
+using GoolsDev.Data.Models;
 using GoolsDev.Web.Models;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.OutputCaching;
 using Microsoft.Extensions.Configuration;
-using System.Collections.Generic;
 using System.Diagnostics;
 using System.Linq;
 using System.Threading.Tasks;
@@ -33,14 +33,14 @@ public class BmgcController(
             ChartDataJson = await pickemDataService.GetRawAsync($"pickem/{_defaultPickemYear}/chart_data.json")
         };
 
-        var parlayResults = await pickemDataService.GetAsync<Dictionary<string, List<ParlayPick>>>($"pickem/{_defaultPickemYear}/parlays.json");
+        var parlayResults = await pickemDataService.GetParlays(_defaultPickemYear);
         model.ParlayResults = parlayResults;
 
-        var picks = await pickemDataService.GetAsync<Dictionary<string, List<Pick>>>($"pickem/{_defaultPickemYear}/picks.json");
+        var picks = await pickemDataService.GetPicks(_defaultPickemYear);
         model.Picks = picks;
 
-        var pickemScoreboard = await pickemDataService.GetAsync<PickemScoreboard>($"pickem/{_defaultPickemYear}/scores.json");
-        var gameDocs = await pickemDataManager.GetCurrentGames(_defaultPickemYear, _currentPickemWeek);
+        var pickemScoreboard = await pickemDataService.GetScoreboard(_defaultPickemYear);
+        var gameDocs = await pickemDataManager.GetCurrentGames(_defaultPickemYear, _currentPickemWeek, true);
         model.Weeks = pickemScoreboard.Weeks;
         model.PickerNames = pickemScoreboard.Pickers;
         model.PropResults = pickemScoreboard.PropResults;
