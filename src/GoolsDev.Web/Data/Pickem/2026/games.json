@@ -3,20 +3,6 @@
     "week": 1,
     "pickWeek": "1",
     "year": 2026,
-    "yardagePropResults": {
-      "header": "Gibbs rush+rec",
-      "statType": "rush+rec",
-      "game": "NO @ DET",
-      "players": [
-        {
-          "name": "Jahmyr Gibbs",
-          "team": "DET",
-          "rushingYards": 156,
-          "receivingYards": 30
-        }
-      ],
-      "actualYards": 186
-    },
     "nflGameResults": {
       "NE @ SEA": {
         "awayTeam": "NE",
@@ -134,20 +120,6 @@
     "week": 2,
     "pickWeek": "2",
     "year": 2026,
-    "yardagePropResults": {
-      "header": "Henry rush+rec",
-      "statType": "rush+rec",
-      "game": "NO @ BAL",
-      "players": [
-        {
-          "name": "Derrick Henry",
-          "team": "BAL",
-          "rushingYards": 68,
-          "receivingYards": 19
-        }
-      ],
-      "actualYards": 87
-    },
     "nflGameResults": {
       "DET @ BUF": {
         "awayTeam": "DET",
@@ -243,20 +215,6 @@
     "week": 3,
     "pickWeek": "3",
     "year": 2026,
-    "yardagePropResults": {
-      "header": "K9 rush+rec",
-      "statType": "rush+rec",
-      "game": "KC @ MIA",
-      "players": [
-        {
-          "name": "Kenneth Walker III",
-          "team": "KC",
-          "rushingYards": 70,
-          "receivingYards": 3
-        }
-      ],
-      "actualYards": 73
-    },
     "nflGameResults": {
       "NYJ @ DET": {
         "awayTeam": "NYJ",
@@ -352,19 +310,6 @@
     "week": 4,
     "pickWeek": "4",
     "year": 2026,
-    "yardagePropResults": {
-      "header": "Bowers rec yds",
-      "statType": "rec",
-      "game": "LV vs KC",
-      "players": [
-        {
-          "name": "Brock Bowers",
-          "team": "LV",
-          "receivingYards": 86
-        }
-      ],
-      "actualYards": 86
-    },
     "nflGameResults": {
       "JAX @ CIN": {
         "awayTeam": "JAX",
@@ -460,20 +405,6 @@
     "week": 5,
     "pickWeek": "5",
     "year": 2026,
-    "yardagePropResults": {
-      "header": "Bijan rush+rec",
-      "statType": "rush+rec",
-      "game": "BAL @ ATL",
-      "players": [
-        {
-          "name": "Bijan Robinson",
-          "team": "ATL",
-          "rushingYards": 86,
-          "receivingYards": 32
-        }
-      ],
-      "actualYards": 118
-    },
     "nflGameResults": {
       "PHI v JAX": {
         "awayTeam": "PHI",
@@ -569,20 +500,6 @@
     "week": 6,
     "pickWeek": "6",
     "year": 2026,
-    "yardagePropResults": {
-      "header": "Warren rush+rec",
-      "statType": "rush+rec",
-      "game": "PIT @ TB",
-      "players": [
-        {
-          "name": "Jaylen Warren",
-          "team": "PIT",
-          "rushingYards": 50,
-          "receivingYards": 28
-        }
-      ],
-      "actualYards": 78
-    },
     "nflGameResults": {
       "CHI @ ATL": {
         "awayTeam": "CHI",
@@ -680,19 +597,6 @@
     "week": 7,
     "pickWeek": "7",
     "year": 2026,
-    "yardagePropResults": {
-      "header": "Puka rec yds",
-      "statType": "rec",
-      "game": "LAR @ LV",
-      "players": [
-        {
-          "name": "Puka Nacua",
-          "team": "LAR",
-          "receivingYards": 68
-        }
-      ],
-      "actualYards": 68
-    },
     "nflGameResults": {
       "NE @ CHI": {
         "awayTeam": "NE",
@@ -788,24 +692,6 @@
     "week": 8,
     "pickWeek": "8",
     "year": 2026,
-    "yardagePropResults": {
-      "header": "Chase + Tee yds",
-      "statType": "rec",
-      "game": "TEN @ CIN",
-      "players": [
-        {
-          "name": "Ja'Marr Chase",
-          "team": "CIN",
-          "receivingYards": 141
-        },
-        {
-          "name": "Tee Higgins",
-          "team": "CIN",
-          "receivingYards": 155
-        }
-      ],
-      "actualYards": 296
-    },
     "nflGameResults": {
       "CLE @ PIT": {
         "awayTeam": "CLE",
@@ -901,20 +787,6 @@
     "week": 9,
     "pickWeek": "9",
     "year": 2026,
-    "yardagePropResults": {
-      "header": "Bucky rush+rec",
-      "statType": "rush+rec",
-      "game": "TB @ CHI",
-      "players": [
-        {
-          "name": "Bucky Irving",
-          "team": "TB",
-          "rushingYards": 97,
-          "receivingYards": 28
-        }
-      ],
-      "actualYards": 125
-    },
     "nflGameResults": {
       "CIN v ATL": {
         "awayTeam": "CIN",
@@ -1010,19 +882,6 @@
     "week": 10,
     "pickWeek": "10",
     "year": 2026,
-    "yardagePropResults": {
-      "header": "McBride rec yds",
-      "statType": "rec",
-      "game": "LA @ ARI",
-      "players": [
-        {
-          "name": "Trey McBride",
-          "team": "ARI",
-          "receivingYards": 37
-        }
-      ],
-      "actualYards": 37
-    },
     "nflGameResults": {
       "NE v DET": {
         "awayTeam": "NE",
@@ -1118,20 +977,6 @@
     "week": 11,
     "pickWeek": "11",
     "year": 2026,
-    "yardagePropResults": {
-      "header": "Cook rush+rec",
-      "statType": "rush+rec",
-      "game": "MIA @ BUF",
-      "players": [
-        {
-          "name": "James Cook",
-          "team": "BUF",
-          "rushingYards": 89,
-          "receivingYards": 3
-        }
-      ],
-      "actualYards": 92
-    },
     "nflGameResults": {
       "MIA @ BUF": {
         "awayTeam": "MIA",
@@ -1227,19 +1072,6 @@
     "week": 12,
     "pickWeek": "12.1",
     "year": 2026,
-    "yardagePropResults": {
-      "header": "Mahomes pass yds",
-      "statType": "pass yds",
-      "game": "KC @ BUF",
-      "players": [
-        {
-          "name": "Patrick Mahomes",
-          "team": "KC",
-          "passingYards": 174
-        }
-      ],
-      "actualYards": 174
-    },
     "nflGameResults": {
       "GB @ LAR": {
         "awayTeam": "GB",
@@ -1302,19 +1134,6 @@
     "week": 12,
     "pickWeek": "12.2",
     "year": 2026,
-    "yardagePropResults": {
-      "header": "Purdy pass yds",
-      "statType": "pass yds",
-      "game": "SEA @ SF",
-      "players": [
-        {
-          "name": "Brock Purdy",
-          "team": "SF",
-          "passingYards": 0
-        }
-      ],
-      "actualYards": 0
-    },
     "nflGameResults": {
       "NYG @ IND": {
         "awayTeam": "NYG",
@@ -1410,21 +1229,6 @@
     "week": 13,
     "pickWeek": "13",
     "year": 2026,
-    "yardagePropResults": {
-      "header": "Joe Milton pass+rush",
-      "playerId": "4360698",
-      "statType": "pass+rush",
-      "game": "PHI @ ARI",
-      "players": [
-        {
-          "name": "Joe Milton",
-          "team": "PHI",
-          "passingYards": 0,
-          "rushingYards": 0
-        }
-      ],
-      "actualYards": 0
-    },
     "nflGameResults": {
       "CIN @ CLE": {
         "gameId": "",
@@ -1539,21 +1343,6 @@
       "NYG @ SEA",
       "BUF @ GB"
     ],
-    "yardagePropResults": {
-      "header": "Chuba rush+rec",
-      "statType": "rush+rec",
-      "game": "NO @ CAR",
-      "players": [
-        {
-          "name": "Chuba Hubbard",
-          "team": "CAR",
-          "rushingYards": 0,
-          "receivingYards": 0,
-          "passingYards": 0
-        }
-      ],
-      "actualYards": 0
-    },
     "nflGameResults": {
       "TEN @ DET": {
         "gameId": "401873117",

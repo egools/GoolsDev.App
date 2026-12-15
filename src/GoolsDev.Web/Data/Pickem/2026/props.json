@@ -1,0 +1,465 @@
+[
+  {
+    "week": "1",
+    "header": "Gibbs rush+rec",
+    "players": [
+      {
+        "name": "Jahmyr Gibbs",
+        "team": "DET",
+        "statType": "rush+rec",
+        "game": "NO @ DET",
+        "rushingYards": 156,
+        "receivingYards": 30
+      }
+    ],
+    "actualYards": 186,
+    "closestMiss": 17,
+    "winners": [
+      "Spencer"
+    ],
+    "guesses": {
+      "Spencer": 169,
+      "Kranker": 150,
+      "Brandon": 147,
+      "Zach": 130,
+      "Jeff": 125,
+      "Dan": 121,
+      "Snow": 121,
+      "Bailey": 120,
+      "Beast": 117,
+      "Marc": 116,
+      "Tyler": 114,
+      "Gools": 99
+    }
+  },
+  {
+    "week": "2",
+    "header": "Henry rush+rec",
+    "players": [
+      {
+        "name": "Derrick Henry",
+        "statType": "rush+rec",
+        "game": "NO @ BAL",
+        "team": "BAL",
+        "rushingYards": 68,
+        "receivingYards": 19
+      }
+    ],
+    "actualYards": 87,
+    "closestMiss": 1,
+    "winners": [
+      "Marc"
+    ],
+    "guesses": {
+      "Marc": 86,
+      "Zach": 85,
+      "Snow": 97,
+      "Dan": 98,
+      "Jeff": 100,
+      "Bailey": 110,
+      "Tyler": 112,
+      "Brandon": 118,
+      "Kranker": 120,
+      "Beast": 129,
+      "Gools": 135,
+      "Spencer": 169
+    }
+  },
+  {
+    "week": "3",
+    "header": "K9 rush+rec",
+    "players": [
+      {
+        "name": "Kenneth Walker III",
+        "statType": "rush+rec",
+        "game": "KC @ MIA",
+        "team": "KC",
+        "rushingYards": 70,
+        "receivingYards": 3
+      }
+    ],
+    "actualYards": 73,
+    "closestMiss": 4,
+    "winners": [
+      "Beast"
+    ],
+    "guesses": {
+      "Beast": 77,
+      "Zach": 100,
+      "Bailey": 105,
+      "Tyler": 121,
+      "Snow": 124,
+      "Jeff": 125,
+      "Kranker": 125,
+      "Brandon": 132,
+      "Marc": 132,
+      "Dan": 145,
+      "Gools": 149,
+      "Spencer": 275
+    }
+  },
+  {
+    "week": "4",
+    "header": "Bowers rec yds",
+    "players": [
+      {
+        "name": "Brock Bowers",
+        "statType": "rec",
+        "game": "LV vs KC",
+        "team": "LV",
+        "receivingYards": 86
+      }
+    ],
+    "actualYards": 86,
+    "closestMiss": 0,
+    "winners": [
+      "Beast"
+    ],
+    "guesses": {
+      "Beast": 86,
+      "Marc": 87,
+      "Zach": 85,
+      "Snow": 88,
+      "Dan": 75,
+      "Bailey": 74,
+      "Gools": 74,
+      "Spencer": 99,
+      "Tyler": 69,
+      "Kranker": 65,
+      "Brandon": 57
+    }
+  },
+  {
+    "week": "5",
+    "header": "Bijan rush+rec",
+    "players": [
+      {
+        "name": "Bijan Robinson",
+        "statType": "rush+rec",
+        "game": "BAL @ ATL",
+        "team": "ATL",
+        "rushingYards": 86,
+        "receivingYards": 32
+      }
+    ],
+    "actualYards": 118,
+    "closestMiss": 2,
+    "winners": [
+      "Jeff",
+      "Zach"
+    ],
+    "guesses": {
+      "Jeff": 120,
+      "Zach": 120,
+      "Bailey": 115,
+      "Spencer": 121,
+      "Beast": 123,
+      "Marc": 111,
+      "Dan": 128,
+      "Gools": 131,
+      "Brandon": 134,
+      "Snow": 134,
+      "Tyler": 153,
+      "Kranker": 160
+    }
+  },
+  {
+    "week": "6",
+    "header": "Warren rush+rec",
+    "players": [
+      {
+        "name": "Jaylen Warren",
+        "statType": "rush+rec",
+        "game": "PIT @ TB",
+        "team": "PIT",
+        "rushingYards": 50,
+        "receivingYards": 28
+      }
+    ],
+    "actualYards": 78,
+    "closestMiss": 0,
+    "winners": [
+      "Brandon"
+    ],
+    "guesses": {
+      "Brandon": 78,
+      "Zach": 75,
+      "Snow": 84,
+      "Bailey": 70,
+      "Marc": 87,
+      "Beast": 91,
+      "Jeff": 60,
+      "Dan": 48,
+      "Tyler": 43,
+      "Gools": 115,
+      "Spencer": 151
+    }
+  },
+  {
+    "week": "7",
+    "header": "Puka rec yds",
+    "players": [
+      {
+        "name": "Puka Nacua",
+        "statType": "rec",
+        "game": "LAR @ LV",
+        "team": "LAR",
+        "receivingYards": 68
+      }
+    ],
+    "actualYards": 68,
+    "closestMiss": 1,
+    "winners": [
+      "Tyler"
+    ],
+    "guesses": {
+      "Tyler": 69,
+      "Beast": 74,
+      "Jeff": 82,
+      "Gools": 101,
+      "Bailey": 110,
+      "Brandon": 112,
+      "Dan": 112,
+      "Zach": 115,
+      "Marc": 0,
+      "Spencer": 147,
+      "Snow": 161
+    }
+  },
+  {
+    "week": "8",
+    "header": "Chase + Tee yds",
+    "players": [
+      {
+        "name": "Ja'Marr Chase",
+        "statType": "rec",
+        "game": "TEN @ CIN",
+        "team": "CIN",
+        "receivingYards": 141
+      },
+      {
+        "name": "Tee Higgins",
+        "statType": "rec",
+        "game": "TEN @ CIN",
+        "team": "CIN",
+        "receivingYards": 155
+      }
+    ],
+    "actualYards": 296,
+    "closestMiss": 74,
+    "winners": [
+      "Spencer"
+    ],
+    "guesses": {
+      "Spencer": 222,
+      "Tyler": 204,
+      "Zach": 200,
+      "Snow": 199,
+      "Brandon": 187,
+      "Dan": 166,
+      "Beast": 165,
+      "Jeff": 150,
+      "Bailey": 140,
+      "Marc": 131,
+      "Gools": 125
+    }
+  },
+  {
+    "week": "9",
+    "header": "Bucky rush+rec",
+    "players": [
+      {
+        "name": "Bucky Irving",
+        "statType": "rush+rec",
+        "game": "TB @ CHI",
+        "team": "TB",
+        "rushingYards": 97,
+        "receivingYards": 28
+      }
+    ],
+    "actualYards": 125,
+    "closestMiss": 10,
+    "winners": [
+      "Zach"
+    ],
+    "guesses": {
+      "Zach": 115,
+      "Brandon": 146,
+      "Dan": 99,
+      "Beast": 92,
+      "Marc": 87,
+      "Bailey": 86,
+      "Kranker": 85,
+      "Tyler": 78,
+      "Gools": 77,
+      "Snow": 77,
+      "Spencer": 69,
+      "Jeff": 50
+    }
+  },
+  {
+    "week": "10",
+    "header": "McBride rec yds",
+    "players": [
+      {
+        "name": "Trey McBride",
+        "statType": "rec",
+        "team": "ARI",
+        "game": "LA @ ARI",
+        "receivingYards": 37
+      }
+    ],
+    "actualYards": 37,
+    "closestMiss": 9,
+    "winners": [
+      "Jeff"
+    ],
+    "guesses": {
+      "Jeff": 46,
+      "Tyler": 57,
+      "Kranker": 65,
+      "Dan": 76,
+      "Beast": 77,
+      "Bailey": 84,
+      "Zach": 85,
+      "Snow": 86,
+      "Brandon": 87,
+      "Marc": 87,
+      "Spencer": 87,
+      "Gools": 101
+    }
+  },
+  {
+    "week": "11",
+    "header": "Cook rush+rec",
+    "players": [
+      {
+        "name": "James Cook",
+        "statType": "rush+rec",
+        "game": "MIA @ BUF",
+        "team": "BUF",
+        "rushingYards": 89,
+        "receivingYards": 3
+      }
+    ],
+    "actualYards": 92,
+    "closestMiss": 1,
+    "winners": [
+      "Marc",
+      "Snow"
+    ],
+    "guesses": {
+      "Marc": 93,
+      "Snow": 91,
+      "Bailey": 111,
+      "Beast": 111,
+      "Dan": 111,
+      "Spencer": 111,
+      "Tyler": 72,
+      "Zach": 135,
+      "Gools": 141,
+      "Brandon": 154,
+      "Kranker": 155,
+      "Jeff": 200
+    }
+  },
+  {
+    "week": "12.1",
+    "header": "Mahomes pass yds",
+    "players": [
+      {
+        "name": "Patrick Mahomes",
+        "statType": "pass yds",
+        "game": "KC @ BUF",
+        "team": "KC",
+        "passingYards": 174
+      }
+    ],
+    "actualYards": 174,
+    "closestMiss": 7,
+    "winners": [
+      "Gools"
+    ],
+    "guesses": {
+      "Gools": 181,
+      "Spencer": 212,
+      "Zach": 234,
+      "Brandon": 246,
+      "Bailey": 248,
+      "Kranker": 267,
+      "Tyler": 268,
+      "Dan": 289,
+      "Beast": 301,
+      "Jeff": 325,
+      "Marc": 327,
+      "Snow": 328
+    }
+  },
+  {
+    "week": "13",
+    "playerId": "4360698",
+    "header": "Joe Milton pass+rush",
+    "players": [
+      {
+        "name": "Joe Milton",
+        "statType": "pass+rush",
+        "game": "PHI @ ARI",
+        "team": "PHI",
+        "passingYards": 155,
+        "rushingYards": -4
+      }
+    ],
+    "actualYards": 151,
+    "closestMiss": 62,
+    "winners": [
+      "Marc"
+    ],
+    "guesses": {
+      "Marc": 213,
+      "Dan": 234,
+      "Gools": 243,
+      "Kranker": 245,
+      "Brandon": 247,
+      "Jeff": 250,
+      "Spencer": 250,
+      "Snow": 268,
+      "Zach": 276,
+      "Bailey": 282,
+      "Beast": 288,
+      "Tyler": 321
+    }
+  },
+  {
+    "week": "14",
+    "playerId": "",
+    "header": "Chuba rush+rec",
+    "players": [
+      {
+        "name": "Chuba Hubbard",
+        "statType": "rush+rec",
+        "game": "NO @ CAR",
+        "team": "CAR",
+        "rushingYards": 174,
+        "receivingYards": 21,
+        "passingYards": 0
+      }
+    ],
+    "actualYards": 195,
+    "closestMiss": 24,
+    "winners": [ "Gools" ],
+    "guesses": {
+      "Marc": 113,
+      "Dan": 65,
+      "Gools": 171,
+      "Kranker": 115,
+      "Brandon": 98,
+      "Jeff": 123,
+      "Spencer": 169,
+      "Snow": 144,
+      "Zach": 125,
+      "Bailey": 110,
+      "Beast": 66,
+      "Tyler": 123
+    }
+  }
+]
