@@ -1,8 +1,21 @@
 [
   {
+    "id": "2026.1",
     "week": 1,
     "pickWeek": "1",
     "year": 2026,
+    "games": [
+      "NE @ SEA",
+      "SF v LAR",
+      "NO @ DET",
+      "TB @ CIN",
+      "BUF @ HOU",
+      "NYJ @ TEN",
+      "WAS @ PHI",
+      "GB @ MIN",
+      "DAL @ NYG",
+      "DEN @ KC"
+    ],
     "nflGameResults": {
       "NE @ SEA": {
         "awayTeam": "NE",
@@ -13,7 +26,8 @@
           "NE +3.5": "win",
           "SEA -3.5": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "SF v LAR": {
         "awayTeam": "SF",
@@ -24,7 +38,8 @@
           "LAR -4.5": "loss",
           "SF +4.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "NO @ DET": {
         "awayTeam": "NO",
@@ -35,7 +50,8 @@
           "DET -7": "loss",
           "NO +7": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "TB @ CIN": {
         "awayTeam": "TB",
@@ -46,7 +62,8 @@
           "CIN -3.5": "win",
           "TB +3.5": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "BUF @ HOU": {
         "awayTeam": "BUF",
@@ -57,7 +74,8 @@
           "BUF -1.5": "win",
           "HOU +1.5": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "NYJ @ TEN": {
         "awayTeam": "NYJ",
@@ -68,7 +86,8 @@
           "NYJ +1.5": "win",
           "TEN -1.5": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "WAS @ PHI": {
         "awayTeam": "WAS",
@@ -79,7 +98,8 @@
           "PHI -5.5": "loss",
           "WAS +5.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "GB @ MIN": {
         "awayTeam": "GB",
@@ -90,7 +110,8 @@
           "GB +1.5": "loss",
           "MIN -1.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "DAL @ NYG": {
         "awayTeam": "DAL",
@@ -101,7 +122,8 @@
           "DAL -3": "loss",
           "NYG +3": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "DEN @ KC": {
         "awayTeam": "DEN",
@@ -112,14 +134,26 @@
           "DEN +2.5": "loss",
           "KC -2.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       }
     }
   },
   {
+    "id": "2026.2",
     "week": 2,
     "pickWeek": "2",
     "year": 2026,
+    "games": [
+      "DET @ BUF",
+      "NO @ BAL",
+      "CIN @ HOU",
+      "MIN @ CHI",
+      "CAR @ ATL",
+      "JAX @ DEN",
+      "WAS @ DAL",
+      "NYG @ LAR"
+    ],
     "nflGameResults": {
       "DET @ BUF": {
         "awayTeam": "DET",
@@ -130,7 +164,8 @@
           "BUF -4.5": "win",
           "DET +4.5": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "NO @ BAL": {
         "awayTeam": "NO",
@@ -141,7 +176,8 @@
           "BAL -8.5": "loss",
           "NO +8.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "CIN @ HOU": {
         "awayTeam": "CIN",
@@ -152,7 +188,8 @@
           "CIN +2.5": "win",
           "HOU -2.5": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "MIN @ CHI": {
         "awayTeam": "MIN",
@@ -163,7 +200,8 @@
           "CHI -4.5": "loss",
           "MIN +4.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "CAR @ ATL": {
         "awayTeam": "CAR",
@@ -174,7 +212,8 @@
           "ATL +2.5": "loss",
           "CAR -2.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "JAX @ DEN": {
         "awayTeam": "JAX",
@@ -185,7 +224,8 @@
           "DEN -2.5": "win",
           "JAX +2.5": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "WAS @ DAL": {
         "awayTeam": "WAS",
@@ -196,7 +236,8 @@
           "DAL -4.5": "win",
           "WAS +4.5": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "NYG @ LAR": {
         "awayTeam": "NYG",
@@ -207,14 +248,26 @@
           "LAR -7": "win",
           "NYG +7": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       }
     }
   },
   {
+    "id": "2026.3",
     "week": 3,
     "pickWeek": "3",
     "year": 2026,
+    "games": [
+      "NYJ @ DET",
+      "LAC @ BUF",
+      "NE @ JAX",
+      "MIN @ TB",
+      "BAL v DAL",
+      "LV @ NO",
+      "LAR @ DEN",
+      "PHI @ CHI"
+    ],
     "nflGameResults": {
       "NYJ @ DET": {
         "awayTeam": "NYJ",
@@ -225,7 +278,8 @@
           "DET -6.5": "win",
           "NYJ +6.5": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "LAC @ BUF": {
         "awayTeam": "LAC",
@@ -236,7 +290,8 @@
           "BUF -7": "win",
           "LAC +7": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "NE @ JAX": {
         "awayTeam": "NE",
@@ -247,7 +302,8 @@
           "JAX -3": "win",
           "NE +3": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "MIN @ TB": {
         "awayTeam": "MIN",
@@ -258,7 +314,8 @@
           "MIN -1.5": "win",
           "TB +1.5": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "BAL v DAL": {
         "awayTeam": "BAL",
@@ -269,7 +326,8 @@
           "BAL -3.5": "loss",
           "DAL +3.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "LV @ NO": {
         "awayTeam": "LV",
@@ -280,7 +338,8 @@
           "LV +3.5": "win",
           "NO -3.5": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "LAR @ DEN": {
         "awayTeam": "LAR",
@@ -291,7 +350,8 @@
           "DEN +2.5": "win",
           "LAR -2.5": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "PHI @ CHI": {
         "awayTeam": "PHI",
@@ -302,14 +362,26 @@
           "CHI +4.5": "win",
           "PHI -4.5": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       }
     }
   },
   {
+    "id": "2026.4",
     "week": 4,
     "pickWeek": "4",
     "year": 2026,
+    "games": [
+      "JAX @ CIN",
+      "DAL @ HOU",
+      "NYJ @ CHI",
+      "ARI @ NYG",
+      "KC @ LV",
+      "LAC @ SEA",
+      "DEN @ SF",
+      "DET @ CAR"
+    ],
     "nflGameResults": {
       "JAX @ CIN": {
         "awayTeam": "JAX",
@@ -320,7 +392,8 @@
           "CIN -2.5": "loss",
           "JAX +2.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "DAL @ HOU": {
         "awayTeam": "DAL",
@@ -331,7 +404,8 @@
           "DAL +2.5": "win",
           "HOU -2.5": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "NYJ @ CHI": {
         "awayTeam": "NYJ",
@@ -342,7 +416,8 @@
           "CHI -3.5": "win",
           "NYJ +3.5": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "ARI @ NYG": {
         "awayTeam": "ARI",
@@ -353,7 +428,8 @@
           "ARI -2.5": "loss",
           "NYG +2.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "KC @ LV": {
         "awayTeam": "KC",
@@ -364,7 +440,8 @@
           "KC -4.5": "loss",
           "LV +4.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "LAC @ SEA": {
         "awayTeam": "LAC",
@@ -375,7 +452,8 @@
           "LAC +7": "push",
           "SEA -7": "push"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "DEN @ SF": {
         "awayTeam": "DEN",
@@ -386,7 +464,8 @@
           "DEN +2.5": "loss",
           "SF -2.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "DET @ CAR": {
         "awayTeam": "DET",
@@ -397,14 +476,26 @@
           "CAR +3.5": "win",
           "DET -3.5": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       }
     }
   },
   {
+    "id": "2026.5",
     "week": 5,
     "pickWeek": "5",
     "year": 2026,
+    "games": [
+      "PHI v JAX",
+      "MIN @ NO",
+      "IND @ PIT",
+      "LV @ NE",
+      "DET @ ARI",
+      "SF @ SEA",
+      "BAL @ ATL",
+      "BUF @ LAR"
+    ],
     "nflGameResults": {
       "PHI v JAX": {
         "awayTeam": "PHI",
@@ -415,7 +506,8 @@
           "JAX -7": "loss",
           "PHI +7": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "MIN @ NO": {
         "awayTeam": "MIN",
@@ -426,7 +518,8 @@
           "MIN -1.5": "win",
           "NO +1.5": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "IND @ PIT": {
         "awayTeam": "IND",
@@ -437,7 +530,8 @@
           "IND +2.5": "loss",
           "PIT -2.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "LV @ NE": {
         "awayTeam": "LV",
@@ -448,7 +542,8 @@
           "LV +3.5": "loss",
           "NE -3.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "DET @ ARI": {
         "awayTeam": "DET",
@@ -459,7 +554,8 @@
           "ARI +5.5": "loss",
           "DET -5.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "SF @ SEA": {
         "awayTeam": "SF",
@@ -470,7 +566,8 @@
           "SEA -2.5": "loss",
           "SF +2.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "BAL @ ATL": {
         "awayTeam": "BAL",
@@ -481,7 +578,8 @@
           "ATL -3.5": "loss",
           "BAL +3.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "BUF @ LAR": {
         "awayTeam": "BUF",
@@ -492,14 +590,26 @@
           "BUF +3": "win",
           "LAR -3": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       }
     }
   },
   {
+    "id": "2026.6",
     "week": 6,
     "pickWeek": "6",
     "year": 2026,
+    "games": [
+      "CHI @ ATL",
+      "BAL @ CLE",
+      "TEN @ IND",
+      "NYJ @ NE",
+      "NO @ NYG",
+      "CAR @ PHI",
+      "LAC @ KC",
+      "DAL @ GB"
+    ],
     "nflGameResults": {
       "CHI @ ATL": {
         "awayTeam": "CHI",
@@ -510,7 +620,8 @@
           "ATL +1.5": "loss",
           "CHI -1.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "BAL @ CLE": {
         "awayTeam": "BAL",
@@ -521,7 +632,8 @@
           "BAL -5.5": "loss",
           "CLE +5.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "TEN @ IND": {
         "awayTeam": "TEN",
@@ -532,7 +644,8 @@
           "IND -7": "loss",
           "TEN +7": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "NYJ @ NE": {
         "awayTeam": "NYJ",
@@ -543,7 +656,8 @@
           "NE -7.5": "loss",
           "NYJ +7.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "NO @ NYG": {
         "awayTeam": "NO",
@@ -554,7 +668,8 @@
           "NO -1.5": "win",
           "NYG +1.5": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "CAR @ PHI": {
         "awayTeam": "CAR",
@@ -567,7 +682,8 @@
           "PHI +1.5": "loss",
           "PHI +3.5": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "LAC @ KC": {
         "awayTeam": "LAC",
@@ -578,7 +694,8 @@
           "KC -8.5": "win",
           "LAC +8.5": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "DAL @ GB": {
         "awayTeam": "DAL",
@@ -589,14 +706,26 @@
           "DAL +1.5": "loss",
           "GB -1.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       }
     }
   },
   {
+    "id": "2026.7",
     "week": 7,
     "pickWeek": "7",
     "year": 2026,
+    "games": [
+      "NE @ CHI",
+      "SF @ ATL",
+      "CLE @ TEN",
+      "CIN @ BAL",
+      "DEN @ ARI",
+      "LAR @ LV",
+      "GB @ DET",
+      "KC @ SEA"
+    ],
     "nflGameResults": {
       "NE @ CHI": {
         "awayTeam": "NE",
@@ -607,7 +736,8 @@
           "CHI -3": "win",
           "NE +3": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "SF @ ATL": {
         "awayTeam": "SF",
@@ -618,7 +748,8 @@
           "ATL +3": "win",
           "SF -3": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "CLE @ TEN": {
         "awayTeam": "CLE",
@@ -629,7 +760,8 @@
           "CLE -1.5": "win",
           "TEN +1.5": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "CIN @ BAL": {
         "awayTeam": "CIN",
@@ -640,7 +772,8 @@
           "BAL -2.5": "loss",
           "CIN +2.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "DEN @ ARI": {
         "awayTeam": "DEN",
@@ -651,7 +784,8 @@
           "ARI +4.5": "loss",
           "DEN -4.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "LAR @ LV": {
         "awayTeam": "LAR",
@@ -662,7 +796,8 @@
           "LAR -4.5": "win",
           "LV +4.5": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "GB @ DET": {
         "awayTeam": "GB",
@@ -673,7 +808,8 @@
           "DET -3": "push",
           "GB +3": "push"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "KC @ SEA": {
         "awayTeam": "KC",
@@ -684,14 +820,26 @@
           "KC +2.5": "loss",
           "SEA -2.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       }
     }
   },
   {
+    "id": "2026.8",
     "week": 8,
     "pickWeek": "8",
     "year": 2026,
+    "games": [
+      "CLE @ PIT",
+      "BAL @ BUF",
+      "MIN @ DET",
+      "ATL @ TB",
+      "ARI @ DAL",
+      "KC @ DEN",
+      "PHI @ WAS",
+      "CHI @ SEA"
+    ],
     "nflGameResults": {
       "CLE @ PIT": {
         "awayTeam": "CLE",
@@ -702,7 +850,8 @@
           "CLE +3.5": "loss",
           "PIT -3.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "BAL @ BUF": {
         "awayTeam": "BAL",
@@ -713,7 +862,8 @@
           "BAL +3": "loss",
           "BUF -3": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "MIN @ DET": {
         "awayTeam": "MIN",
@@ -724,7 +874,8 @@
           "DET -3.5": "win",
           "MIN +3.5": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "ATL @ TB": {
         "awayTeam": "ATL",
@@ -735,7 +886,8 @@
           "ATL +2.5": "loss",
           "TB -2.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "ARI @ DAL": {
         "awayTeam": "ARI",
@@ -746,7 +898,8 @@
           "ARI +7": "win",
           "DAL -7": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "KC @ DEN": {
         "awayTeam": "KC",
@@ -757,7 +910,8 @@
           "DEN +1.5": "win",
           "KC -1.5": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "PHI @ WAS": {
         "awayTeam": "PHI",
@@ -768,7 +922,8 @@
           "PHI +6": "loss",
           "WAS -6": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "CHI @ SEA": {
         "awayTeam": "CHI",
@@ -779,14 +934,26 @@
           "CHI +3": "win",
           "SEA -3": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       }
     }
   },
   {
+    "id": "2026.9",
     "week": 9,
     "pickWeek": "9",
     "year": 2026,
+    "games": [
+      "CIN v ATL",
+      "DET @ MIA",
+      "Shedeur @ NO",
+      "DEN @ CAR",
+      "LAR @ WAS",
+      "NYG @ Milton",
+      "GB @ NE",
+      "Minshew @ Lock"
+    ],
     "nflGameResults": {
       "CIN v ATL": {
         "awayTeam": "CIN",
@@ -797,7 +964,8 @@
           "ATL +3": "loss",
           "CIN -3": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "DET @ MIA": {
         "awayTeam": "DET",
@@ -808,7 +976,8 @@
           "DET -7": "win",
           "MIA +7": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "Shedeur @ NO": {
         "awayTeam": "CLE",
@@ -819,7 +988,8 @@
           "CLE +3": "win",
           "NO -3": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "DEN @ CAR": {
         "awayTeam": "DEN",
@@ -830,7 +1000,8 @@
           "CAR +2.5": "loss",
           "DEN -2.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "LAR @ WAS": {
         "awayTeam": "LAR",
@@ -841,7 +1012,8 @@
           "LAR -5.5": "win",
           "WAS +5.5": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "NYG @ Milton": {
         "awayTeam": "NYG",
@@ -852,7 +1024,8 @@
           "NYG -3.5": "win",
           "PHI +3.5": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "GB @ NE": {
         "awayTeam": "GB",
@@ -863,7 +1036,8 @@
           "GB +3": "win",
           "NE -3": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "Minshew @ Lock": {
         "awayTeam": "ARI",
@@ -874,14 +1048,26 @@
           "ARI +8.5": "loss",
           "SEA -8.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       }
     }
   },
   {
+    "id": "2026.10",
     "week": 10,
     "pickWeek": "10",
     "year": 2026,
+    "games": [
+      "NE v DET",
+      "HOU @ CLE",
+      "KC @ ATL",
+      "MIN @ GB",
+      "MIA @ IND",
+      "SF @ DAL",
+      "PIT @ CIN",
+      "LAC @ BAL"
+    ],
     "nflGameResults": {
       "NE v DET": {
         "awayTeam": "NE",
@@ -892,7 +1078,8 @@
           "DET -2.5": "win",
           "NE +2.5": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "HOU @ CLE": {
         "awayTeam": "HOU",
@@ -903,7 +1090,8 @@
           "CLE +4.5": "win",
           "HOU -4.5": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "KC @ ATL": {
         "awayTeam": "KC",
@@ -914,7 +1102,8 @@
           "ATL +3.5": "loss",
           "KC -3.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "MIN @ GB": {
         "awayTeam": "MIN",
@@ -925,7 +1114,8 @@
           "GB -3": "loss",
           "MIN +3": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "MIA @ IND": {
         "awayTeam": "MIA",
@@ -936,7 +1126,8 @@
           "IND -3.5": "loss",
           "MIA +3.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "SF @ DAL": {
         "awayTeam": "SF",
@@ -947,7 +1138,8 @@
           "DAL +4.5": "loss",
           "SF -4.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "PIT @ CIN": {
         "awayTeam": "PIT",
@@ -958,7 +1150,8 @@
           "CIN -3.5": "win",
           "PIT +3.5": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "LAC @ BAL": {
         "awayTeam": "LAC",
@@ -969,14 +1162,26 @@
           "BAL -4.5": "loss",
           "LAC +4.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       }
     }
   },
   {
+    "id": "2026.11",
     "week": 11,
     "pickWeek": "11",
     "year": 2026,
+    "games": [
+      "MIA @ BUF",
+      "TEN @ DAL",
+      "TB @ DET",
+      "ARI @ KC",
+      "PIT @ PHI",
+      "BAL @ CAR",
+      "MIN v SF",
+      "CIN @ WAS"
+    ],
     "nflGameResults": {
       "MIA @ BUF": {
         "awayTeam": "MIA",
@@ -987,7 +1192,8 @@
           "BUF -16.5": "win",
           "MIA +16.5": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "TEN @ DAL": {
         "awayTeam": "TEN",
@@ -998,7 +1204,8 @@
           "DAL -8.5": "win",
           "TEN +8.5": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "TB @ DET": {
         "awayTeam": "TB",
@@ -1009,7 +1216,8 @@
           "DET -7": "win",
           "TB +7": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "ARI @ KC": {
         "awayTeam": "ARI",
@@ -1020,7 +1228,8 @@
           "ARI +15.5": "loss",
           "KC -15.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "PIT @ PHI": {
         "awayTeam": "PIT",
@@ -1031,7 +1240,8 @@
           "PHI +4.5": "win",
           "PIT -4.5": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "BAL @ CAR": {
         "awayTeam": "BAL",
@@ -1042,7 +1252,8 @@
           "BAL +2.5": "win",
           "CAR -2.5": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "MIN v SF": {
         "awayTeam": "MIN",
@@ -1053,7 +1264,8 @@
           "MIN +3": "loss",
           "SF -3": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "CIN @ WAS": {
         "awayTeam": "CIN",
@@ -1064,14 +1276,23 @@
           "CIN -6.5": "loss",
           "WAS +6.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       }
     }
   },
   {
+    "id": "2026.12.1",
     "week": 12,
     "pickWeek": "12.1",
     "year": 2026,
+    "games": [
+      "GB @ LAR",
+      "CHI @ DET",
+      "PHI @ DAL",
+      "KC @ BUF",
+      "DEN @ PIT"
+    ],
     "nflGameResults": {
       "GB @ LAR": {
         "awayTeam": "GB",
@@ -1082,7 +1303,8 @@
           "GB +2.5": "loss",
           "LAR -2.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "CHI @ DET": {
         "awayTeam": "CHI",
@@ -1093,7 +1315,8 @@
           "CHI -2.5": "win",
           "DET +2.5": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "PHI @ DAL": {
         "awayTeam": "PHI",
@@ -1104,7 +1327,8 @@
           "DAL -8.5": "loss",
           "PHI +8.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "KC @ BUF": {
         "awayTeam": "KC",
@@ -1115,7 +1339,8 @@
           "BUF -3": "push",
           "KC +3": "push"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "DEN @ PIT": {
         "awayTeam": "DEN",
@@ -1126,14 +1351,26 @@
           "DEN -3": "loss",
           "PIT +3": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       }
     }
   },
   {
+    "id": "2026.12.2",
     "week": 12,
     "pickWeek": "12.2",
     "year": 2026,
+    "games": [
+      "NYG @ IND",
+      "ATL @ MIN",
+      "BAL @ HOU",
+      "NYJ @ MIA",
+      "NE @ LAC",
+      "SEA @ SF",
+      "LV @ CLE",
+      "CAR @ TB"
+    ],
     "nflGameResults": {
       "NYG @ IND": {
         "awayTeam": "NYG",
@@ -1144,7 +1381,8 @@
           "IND +6.5": "win",
           "NYG -6.5": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "ATL @ MIN": {
         "awayTeam": "ATL",
@@ -1155,7 +1393,8 @@
           "ATL +6.5": "loss",
           "MIN -6.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "BAL @ HOU": {
         "awayTeam": "BAL",
@@ -1166,7 +1405,8 @@
           "BAL +6.5": "win",
           "HOU -6.5": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "NYJ @ MIA": {
         "awayTeam": "NYJ",
@@ -1177,7 +1417,8 @@
           "MIA +3.5": "loss",
           "NYJ -3.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "NE @ LAC": {
         "awayTeam": "NE",
@@ -1188,7 +1429,8 @@
           "LAC -1.5": "loss",
           "NE +1.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "SEA @ SF": {
         "awayTeam": "SEA",
@@ -1199,7 +1441,8 @@
           "SEA +3.5": "win",
           "SF -3.5": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "LV @ CLE": {
         "awayTeam": "LV",
@@ -1210,7 +1453,8 @@
           "CLE -4.5": "loss",
           "LV +4.5": "win"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       },
       "CAR @ TB": {
         "awayTeam": "CAR",
@@ -1221,110 +1465,130 @@
           "CAR +3": "win",
           "TB -3": "loss"
         },
-        "complete": true
+        "complete": true,
+        "started": true
       }
     }
   },
   {
+    "id": "2026.13",
     "week": 13,
     "pickWeek": "13",
     "year": 2026,
+    "games": [
+      "CIN @ CLE",
+      "DET @ ATL",
+      "SF @ NYG",
+      "JAX @ CHI",
+      "PHI @ ARI",
+      "CAR @ MIN",
+      "HOU @ PIT",
+      "DAL @ SEA"
+    ],
     "nflGameResults": {
       "CIN @ CLE": {
         "gameId": "",
         "awayTeam": "CIN",
         "homeTeam": "CLE",
-        "awayScore": 0,
-        "homeScore": 0,
+        "awayScore": 10,
+        "homeScore": 27,
         "pickResults": {
-          "CIN -7": "not started",
-          "CLE +7": "not started"
+          "CIN -7": "loss",
+          "CLE +7": "win"
         },
-        "complete": false
+        "complete": true,
+        "started": true
       },
       "DET @ ATL": {
         "gameId": "",
         "awayTeam": "DET",
         "homeTeam": "ATL",
-        "awayScore": 0,
-        "homeScore": 0,
+        "awayScore": 20,
+        "homeScore": 12,
         "pickResults": {
-          "DET -5.5": "not started",
-          "ATL +5.5": "not started"
+          "DET -5.5": "win",
+          "ATL +5.5": "loss"
         },
-        "complete": false
+        "complete": true,
+        "started": true
       },
       "SF @ NYG": {
         "gameId": "",
         "awayTeam": "SF",
         "homeTeam": "NYG",
-        "awayScore": 0,
-        "homeScore": 0,
+        "awayScore": 33,
+        "homeScore": 23,
         "pickResults": {
-          "SF -6.5": "not started",
-          "NYG +6.5": "not started"
+          "SF -6.5": "win",
+          "NYG +6.5": "loss"
         },
-        "complete": false
+        "complete": true,
+        "started": true
       },
       "JAX @ CHI": {
         "gameId": "",
         "awayTeam": "JAX",
         "homeTeam": "CHI",
-        "awayScore": 0,
-        "homeScore": 0,
+        "awayScore": 9,
+        "homeScore": 27,
         "pickResults": {
-          "JAX +3": "not started",
-          "CHI -3": "not started"
+          "JAX +3": "loss",
+          "CHI -3": "win"
         },
-        "complete": false
+        "complete": true,
+        "started": true
       },
       "PHI @ ARI": {
         "gameId": "",
         "awayTeam": "PHI",
         "homeTeam": "ARI",
-        "awayScore": 0,
-        "homeScore": 0,
+        "awayScore": 38,
+        "homeScore": 39,
         "pickResults": {
-          "PHI -4.5": "not started",
-          "ARI +4.5": "not started"
+          "PHI -4.5": "loss",
+          "ARI +4.5": "win"
         },
-        "complete": false
+        "complete": true,
+        "started": true
       },
       "CAR @ MIN": {
         "gameId": "",
         "awayTeam": "CAR",
         "homeTeam": "MIN",
-        "awayScore": 0,
-        "homeScore": 0,
+        "awayScore": 17,
+        "homeScore": 30,
         "pickResults": {
-          "CAR +7": "not started",
-          "MIN -7": "not started"
+          "CAR +7": "loss",
+          "MIN -7": "win"
         },
-        "complete": false
+        "complete": true,
+        "started": true
       },
       "HOU @ PIT": {
         "gameId": "",
         "awayTeam": "HOU",
         "homeTeam": "PIT",
-        "awayScore": 0,
-        "homeScore": 0,
+        "awayScore": 10,
+        "homeScore": 13,
         "pickResults": {
-          "HOU -2.5": "not started",
-          "PIT +2.5": "not started"
+          "HOU -2.5": "loss",
+          "PIT +2.5": "win"
         },
-        "complete": false
+        "complete": true,
+        "started": true
       },
       "DAL @ SEA": {
         "gameId": "",
         "awayTeam": "DAL",
         "homeTeam": "SEA",
-        "awayScore": 0,
-        "homeScore": 0,
+        "awayScore": 10,
+        "homeScore": 36,
         "pickResults": {
-          "DAL +6.5": "not started",
-          "SEA -6.5": "not started"
+          "DAL +6.5": "loss",
+          "SEA -6.5": "win"
         },
-        "complete": false
+        "complete": true,
+        "started": true
       }
     }
   },
