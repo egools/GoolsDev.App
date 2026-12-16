@@ -1,4 +1,5 @@
-﻿@model PickemData
+﻿@using GoolsDev.Data.Models
+@model PickemData
 
 @{
     var allPicks = Model.ParlayResults.SelectMany(p => p.Value);

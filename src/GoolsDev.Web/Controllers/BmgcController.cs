@@ -36,15 +36,15 @@ public class BmgcController(
         var parlayResults = await pickemDataService.GetParlays(_defaultPickemYear);
         model.ParlayResults = parlayResults;
 
-        var picks = await pickemDataService.GetPicks(_defaultPickemYear);
+        var picks = await pickemDataService.GetPicksNew(_defaultPickemYear);
         model.Picks = picks;
 
-        var pickemScoreboard = await pickemDataService.GetScoreboard(_defaultPickemYear);
+        var metadata = await pickemDataService.GetMetaData(_defaultPickemYear);
+        var pickemScoreboard = await pickemDataService.GetProps(_defaultPickemYear);
         var gameDocs = await pickemDataManager.GetCurrentGames(_defaultPickemYear, _currentPickemWeek, true);
-        model.Weeks = pickemScoreboard.Weeks;
-        model.PickerNames = pickemScoreboard.Pickers;
-        model.PropResults = pickemScoreboard.PropResults;
-        model.PickemScores = pickemScoreboard.PickemScores;
+        model.Weeks = metadata.Weeks;
+        model.PickerNames = metadata.Pickers;
+        model.YardageProps = await pickemDataService.GetProps(_defaultPickemYear);
         model.NflGameResults = gameDocs.SelectMany(doc => doc.NflGameResults).ToDictionary();
         model.CurrentWeek = _currentPickemWeek.ToString();
 

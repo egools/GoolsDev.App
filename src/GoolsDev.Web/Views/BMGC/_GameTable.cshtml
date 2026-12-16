@@ -1,4 +1,5 @@
-﻿@model PickemData
+﻿@using GoolsDev.Data.Models
+@model PickemData
 
 <h2 class="pickem-header">Active Games</h2>
 <div class="baldy-table">
@@ -27,11 +28,13 @@
             </tr>
         </thead>
         <tbody>
-            @foreach (var picker in Model.Picks)
+            @foreach (var picker in Model.PickerNames)
             {
-                var weekPicks = picker.Value.FirstOrDefault(p => p.Week == Model.CurrentWeek);
+                var weekPicks = Model.Picks.FirstOrDefault(p => 
+                    p.PickWeek == Model.CurrentWeek
+                    && p.Picker == picker);
                 <tr>
-                    <th>@picker.Key</th>
+                    <th>@picker</th>
                     @foreach (var game in Model.NflGameResults)
                     {
                         var pick = "???";
@@ -67,23 +70,24 @@
             </tr>
         </thead>
         <tbody>
-            @foreach (var kvp in Model.PickemScores.OrderByDescending(p => p.Value.GamePoints))
+            @{
+                var grouping = Model.Picks.GroupBy(p => p.Picker);
+            }
+            @foreach (var pickerGroup in grouping.OrderByDescending(g => g.Sum(p => p.GamePoints)))
             {
-                var picker = kvp.Key;
-                var pickemScore = kvp.Value;
                 var keyPicksCorrect = 0;
                 var totalKeyPicks = 0;
                 <tr>
-                    <th>@picker</th>
+                    <th>@pickerGroup.Key</th>
                     @foreach (var week in Model.Weeks)
                     {
-                        pickemScore.WeekResults.TryGetValue(week.ToString(), out var result);
-                        if (result != null)
+                        var pick = pickerGroup.FirstOrDefault(p => p.PickWeek == week);
+                        if (pick != null)
                         {
                             totalKeyPicks++;
                             <td>
-                                @result.GamePoints
-                                @if (result.KeyPickCorrect)
+                                @pick.GamePoints
+                                @if (pick.KeyPickCorrect)
                                 {
                                     <span class="key-hit">🔑</span>
                                     keyPicksCorrect++;
@@ -96,7 +100,7 @@
                         }
                     }
                     <td>
-                        @pickemScore.GamePoints<br />
+                        @pickerGroup.Sum(p => p.GamePoints)<br />
                         (@keyPicksCorrect/@totalKeyPicks)
                     </td>
                 </tr>
@@ -109,13 +113,7 @@
                 }
                 @foreach (var week in Model.Weeks)
                 {
-                    var allWeekScores = Model.PickemScores
-                        .Select(p =>
-                        {
-                            p.Value.WeekResults.TryGetValue(week.ToString(), out var result);
-                            return result;
-                        })
-                        .Where(p => p != null);
+                    var allWeekScores = Model.Picks.Where(p => p.PickWeek == week);
                     var keyPicksCorrect = allWeekScores.Count(p => p.KeyPickCorrect);
                     allKeyPicksCorrect += keyPicksCorrect;
                     allKeyPicks += allWeekScores.Count();
@@ -125,7 +123,7 @@
                     </td>
                 }
                 <td>
-                    @Model.PickemScores.Sum(p => p.Value.GamePoints)<br />
+                    @Model.Picks.Sum(p => p.GamePoints)<br />
                     (@allKeyPicksCorrect/@allKeyPicks)
                 </td>
             </tr>
