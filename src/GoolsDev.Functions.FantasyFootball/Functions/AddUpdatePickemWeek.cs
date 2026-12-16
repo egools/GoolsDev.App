@@ -135,7 +135,7 @@ public class AddUpdatePickemWeek(
                 yardageIsValid: false,
                 yardageResult: new BadRequestObjectResult("YardageHeader required for new week data."));
 
-        thisProp = new YardagePropNew
+        thisProp = new YardageProp
         {
             Week = request.Week,
             PickWeek = request.PickWeek,
@@ -150,7 +150,7 @@ public class AddUpdatePickemWeek(
                     yardageIsValid: false,
                     yardageResult: new BadRequestObjectResult("All players require StatType for new week data."));
 
-            thisProp.Players.Add(new YardagePropPlayerNew
+            thisProp.Players.Add(new YardagePropPlayer
             {
                 Name = player.Name,
                 StatType = player.StatType,

@@ -34,7 +34,7 @@ public class BmgcController(
     [OutputCache]
     public async Task<IActionResult> Pickem()
     {
-        var model = new PickemData();
+        var model = new PickemViewModel();
 
         var parlayResults = await pickemDataService.GetParlays(_defaultPickemYear);
         model.ParlayResults = parlayResults;

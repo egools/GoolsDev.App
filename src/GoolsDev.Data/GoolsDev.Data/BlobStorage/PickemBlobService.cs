@@ -18,8 +18,8 @@ public class PickemBlobService(BlobServiceClient client, IMemoryCache cache) : I
     };
 
     public async Task<Dictionary<string, List<ParlayPick>>> GetParlays(int year) => await GetAsync<Dictionary<string, List<ParlayPick>>>($"pickem/{year}/parlays.json");
-    public async Task<List<PickNew>> GetPicksNew(int year) => await GetAsync<List<PickNew>>($"pickem/{year}/picks_new.json");
-    public async Task<List<YardagePropNew>> GetProps(int year) => await GetAsync<List<YardagePropNew>>($"pickem/{year}/props.json");
+    public async Task<List<WeekPicks>> GetPicksNew(int year) => await GetAsync<List<WeekPicks>>($"pickem/{year}/picks_new.json");
+    public async Task<List<YardageProp>> GetProps(int year) => await GetAsync<List<YardageProp>>($"pickem/{year}/props.json");
     public async Task<PickemMetaData> GetMetaData(int year) => await GetAsync<PickemMetaData>($"pickem/{year}/meta_data.json");
 
     public async Task<T?> GetAsync<T>(string blobName)
@@ -104,8 +104,8 @@ public interface IPickemBlobService
     Task<T?> GetAsync<T>(string blobName);
     Task<Dictionary<string, List<ParlayPick>>> GetParlays(int year);
     Task<PickemMetaData> GetMetaData(int year);
-    Task<List<PickNew>> GetPicksNew(int year);
-    Task<List<YardagePropNew>> GetProps(int year);
+    Task<List<WeekPicks>> GetPicksNew(int year);
+    Task<List<YardageProp>> GetProps(int year);
     Task<string> GetRawAsync(string blobName);
     Task UploadAsync<T>(string blobName, T value, CancellationToken ct = default);
     Task UploadRawAsync(string blobName, string json, CancellationToken ct = default);

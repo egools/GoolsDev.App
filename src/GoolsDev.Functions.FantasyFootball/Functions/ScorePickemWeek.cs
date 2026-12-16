@@ -86,7 +86,7 @@ public class ScorePickemWeek(
         return new OkObjectResult($"Week {request.PickWeek} Scored.");
     }
 
-    private static int CalculateActualYards(YardagePropPlayerNew player)
+    private static int CalculateActualYards(YardagePropPlayer player)
     {
         return player.StatType switch
         {
