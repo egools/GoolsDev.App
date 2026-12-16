@@ -1,7 +1,7 @@
 ﻿using EspnDataService;
 using GoolsDev.Data.BlobStorage;
 using GoolsDev.Data.Cosmos;
-using GoolsDev.Functions.FantasyFootball.Functions;
+using GoolsDev.Functions.FantasyFootball.Functions.Pickem;
 using Microsoft.AspNetCore.Mvc;
 using NSubstitute;
 

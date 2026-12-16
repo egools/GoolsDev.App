@@ -11,7 +11,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 
-namespace GoolsDev.Functions.FantasyFootball.Functions;
+namespace GoolsDev.Functions.FantasyFootball.Functions.Pickem;
 
 public class AddUpdatePickemWeek(
     ICosmosPickemGames cosmosPickemGames,
@@ -24,23 +24,27 @@ public class AddUpdatePickemWeek(
         [Microsoft.Azure.Functions.Worker.Http.FromBody] AddPickemWeekRequest request)
     {
 
-        (bool yardageIsValid, IActionResult yardageResult) = await AddUpdateYardageProp(request);
-        if (!yardageIsValid)
+        var (valid, message) = ValidateRequest(request);
+        if (!valid)
         {
-            return yardageResult;
+            return new BadRequestObjectResult(message);
         }
 
-        (bool gameIsValid, IActionResult gamesResult) = await AddUpdateGames(request);
-        if (!gameIsValid)
+        await AddUpdateYardageProp(request);
+
+        var espnResult = await espnNflService.GetNflRegularSeasonGames(request.Year, request.Week);
+        if (!espnResult.Success)
         {
-            return gamesResult;
+            return new BadRequestObjectResult("Error fetching games for week.");
         }
+        var gameResults = espnResult.Data;
+
+        await AddUpdateGames(request, gameResults);
 
         return new OkObjectResult("Week updated.");
-
     }
 
-    private async Task<(bool gameIsValid, IActionResult gamesResult)> AddUpdateGames(AddPickemWeekRequest request)
+    private async Task AddUpdateGames(AddPickemWeekRequest request, IEnumerable<NflGame> gameResults)
     {
         var gamesDoc = (await cosmosPickemGames.GetPickemGames(request.Year, request.Week))
                     .FirstOrDefault(g => g.PickWeek == request.PickWeek) ??
@@ -50,25 +54,10 @@ public class AddUpdatePickemWeek(
                         PickWeek = request.PickWeek,
                         Year = request.Year
                     };
-        var espnResult = await espnNflService.GetNflRegularSeasonGames(request.Year, request.Week);
 
-        if (!espnResult.Success)
-        {
-            return (
-                gameIsValid: false,
-                gamesResult: new BadRequestObjectResult("Error fetching games for week."));
-        }
-
-        var gameResults = espnResult.Data;
         foreach (var kvp in request.Games)
         {
-            if (!NflGameHelper.TryParseMatchup(kvp.Key, out var matchup))
-            {
-                return (
-                    gameIsValid: false,
-                    gamesResult: new BadRequestObjectResult($"Invalid matchup: {kvp.Key}"));
-            }
-
+            var _ = NflGameHelper.TryParseMatchup(kvp.Key, out var matchup);
             if (!gamesDoc.NflGameResults.TryGetValue(kvp.Key, out var game))
             {
                 gamesDoc.Games.Add(kvp.Key);
@@ -115,12 +104,9 @@ public class AddUpdatePickemWeek(
         }
 
         await cosmosPickemGames.UpsertPickemGames(gamesDoc);
-        return (
-            gameIsValid: true,
-            gamesResult: null);
     }
 
-    private async Task<(bool yardageIsValid, IActionResult yardageResult)> AddUpdateYardageProp(AddPickemWeekRequest request)
+    private async Task AddUpdateYardageProp(AddPickemWeekRequest request)
     {
         var allProps = await pickemBlobService.GetProps(request.Year);
         var thisProp = allProps.FirstOrDefault(p => p.PickWeek == request.PickWeek);
@@ -129,11 +115,6 @@ public class AddUpdatePickemWeek(
         {
             allProps.RemoveAt(allProps.IndexOf(thisProp));
         }
-
-        if (string.IsNullOrEmpty(request.YardageHeader))
-            return (
-                yardageIsValid: false,
-                yardageResult: new BadRequestObjectResult("YardageHeader required for new week data."));
 
         thisProp = new YardageProp
         {
@@ -145,11 +126,6 @@ public class AddUpdatePickemWeek(
         };
         foreach (var player in request.YardagePlayers)
         {
-            if (string.IsNullOrEmpty(player.StatType))
-                return (
-                    yardageIsValid: false,
-                    yardageResult: new BadRequestObjectResult("All players require StatType for new week data."));
-
             thisProp.Players.Add(new YardagePropPlayer
             {
                 Name = player.Name,
@@ -164,9 +140,25 @@ public class AddUpdatePickemWeek(
 
         allProps.Add(thisProp);
         await pickemBlobService.UploadAsync($"pickem/{request.Year}/props.json", allProps);
-        return (
-            yardageIsValid: true,
-            yardageResult: null);
+    }
+
+    private static (bool valid, string message) ValidateRequest(AddPickemWeekRequest request)
+    {
+        foreach (var kvp in request.Games)
+        {
+            if (!NflGameHelper.TryParseMatchup(kvp.Key, out var matchup))
+            {
+                return (false, $"Invalid matchup: {kvp.Key}");
+            }
+        }
+
+        if (string.IsNullOrEmpty(request.YardageHeader))
+            return (false, "YardageHeader required for new week data.");
+
+        if (request.YardagePlayers.Any(p => string.IsNullOrEmpty(p.StatType)))
+            return (false, "All players require StatType for new week data.");
+
+        return (true, string.Empty);
     }
 }
 

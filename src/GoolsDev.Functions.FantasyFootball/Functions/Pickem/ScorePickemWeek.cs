@@ -9,7 +9,7 @@ using System;
 using System.Linq;
 using System.Threading.Tasks;
 
-namespace GoolsDev.Functions.FantasyFootball.Functions;
+namespace GoolsDev.Functions.FantasyFootball.Functions.Pickem;
 
 public class ScorePickemWeek(
     IPickemBlobService pickemBlobService,

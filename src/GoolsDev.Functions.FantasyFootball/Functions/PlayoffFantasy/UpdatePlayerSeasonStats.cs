@@ -6,7 +6,7 @@ using Microsoft.Azure.Functions.Worker;
 using System.Linq;
 using System.Threading.Tasks;
 
-namespace GoolsDev.Functions.FantasyFootball.Functions;
+namespace GoolsDev.Functions.FantasyFootball.Functions.PlayoffFantasy;
 
 public class UpdatePlayerSeasonStats(
     IEspnNflService espnService,

@@ -10,7 +10,7 @@ using System.Linq;
 using System.Net;
 using System.Threading.Tasks;
 
-namespace GoolsDev.Functions.FantasyFootball.Functions;
+namespace GoolsDev.Functions.FantasyFootball.Functions.PlayoffFantasy;
 
 public class UpdateCurrentPlayoffPlayers(
     IEspnNflService espnService,

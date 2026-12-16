@@ -8,7 +8,7 @@ using System;
 using System.Linq;
 using System.Threading.Tasks;
 
-namespace GoolsDev.Functions.FantasyFootball;
+namespace GoolsDev.Functions.FantasyFootball.Functions.PlayoffFantasy;
 
 public class PlayoffFantasyFootbalPlayerStats
 {

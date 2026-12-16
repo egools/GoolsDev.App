@@ -3,7 +3,7 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.Azure.Functions.Worker;
 using Microsoft.Extensions.Logging;
 
-namespace GoolsDev.Functions.FantasyFootball.Functions;
+namespace GoolsDev.Functions.FantasyFootball.Functions.Pickem;
 
 public class AddPickemPicks
 {
