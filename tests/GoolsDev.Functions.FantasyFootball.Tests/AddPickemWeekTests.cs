@@ -1,4 +1,5 @@
 ﻿using EspnDataService;
+using GoolsDev.Data.BlobStorage;
 using GoolsDev.Data.Cosmos;
 using GoolsDev.Functions.FantasyFootball.Functions;
 using Microsoft.AspNetCore.Mvc;
@@ -11,6 +12,7 @@ public class Tests
 
     private AddUpdatePickemWeek _sut;
     private readonly IEspnNflService espnNflService = Substitute.For<IEspnNflService>();
+    private readonly IPickemBlobService pickemBlobService = Substitute.For<IPickemBlobService>();
     private readonly ICosmosPickemGames cosmosNflGames = Substitute.For<ICosmosPickemGames>();
 
     [OneTimeSetUp]
@@ -18,6 +20,7 @@ public class Tests
     {
         _sut = new AddUpdatePickemWeek(
             cosmosNflGames,
+            pickemBlobService,
             espnNflService,
             null);
     }
@@ -32,8 +35,7 @@ public class Tests
             .GetNflRegularSeasonGames(year, week)
             .Returns(ActiveGames());
 
-        var actual = await _sut.Run(null,
-            new AddPickemWeekRequest(
+        var actual = await _sut.Run(new AddPickemWeekRequest(
                 Week: 14,
                 PickWeek: "14",
                 Year: 2026,
@@ -42,10 +44,9 @@ public class Tests
                     { "DAL @ DET", ["DET +1.5", "DAL -1.5" ] }
                 },
                 YardageHeader: "",
-                YardageStatType: "",
-                YardagePlayers: [],
-                YardageTeam: "",
-                YardageGame: ""));
+                HeaderPlayers: "",
+                HeaderStatType: "",
+                YardagePlayers: []));
 
         await cosmosNflGames.Received().UpsertPickemGames(Arg.Any<Data.Cosmos.Models.PickemGamesDocument>());
         Assert.IsInstanceOf<OkResult>(actual);

@@ -6,12 +6,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Content Remove="Data\Pickem\2026\meta_data.json" />
     <Content Remove="Data\playoffs_fantasy_roster_2024 - Copy.json" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <Compile Include="Data\Pickem\2026\meta_data.json" />
   </ItemGroup>
 
   <ItemGroup>

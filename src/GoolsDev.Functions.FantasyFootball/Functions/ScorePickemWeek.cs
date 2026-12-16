@@ -20,7 +20,7 @@ public class ScorePickemWeek(
     public async Task<IActionResult> Run([HttpTrigger(AuthorizationLevel.Admin, "post")]
         [Microsoft.Azure.Functions.Worker.Http.FromBody] ScorePickemWeekRequest request)
     {
-        var metadata = await pickemBlobService.GetPickemMetaData(request.Year);
+        var metadata = await pickemBlobService.GetMetaData(request.Year);
         if (!metadata.Weeks.Contains(request.PickWeek))
         {
             metadata.Weeks.Add(request.PickWeek);
@@ -86,7 +86,7 @@ public class ScorePickemWeek(
         return new OkObjectResult($"Week {request.PickWeek} Scored.");
     }
 
-    private static int CalculateActualYards(YardagePropPlayerNew player)
+    private static int CalculateActualYards(YardagePropPlayer player)
     {
         return player.StatType switch
         {
