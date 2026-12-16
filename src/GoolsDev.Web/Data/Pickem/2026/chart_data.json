@@ -1,19 +1,6 @@
 {
   "weeks": [ "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12.1", "12.2", "13" ],
-  "pickers": [
-    "Spencer",
-    "Brandon",
-    "Gools",
-    "Bailey",
-    "Jeff",
-    "Tyler",
-    "Beast",
-    "Dan",
-    "Zach",
-    "Snow",
-    "Marc",
-    "Kranker"
-  ],
+  "pickers": [ "Spencer", "Brandon", "Gools", "Bailey", "Jeff", "Tyler", "Beast", "Dan", "Zach", "Snow", "Marc", "Kranker" ],
   "leaderboard": {
     "Spencer": [
       {
@@ -1055,7 +1042,6 @@
         "players": "Gibbs",
         "statType": "rush+rec",
         "actual": 186,
-        "detail": "Jahmyr Gibbs: 156 rush + 30 rec",
         "winners": [ "Spencer" ]
       },
       {
@@ -1063,7 +1049,6 @@
         "players": "Henry",
         "statType": "rush+rec",
         "actual": 87,
-        "detail": "Derrick Henry: 68 rush + 19 rec",
         "winners": [ "Marc" ]
       },
       {
@@ -1071,7 +1056,6 @@
         "players": "K9",
         "statType": "rush+rec",
         "actual": 73,
-        "detail": "Kenneth Walker III: 70 rush + 3 rec",
         "winners": [ "Beast" ]
       },
       {
@@ -1079,7 +1063,6 @@
         "players": "Bowers",
         "statType": "rec yds",
         "actual": 86,
-        "detail": "Brock Bowers: 86 rec",
         "winners": [ "Beast" ]
       },
       {
@@ -1087,7 +1070,6 @@
         "players": "Bijan",
         "statType": "rush+rec",
         "actual": 118,
-        "detail": "Bijan Robinson: 86 rush + 32 rec",
         "winners": [ "Jeff", "Zach" ]
       },
       {
@@ -1095,7 +1077,6 @@
         "players": "Warren",
         "statType": "rush+rec",
         "actual": 78,
-        "detail": "Jaylen Warren: 50 rush + 28 rec",
         "winners": [ "Brandon" ]
       },
       {
@@ -1103,7 +1084,6 @@
         "players": "Puka",
         "statType": "rec yds",
         "actual": 68,
-        "detail": "Puka Nacua: 68 rec",
         "winners": [ "Tyler" ]
       },
       {
@@ -1111,7 +1091,6 @@
         "players": "Chase + Tee",
         "statType": "rush+rec",
         "actual": 296,
-        "detail": "Ja'Marr Chase: 141 rec | Tee Higgins: 155 rec",
         "winners": [ "Spencer" ]
       },
       {
@@ -1119,7 +1098,6 @@
         "players": "Bucky",
         "statType": "rush+rec",
         "actual": 125,
-        "detail": "Bucky Irving: 97 rush + 28 rec",
         "winners": [ "Zach" ]
       },
       {
@@ -1127,7 +1105,6 @@
         "players": "McBride",
         "statType": "rec yds",
         "actual": 37,
-        "detail": "Trey McBride: 37 rec",
         "winners": [ "Jeff" ]
       },
       {
@@ -1135,7 +1112,6 @@
         "players": "Cook",
         "statType": "rush+rec",
         "actual": 92,
-        "detail": "James Cook: 92 rush+rec",
         "winners": [ "Marc", "Snow" ]
       },
       {
@@ -1143,7 +1119,6 @@
         "players": "Mahomes",
         "statType": "pass yds",
         "actual": 174,
-        "detail": "Patrick Mahomes: 174 pass",
         "winners": [ "Gools" ]
       },
       {
@@ -1151,7 +1126,6 @@
         "players": "Milton",
         "statType": "pass+rush",
         "actual": 151,
-        "detail": "Joe Milton: 155 pass + -4 rush",
         "winners": [ "Marc" ]
       }
     ],
