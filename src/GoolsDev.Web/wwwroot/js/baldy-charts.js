@@ -187,13 +187,12 @@
         });
     }
 
-    function renderPickemYardage(container, data, legendEl) {
+    function renderPickemYardage(container, data) {
         const pickemYards = data.yardage;
         const Width = 700,
             Height = 550,
             margin = { top: 20, right: 20, bottom: 70, left: 50 };
-        const pickers = data.pickers,
-            pickerCount = pickers.length;
+        const pickers = data.pickers;
         const propByWeek = {};
         pickemYards.props.forEach((p) => {
             propByWeek[p.week] = p;
@@ -214,8 +213,6 @@
         const innerW = Width - margin.left - margin.right,
             innerH = Height - margin.top - margin.bottom,
             weekWidth = innerW / weeks.length;
-        // const laneStep = Math.min((weekWidth * 0.75) / (pickerCount - 1), 8);
-        // const lane = (pickerIndex) => (pickerIndex - (pickerCount - 1) / 2) * laneStep;
         const xFromWeek = (weekIndex) => margin.left + (weekIndex + 0.5) * weekWidth;
         const yFromYards = (yards) => margin.top + (1 - yards / yMax) * innerH;
 
