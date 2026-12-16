@@ -7,26 +7,7 @@ public class PickemGamesDocument
     public required string PickWeek { get; set; }
     public required int Year { get; set; }
     public List<string> Games { get; set; } = [];
-    public YardagePropResults? YardagePropResults { get; set; }
     public Dictionary<string, NflGamePickemResults> NflGameResults { get; set; } = [];
-}
-
-public class YardagePropResults
-{
-    public required string Header { get; set; }
-    public required string StatType { get; set; }
-    public string? Game { get; set; }
-    public List<YardagePropPlayer> Players { get; set; } = [];
-    public int ActualYards { get; set; } = 0;
-}
-
-public class YardagePropPlayer
-{
-    public required string Name { get; set; }
-    public required string Team { get; set; }
-    public int RushingYards { get; set; } = 0;
-    public int ReceivingYards { get; set; } = 0;
-    public int PassingYards { get; set; } = 0;
 }
 
 public class NflGamePickemResults

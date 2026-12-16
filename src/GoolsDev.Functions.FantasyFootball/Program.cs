@@ -1,4 +1,6 @@
+using Azure.Storage.Blobs;
 using EspnDataService;
+using GoolsDev.Data.BlobStorage;
 using GoolsDev.Data.Helpers;
 using GoolsDev.Functions.FantasyFootball;
 using GoolsDev.Functions.FantasyFootball.Models.BigTenSurvivor;
@@ -41,6 +43,9 @@ var host = new HostBuilder()
         .AddSingleton<IGoogleSheetsService, GoogleSheetsService>()
         .AddSingleton<IBigTenGameDataService, BigTenGameDataService>()
         .AddSingleton<IGitHubCommitHandler, GitHubCommitHandler>()
+        .AddSingleton(_ => new BlobServiceClient(context.Configuration["StorageConnectionString"]))
+        .AddSingleton<IPickemBlobService, PickemBlobService>()
+        .AddDataManagers()
         .AddCosmosServices(context.Configuration);
     })
     .Build();

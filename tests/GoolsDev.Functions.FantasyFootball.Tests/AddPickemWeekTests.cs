@@ -9,14 +9,14 @@ namespace GoolsDev.Functions.FantasyFootball.Tests;
 public class Tests
 {
 
-    private AddPickemWeek _sut;
+    private AddUpdatePickemWeek _sut;
     private readonly IEspnNflService espnNflService = Substitute.For<IEspnNflService>();
     private readonly ICosmosPickemGames cosmosNflGames = Substitute.For<ICosmosPickemGames>();
 
     [OneTimeSetUp]
     public void Setup()
     {
-        _sut = new AddPickemWeek(
+        _sut = new AddUpdatePickemWeek(
             cosmosNflGames,
             espnNflService,
             null);
