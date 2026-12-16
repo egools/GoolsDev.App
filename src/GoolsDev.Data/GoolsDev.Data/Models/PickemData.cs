@@ -57,6 +57,8 @@ public class YardagePropNew
     public required int Week { get; set; }
     public required string PickWeek { get; set; }
     public required string Header { get; set; }
+    public required string HeaderPlayers { get; set; }
+    public required string HeaderStatType { get; set; }
 
     public List<YardagePropPlayerNew> Players { get; set; } = [];
     public int? ActualYards { get; set; }

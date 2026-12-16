@@ -3,6 +3,8 @@
     "Week": 1,
     "PickWeek": "1",
     "Header": "Gibbs rush+rec",
+    "HeaderPlayers": "Gibbs",
+    "HeaderStatType": "rush+rec",
     "Players": [
       {
         "Name": "Jahmyr Gibbs",
@@ -36,6 +38,8 @@
     "Week": 2,
     "PickWeek": "2",
     "Header": "Henry rush+rec",
+    "HeaderPlayers": "Henry",
+    "HeaderStatType": "rush+rec",
     "Players": [
       {
         "Name": "Derrick Henry",
@@ -69,6 +73,8 @@
     "Week": 3,
     "PickWeek": "3",
     "Header": "K9 rush+rec",
+    "HeaderPlayers": "K9",
+    "HeaderStatType": "rush+rec",
     "Players": [
       {
         "Name": "Kenneth Walker III",
@@ -102,6 +108,8 @@
     "Week": 4,
     "PickWeek": "4",
     "Header": "Bowers rec yds",
+    "HeaderPlayers": "Bowers",
+    "HeaderStatType": "rec yds",
     "Players": [
       {
         "Name": "Brock Bowers",
@@ -135,6 +143,8 @@
     "Week": 5,
     "PickWeek": "5",
     "Header": "Bijan rush+rec",
+    "HeaderPlayers": "Bijan",
+    "HeaderStatType": "rush+rec",
     "Players": [
       {
         "Name": "Bijan Robinson",
@@ -168,6 +178,8 @@
     "Week": 6,
     "PickWeek": "6",
     "Header": "Warren rush+rec",
+    "HeaderPlayers": "Warren",
+    "HeaderStatType": "rush+rec",
     "Players": [
       {
         "Name": "Jaylen Warren",
@@ -200,6 +212,8 @@
     "Week": 7,
     "PickWeek": "7",
     "Header": "Puka rec yds",
+    "HeaderPlayers": "Puka",
+    "HeaderStatType": "rec yds",
     "Players": [
       {
         "Name": "Puka Nacua",
@@ -232,6 +246,8 @@
     "Week": 8,
     "PickWeek": "8",
     "Header": "Chase + Tee yds",
+    "HeaderPlayers": "Chase + Tee",
+    "HeaderStatType": "rec yds",
     "Players": [
       {
         "Name": "Ja\u0027Marr Chase",
@@ -273,6 +289,8 @@
     "Week": 9,
     "PickWeek": "9",
     "Header": "Bucky rush+rec",
+    "HeaderPlayers": "Bucky",
+    "HeaderStatType": "rush+rec",
     "Players": [
       {
         "Name": "Bucky Irving",
@@ -306,6 +324,8 @@
     "Week": 10,
     "PickWeek": "10",
     "Header": "McBride rec yds",
+    "HeaderPlayers": "McBride",
+    "HeaderStatType": "rec yds",
     "Players": [
       {
         "Name": "Trey McBride",
@@ -339,6 +359,8 @@
     "Week": 11,
     "PickWeek": "11",
     "Header": "Cook rush+rec",
+    "HeaderPlayers": "Cook",
+    "HeaderStatType": "rush+rec",
     "Players": [
       {
         "Name": "James Cook",
@@ -372,6 +394,8 @@
     "Week": 12,
     "PickWeek": "12.1",
     "Header": "Mahomes pass yds",
+    "HeaderPlayers": "Mahomes",
+    "HeaderStatType": "pass yds",
     "Players": [
       {
         "Name": "Patrick Mahomes",
@@ -405,6 +429,8 @@
     "Week": 13,
     "PickWeek": "13",
     "Header": "Joe Milton pass+rush",
+    "HeaderPlayers": "Joe Milton",
+    "HeaderStatType": "pass+rush",
     "Players": [
       {
         "Name": "Joe Milton",
@@ -438,6 +464,8 @@
     "Week": 14,
     "PickWeek": "14",
     "Header": "Chuba rush+rec",
+    "HeaderPlayers": "Chuba",
+    "HeaderStatType": "rush+rec",
     "Players": [
       {
         "Name": "Chuba Hubbard",

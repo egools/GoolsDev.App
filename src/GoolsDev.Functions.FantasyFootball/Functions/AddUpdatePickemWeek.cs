@@ -140,6 +140,8 @@ public class AddUpdatePickemWeek(
             Week = request.Week,
             PickWeek = request.PickWeek,
             Header = request.YardageHeader,
+            HeaderPlayers = request.HeaderPlayers,
+            HeaderStatType = request.HeaderStatType
         };
         foreach (var player in request.YardagePlayers)
         {
@@ -174,6 +176,8 @@ public record AddPickemWeekRequest(
     int Year,
     Dictionary<string, string[]> Games,
     string YardageHeader,
+    string HeaderPlayers,
+    string HeaderStatType,
     List<AddPickemWeekRequestPlayer> YardagePlayers);
 
 public record AddPickemWeekRequestPlayer(

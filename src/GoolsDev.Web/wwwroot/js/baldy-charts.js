@@ -73,7 +73,7 @@
         const weeks = data.weeks;
         const names = data.pickers;
 
-        const maxTotal = Math.max(...names.map((n) => data.leaderboard[n][data.leaderboard[n].length - 1].total));
+        const maxTotal = Math.max(...names.map((n) => data.scores[n][data.scores[n].length - 1].total));
         const yMax = roundChartMax(maxTotal, 10);
         const innerW = Width - margin.left - margin.right,
             innerH = Height - margin.top - margin.bottom,
@@ -116,7 +116,7 @@
 
         // end-of-line labels (de-collided)
         const labelItems = names.map((n) => {
-            const rows = data.leaderboard[n];
+            const rows = data.scores[n];
             return { name: n, y: yFromPoints(rows[rows.length - 1].total), total: rows[rows.length - 1].total };
         });
 
@@ -135,7 +135,7 @@
         let nameList = names.slice().reverse();
         nameList.forEach((name) => {
             // draw top-ranked last so they sit on top
-            const rows = data.leaderboard[name],
+            const rows = data.scores[name],
                 color = `var(--${name}Color)`;
             const group = svgEl("g", svg, { class: "bc-fade" });
             groups[name] = group;
@@ -157,7 +157,7 @@
                 });
                 c.addEventListener("mousemove", (ev) =>
                     tip.show(
-                        `<b>${name}</b> · Week ${r.week}<br>` + (r.missed ? "No picks<br>" : `+${r.points} pts this week<br>`) + `${r.total} pts total`,
+                        `<b>${name}</b> · Week ${r.pickWeek}<br>` + (r.missed ? "No picks<br>" : `+${r.points} pts this week<br>`) + `${r.total} pts total`,
                         ev
                     )
                 );
@@ -188,26 +188,28 @@
     }
 
     function renderPickemYardage(container, data) {
-        const pickemYards = data.yardage;
+        const pickemYards = data.yardageProps;
+        const MaxGuess = 9999;
         const Width = 700,
             Height = 550,
             margin = { top: 20, right: 20, bottom: 70, left: 50 };
         const pickers = data.pickers;
         const propByWeek = {};
-        pickemYards.props.forEach((p) => {
-            propByWeek[p.week] = p;
+        pickemYards.forEach((p) => {
+            propByWeek[p.pickWeek] = p;
         });
         const weeks = data.weeks.filter(w => !!propByWeek[w]);
 
         let maxYards = 0;
-        pickemYards.props.forEach((p) => {
-            maxYards = Math.max(maxYards, p.actual);
+        pickemYards.forEach((p) => {
+            maxYards = Math.max(maxYards, p.actualYards);
         });
-        pickers.forEach((p) =>
-            (pickemYards.guesses[p] || []).forEach((g) => {
-                maxYards = Math.max(maxYards, g.yards);
-            })
-        );
+        pickemYards.forEach((y) => {
+            pickers.forEach((p) => {
+                if (y.guesses[p] < MaxGuess)
+                    maxYards = Math.max(maxYards, y.guesses[p]);
+            });
+        });
         const yMax = roundChartMax(maxYards, 50);
 
         const innerW = Width - margin.left - margin.right,
@@ -229,13 +231,6 @@
 
         // grid + axes
         //x axis
-        for (let yardage = 0; yardage <= yMax; yardage += 50) {
-            const y = yFromYards(yardage);
-            svgEl("line", svg, { x1: margin.left, x2: Width - margin.right, y1: y, y2: y, class: "bc-grid" });
-            const t = svgEl("text", svg, { x: margin.left - 8, y: y + 4, "text-anchor": "end", class: "bc-axis" });
-            t.textContent = yardage;
-        }
-
         weeks.forEach((w, wi) => {
             const weekText = svgEl("text", svg,
                 {
@@ -252,7 +247,7 @@
                     "text-anchor": "middle",
                     class: "bc-axis-sub"
                 });
-            propPlayerText.textContent = propByWeek[w].players;
+            propPlayerText.textContent = propByWeek[w].headerPlayers;
 
             const propStatText = svgEl("text", svg,
                 {
@@ -261,10 +256,17 @@
                     "text-anchor": "middle",
                     class: "bc-axis-sub"
                 });
-            propStatText.textContent = propByWeek[w].statType;
+            propStatText.textContent = propByWeek[w].headerStatType;
         });
 
         //y axis
+        for (let yardage = 0; yardage <= yMax; yardage += 50) {
+            const y = yFromYards(yardage);
+            svgEl("line", svg, { x1: margin.left, x2: Width - margin.right, y1: y, y2: y, class: "bc-grid" });
+            const t = svgEl("text", svg, { x: margin.left - 8, y: y + 4, "text-anchor": "end", class: "bc-axis" });
+            t.textContent = yardage;
+        }
+
         const yAxisLabel = svgEl("text", svg, {
             transform: `translate(10 ${margin.top + innerH / 2}) rotate(-90)`,
             "text-anchor": "middle",
@@ -296,8 +298,8 @@
             svgEl("line", svg, {
                 x1: xFromWeek(weekIndex) - half,
                 x2: xFromWeek(weekIndex) + half,
-                y1: yFromYards(prop.actual),
-                y2: yFromYards(prop.actual),
+                y1: yFromYards(prop.actualYards),
+                y2: yFromYards(prop.actualYards),
                 stroke: "currentColor",
                 "stroke-width": 1.5,
                 "stroke-dasharray": "3.5 3",
@@ -305,24 +307,26 @@
             });
             const actualYards = svgEl("text", svg, {
                 x: xFromWeek(weekIndex) - half,
-                y: yFromYards(prop.actual) - 2,
+                y: yFromYards(prop.actualYards) - 2,
                 class: "bc-yards-actual"
             });
-            actualYards.textContent = prop.actual;
+            actualYards.textContent = prop.actualYards;
         });
 
         // picker dots
-        pickers.forEach((picker, pickerIndex) => {
-            (pickemYards.guesses[picker] || []).forEach((guess) => {
-                const weekIndex = weeks.indexOf(guess.week);
-                if (weekIndex < 0) return;
-                const prop = propByWeek[guess.week];
+        pickemYards.forEach((prop) => {
+            pickers.forEach(picker => {
+                const guess = prop.guesses[picker];
+                if (!guess) return;
 
-                const win = prop && prop.winners.indexOf(picker) >= 0;
-                const x = xFromWeek(weekIndex); //+ lane(pickerIndex),
+                const weekIndex = weeks.indexOf(prop.pickWeek);
+                if (weekIndex < 0) return;
+
+                const win = prop.winners.indexOf(picker) >= 0;
+                const x = xFromWeek(weekIndex);
 
                 let dot, yardsStr, offStr;
-                if (guess.isInfinite) {
+                if (guess >= MaxGuess) {
                     yardsStr = "∞";
                     offStr = "(+∞)";
                     dot = svgEl("text", svg, {
@@ -337,12 +341,12 @@
                     dot.textContent = "∞";
                 }
                 else {
-                    yardsStr = guess.yards;
-                    const off = guess.yards - prop.actual;
+                    yardsStr = guess;
+                    const off = guess - prop.actualYards;
                     offStr = `(${off > 0 ? "+" : ""}${off})`;
                     dot = svgEl("circle", svg, {
                         cx: x,
-                        cy: yFromYards(guess.yards),
+                        cy: yFromYards(guess),
                         r: win ? 5 : 4,
                         fill: `var(--${picker}Color)`,
                         stroke: win ? "currentColor" : `var(--${picker}Color)`,
@@ -351,7 +355,7 @@
                     });
                 }
                 dot.addEventListener("mousemove", (ev) => {
-                    tip.show(`<b>${picker}</b> · Week ${guess.week}<br>Guess: ${yardsStr} ${offStr}`, ev);
+                    tip.show(`<b>${picker}</b> · Week ${prop.pickWeek}<br>Guess: ${yardsStr} ${offStr}`, ev);
                     if (hover !== picker) {
                         hover = picker;
                         refresh();
