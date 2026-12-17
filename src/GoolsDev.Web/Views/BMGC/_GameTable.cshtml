@@ -2,10 +2,17 @@
 
 <h2 class="pickem-header">Active Games</h2>
 <div class="baldy-table">
+    @{
+        var yardageProp = Model.YardageProps.FirstOrDefault(p => p.PickWeek == Model.CurrentWeek);
+    }
     <table>
         <thead>
             <tr>
-                <th></th>
+                <th style="border-bottom: none;"></th>
+                @if (yardageProp is not null)
+                {
+                    <th style="min-width: 90px">@yardageProp.HeaderPlayers<br>@yardageProp.HeaderStatType</th>
+                }
                 @foreach (var game in Model.NflGameResults)
                 {
                     <th style="min-width: 90px">@game.Key</th>
@@ -13,6 +20,10 @@
             </tr>
             <tr>
                 <th></th>
+                @if (yardageProp is not null)
+                {
+                    <td style="text-align: center;">@yardageProp.ActualYards yards</td>
+                }
                 @foreach (var game in Model.NflGameResults)
                 {
                     <td style="text-align: center;">
@@ -29,26 +40,47 @@
         <tbody>
             @foreach (var picker in Model.PickerNames)
             {
-                var weekPicks = Model.Picks.FirstOrDefault(p => 
+                var weekPicks = Model.Picks.FirstOrDefault(p =>
                     p.PickWeek == Model.CurrentWeek
                     && p.Picker == picker);
                 <tr>
                     <th>@picker</th>
+                    @if (yardageProp is not null)
+                    {
+                        if (yardageProp.Guesses.TryGetValue(picker, out var guess))
+                        {
+                            var miss = (guess - yardageProp.ActualYards ?? 0).ToString("+0;-0;0");
+                            <td class="pick-result">@guess (@miss)</td>
+                        }
+                        else
+                        {
+                            <td class="pick-result">???</td>
+                        }
+                    }
                     @foreach (var game in Model.NflGameResults)
                     {
-                        var pick = "???";
-                        weekPicks?.NflPicks.TryGetValue(game.Key, out pick);
-                        game.Value.PickResults.TryGetValue(pick, out var result);
-                        <td>
-                            <span class="pick-result @(result) @(game.Value.Complete ? "complete" : "")">
-                                @pick
-                                @if (weekPicks?.KeyPick == game.Key)
-                                {
-                                    <text>🔑</text>
-                                }
-                            </span>
+                        if (weekPicks != null &&
+                            weekPicks.NflPicks.TryGetValue(game.Key, out var pick) &&
+                            game.Value.PickResults.TryGetValue(pick, out var result))
+                        {
+                            
+                            <td>
+                                <span class="pick-result @(result) @(game.Value.Complete ? "complete" : "")">
+                                    @pick
+                                    @if (weekPicks?.KeyPick == game.Key)
+                                    {
+                                        <text>🔑</text>
+                                    }
+                                </span>
                                 
-                        </td>
+                            </td>
+                        }
+                        else
+                        {
+                            <td>
+                                <span class="pick-result">???</span>
+                            </td>
+                        }
                     }
                 </tr>
             }

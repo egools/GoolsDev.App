@@ -23,14 +23,9 @@ public class AddUpdatePickemWeek(
     public async Task<IActionResult> Run([HttpTrigger(AuthorizationLevel.Admin, "post")]
         [Microsoft.Azure.Functions.Worker.Http.FromBody] AddPickemWeekRequest request)
     {
-
-        var (valid, message) = ValidateRequest(request);
-        if (!valid)
-        {
-            return new BadRequestObjectResult(message);
-        }
-
-        await AddUpdateYardageProp(request);
+        var metadata = await pickemBlobService.GetMetaData(request.Year);
+        metadata.CurrentWeek = request.Week;
+        await pickemBlobService.UploadAsync($"pickem/{request.Year}/meta_data.json", metadata);
 
         var espnResult = await espnNflService.GetNflRegularSeasonGames(request.Year, request.Week);
         if (!espnResult.Success)
@@ -40,6 +35,14 @@ public class AddUpdatePickemWeek(
         var gameResults = espnResult.Data;
 
         await AddUpdateGames(request, gameResults);
+
+        var (valid, message) = ValidateRequest(request);
+        if (!valid)
+        {
+            return new BadRequestObjectResult(message);
+        }
+
+        await AddUpdateYardageProp(request, gameResults);
 
         return new OkObjectResult("Week updated.");
     }
@@ -70,7 +73,7 @@ public class AddUpdatePickemWeek(
 
             foreach (var spread in kvp.Value)
             {
-                game.PickResults.Add(spread, "pending");
+                game.PickResults.TryAdd(spread, "pending");
             }
 
             var gameResult = gameResults.FirstOrDefault(g =>
@@ -100,13 +103,13 @@ public class AddUpdatePickemWeek(
                     }
                 }
             }
-            gamesDoc.NflGameResults.Add(kvp.Key, game);
+            gamesDoc.NflGameResults.TryAdd(kvp.Key, game);
         }
 
         await cosmosPickemGames.UpsertPickemGames(gamesDoc);
     }
 
-    private async Task AddUpdateYardageProp(AddPickemWeekRequest request)
+    private async Task AddUpdateYardageProp(AddPickemWeekRequest request, IEnumerable<NflGame> games)
     {
         var allProps = await pickemBlobService.GetProps(request.Year);
         var thisProp = allProps.FirstOrDefault(p => p.PickWeek == request.PickWeek);
@@ -126,12 +129,18 @@ public class AddUpdatePickemWeek(
         };
         foreach (var player in request.YardagePlayers)
         {
+            var gameId = games.FirstOrDefault(g =>
+                g.HomeTeam.ShortName == player.Team ||
+                g.AwayTeam.ShortName == player.Team)
+                .GameId;
             thisProp.Players.Add(new YardagePropPlayer
             {
+                PlayerId = player.PlayerId,
                 Name = player.Name,
                 StatType = player.StatType,
                 Team = player.Team,
                 Game = player.Game,
+                GameId = gameId,
                 PassingYards = player.PassingYards,
                 RushingYards = player.RushingYards,
                 ReceivingYards = player.ReceivingYards
@@ -173,10 +182,11 @@ public record AddPickemWeekRequest(
     List<AddPickemWeekRequestPlayer> YardagePlayers);
 
 public record AddPickemWeekRequestPlayer(
+    string PlayerId,
     string Name,
     string StatType,
-    string Game,
     string Team,
+    string Game,
     int? PassingYards,
     int? RushingYards,
     int? ReceivingYards);

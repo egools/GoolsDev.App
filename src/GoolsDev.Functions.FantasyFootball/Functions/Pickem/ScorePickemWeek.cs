@@ -1,7 +1,6 @@
 using GoolsDev.Data.BlobStorage;
-using GoolsDev.Data.Cosmos;
+using GoolsDev.Data.Helpers;
 using GoolsDev.Data.Managers;
-using GoolsDev.Data.Models;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Azure.Functions.Worker;
 using Microsoft.Extensions.Logging;
@@ -23,6 +22,7 @@ public class ScorePickemWeek(
         var metadata = await pickemBlobService.GetMetaData(request.Year);
         if (!metadata.Weeks.Contains(request.PickWeek))
         {
+            metadata.CurrentWeek = request.Week;
             metadata.Weeks.Add(request.PickWeek);
         }
 
@@ -32,7 +32,7 @@ public class ScorePickemWeek(
         if (prop is null)
             return new BadRequestObjectResult("Prop for pick week not found.");
 
-        prop.ActualYards = prop.Players.Sum(CalculateActualYards);
+        prop.ActualYards = prop.Players.Sum(NflPlayerHelper.CalculateActualYards);
 
         foreach (var kvp in prop.Guesses)
         {
@@ -49,7 +49,7 @@ public class ScorePickemWeek(
         }
 
         // pickem
-        var gameDocs = await pickemDataManager.GetCurrentGames(request.Year, request.Week, true);
+        var gameDocs = await pickemDataManager.GetUpdatedGames(request.Year, request.Week, true);
         var gameDoc = gameDocs.FirstOrDefault(g => g.PickWeek == request.PickWeek);
         if (gameDoc is null)
             return new BadRequestObjectResult("Games for pick week not found.");
@@ -57,7 +57,7 @@ public class ScorePickemWeek(
         if (gameDoc.NflGameResults.Any(g => !g.Value.Complete))
             return new BadRequestObjectResult("Some games for pick week not yet complete.");
 
-        var allPicks = await pickemBlobService.GetPicksNew(request.Year);
+        var allPicks = await pickemBlobService.GetPicks(request.Year);
         var picks = allPicks.Where(p => p.PickWeek == request.PickWeek);
         if (!picks.Any())
             return new BadRequestObjectResult("Picks for pick week not found.");
@@ -84,19 +84,7 @@ public class ScorePickemWeek(
         await pickemBlobService.UploadAsync($"pickem/{request.Year}/picks_new.json", allPicks);
 
         return new OkObjectResult($"Week {request.PickWeek} Scored.");
-    }
-
-    private static int CalculateActualYards(YardagePropPlayer player)
-    {
-        return player.StatType switch
-        {
-            "rush+rec" => (player.RushingYards ?? 0) + (player.ReceivingYards ?? 0),
-            "rec" => (player.ReceivingYards ?? 0),
-            "pass yds" => (player.PassingYards ?? 0),
-            "pass+rush" => (player.PassingYards ?? 0) + (player.RushingYards ?? 0),
-            _ => 0
-        };
-    }
+    }    
 }
 
 public record ScorePickemWeekRequest(

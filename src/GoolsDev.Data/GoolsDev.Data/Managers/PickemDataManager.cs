@@ -1,6 +1,7 @@
 ﻿using EspnDataService;
 using GoolsDev.Data.Cosmos;
 using GoolsDev.Data.Cosmos.Models;
+using GoolsDev.Data.Models;
 
 namespace GoolsDev.Data.Managers
 {
@@ -8,10 +9,10 @@ namespace GoolsDev.Data.Managers
         ICosmosPickemGames cosmosPickemGames,
         IEspnNflService espnNflService) : IPickemDataManager
     {
-        public async Task<List<PickemGamesDocument>> GetCurrentGames(
+        public async Task<List<PickemGamesDocument>> GetUpdatedGames(
             int year,
             int week,
-            bool updateGames = false)
+            bool updateGames = true)
         {
             var games = await cosmosPickemGames.GetPickemGames(year, week);
             var espnResult = await espnNflService.GetNflRegularSeasonGames(year, week);
@@ -27,7 +28,7 @@ namespace GoolsDev.Data.Managers
                     foreach (var kvp in gameDoc.NflGameResults)
                     {
                         var game = kvp.Value;
-                        var gameResult = 
+                        var gameResult =
                             gameResults.FirstOrDefault(g => g.GameId == game.GameId)
                             ?? gameResults.FirstOrDefault(g =>
                                 g.HomeTeam.ShortName == game.HomeTeam &&
@@ -68,10 +69,35 @@ namespace GoolsDev.Data.Managers
 
             return results;
         }
+
+        public async Task<(int PassYards, int RushYards, int RecYards)> GetPlayerYards(
+            string gameId,
+            string playerId)
+        {
+            var espnResult = await espnNflService.GetNflGamePlayerStats(gameId);
+            if (!espnResult.Success)
+            {
+                return default;
+            }
+
+            var statline = espnResult.Data?
+                .Teams
+                .SelectMany(t => t.Players)
+                .FirstOrDefault(p => p.PlayerId == playerId)?
+                .Statline;
+
+            if(statline is null)
+            {
+                return default;
+            }
+
+            return (statline.PassingYards, statline.RushingYards, statline.ReceivingYards);
+        }
     }
 
     public interface IPickemDataManager
     {
-        Task<List<PickemGamesDocument>> GetCurrentGames(int year, int week, bool updateGames = false);
+        Task<List<PickemGamesDocument>> GetUpdatedGames(int year, int week, bool updateGames = false);
+        Task<(int PassYards, int RushYards, int RecYards)> GetPlayerYards(string gameId, string playerId);
     }
 }

@@ -1,25 +1,27 @@
 [
   {
-    "Week": 1,
-    "PickWeek": "1",
-    "Header": "Gibbs rush+rec",
-    "HeaderPlayers": "Gibbs",
-    "HeaderStatType": "rush+rec",
-    "Players": [
+    "week": 1,
+    "pickWeek": "1",
+    "header": "Gibbs rush\u002Brec",
+    "headerPlayers": "Gibbs",
+    "headerStatType": "rush\u002Brec",
+    "players": [
       {
-        "Name": "Jahmyr Gibbs",
-        "StatType": "rush+rec",
-        "Game": "NO @ DET",
-        "Team": "DET",
-        "RushingYards": 156,
-        "ReceivingYards": 30,
-        "PassingYards": null
+        "playerId": null,
+        "name": "Jahmyr Gibbs",
+        "statType": "rush\u002Brec",
+        "game": "NO @ DET",
+        "gameId": null,
+        "team": "DET",
+        "rushingYards": 156,
+        "receivingYards": 30,
+        "passingYards": null
       }
     ],
-    "ActualYards": 186,
-    "ClosestMiss": 17,
-    "Winners": [ "Spencer" ],
-    "Guesses": {
+    "actualYards": 186,
+    "closestMiss": 17,
+    "winners": [ "Spencer" ],
+    "guesses": {
       "Spencer": 169,
       "Kranker": 150,
       "Brandon": 147,
@@ -35,26 +37,28 @@
     }
   },
   {
-    "Week": 2,
-    "PickWeek": "2",
-    "Header": "Henry rush+rec",
-    "HeaderPlayers": "Henry",
-    "HeaderStatType": "rush+rec",
-    "Players": [
+    "week": 2,
+    "pickWeek": "2",
+    "header": "Henry rush\u002Brec",
+    "headerPlayers": "Henry",
+    "headerStatType": "rush\u002Brec",
+    "players": [
       {
-        "Name": "Derrick Henry",
-        "StatType": "rush+rec",
-        "Game": "NO @ BAL",
-        "Team": "BAL",
-        "RushingYards": 68,
-        "ReceivingYards": 19,
-        "PassingYards": null
+        "playerId": null,
+        "name": "Derrick Henry",
+        "statType": "rush\u002Brec",
+        "game": "NO @ BAL",
+        "gameId": null,
+        "team": "BAL",
+        "rushingYards": 68,
+        "receivingYards": 19,
+        "passingYards": null
       }
     ],
-    "ActualYards": 87,
-    "ClosestMiss": 1,
-    "Winners": [ "Marc" ],
-    "Guesses": {
+    "actualYards": 87,
+    "closestMiss": 1,
+    "winners": [ "Marc" ],
+    "guesses": {
       "Marc": 86,
       "Zach": 85,
       "Snow": 97,
@@ -70,26 +74,28 @@
     }
   },
   {
-    "Week": 3,
-    "PickWeek": "3",
-    "Header": "K9 rush+rec",
-    "HeaderPlayers": "K9",
-    "HeaderStatType": "rush+rec",
-    "Players": [
+    "week": 3,
+    "pickWeek": "3",
+    "header": "K9 rush\u002Brec",
+    "headerPlayers": "K9",
+    "headerStatType": "rush\u002Brec",
+    "players": [
       {
-        "Name": "Kenneth Walker III",
-        "StatType": "rush+rec",
-        "Game": "KC @ MIA",
-        "Team": "KC",
-        "RushingYards": 70,
-        "ReceivingYards": 3,
-        "PassingYards": null
+        "playerId": null,
+        "name": "Kenneth Walker III",
+        "statType": "rush\u002Brec",
+        "game": "KC @ MIA",
+        "gameId": null,
+        "team": "KC",
+        "rushingYards": 70,
+        "receivingYards": 3,
+        "passingYards": null
       }
     ],
-    "ActualYards": 73,
-    "ClosestMiss": 4,
-    "Winners": [ "Beast" ],
-    "Guesses": {
+    "actualYards": 73,
+    "closestMiss": 4,
+    "winners": [ "Beast" ],
+    "guesses": {
       "Beast": 77,
       "Zach": 100,
       "Bailey": 105,
@@ -105,26 +111,28 @@
     }
   },
   {
-    "Week": 4,
-    "PickWeek": "4",
-    "Header": "Bowers rec yds",
-    "HeaderPlayers": "Bowers",
-    "HeaderStatType": "rec yds",
-    "Players": [
+    "week": 4,
+    "pickWeek": "4",
+    "header": "Bowers rec yds",
+    "headerPlayers": "Bowers",
+    "headerStatType": "rec yds",
+    "players": [
       {
-        "Name": "Brock Bowers",
-        "StatType": "rec",
-        "Game": "LV vs KC",
-        "Team": "LV",
-        "RushingYards": null,
-        "ReceivingYards": 86,
-        "PassingYards": null
+        "playerId": null,
+        "name": "Brock Bowers",
+        "statType": "rec",
+        "game": "LV vs KC",
+        "gameId": null,
+        "team": "LV",
+        "rushingYards": null,
+        "receivingYards": 86,
+        "passingYards": null
       }
     ],
-    "ActualYards": 86,
-    "ClosestMiss": 0,
-    "Winners": [ "Beast" ],
-    "Guesses": {
+    "actualYards": 86,
+    "closestMiss": 0,
+    "winners": [ "Beast" ],
+    "guesses": {
       "Beast": 86,
       "Marc": 87,
       "Zach": 85,
@@ -140,26 +148,28 @@
     }
   },
   {
-    "Week": 5,
-    "PickWeek": "5",
-    "Header": "Bijan rush+rec",
-    "HeaderPlayers": "Bijan",
-    "HeaderStatType": "rush+rec",
-    "Players": [
+    "week": 5,
+    "pickWeek": "5",
+    "header": "Bijan rush\u002Brec",
+    "headerPlayers": "Bijan",
+    "headerStatType": "rush\u002Brec",
+    "players": [
       {
-        "Name": "Bijan Robinson",
-        "StatType": "rush+rec",
-        "Game": "BAL @ ATL",
-        "Team": "ATL",
-        "RushingYards": 86,
-        "ReceivingYards": 32,
-        "PassingYards": null
+        "playerId": null,
+        "name": "Bijan Robinson",
+        "statType": "rush\u002Brec",
+        "game": "BAL @ ATL",
+        "gameId": null,
+        "team": "ATL",
+        "rushingYards": 86,
+        "receivingYards": 32,
+        "passingYards": null
       }
     ],
-    "ActualYards": 118,
-    "ClosestMiss": 2,
-    "Winners": [ "Jeff", "Zach" ],
-    "Guesses": {
+    "actualYards": 118,
+    "closestMiss": 2,
+    "winners": [ "Jeff", "Zach" ],
+    "guesses": {
       "Jeff": 120,
       "Zach": 120,
       "Bailey": 115,
@@ -175,26 +185,28 @@
     }
   },
   {
-    "Week": 6,
-    "PickWeek": "6",
-    "Header": "Warren rush+rec",
-    "HeaderPlayers": "Warren",
-    "HeaderStatType": "rush+rec",
-    "Players": [
+    "week": 6,
+    "pickWeek": "6",
+    "header": "Warren rush\u002Brec",
+    "headerPlayers": "Warren",
+    "headerStatType": "rush\u002Brec",
+    "players": [
       {
-        "Name": "Jaylen Warren",
-        "StatType": "rush+rec",
-        "Game": "PIT @ TB",
-        "Team": "PIT",
-        "RushingYards": 50,
-        "ReceivingYards": 28,
-        "PassingYards": null
+        "playerId": "4569987",
+        "name": "Jaylen Warren",
+        "statType": "rush\u002Brec",
+        "game": "PIT @ TB",
+        "gameId": "401873002",
+        "team": "PIT",
+        "rushingYards": 50,
+        "receivingYards": 28,
+        "passingYards": null
       }
     ],
-    "ActualYards": 78,
-    "ClosestMiss": 0,
-    "Winners": [ "Brandon" ],
-    "Guesses": {
+    "actualYards": 78,
+    "closestMiss": 0,
+    "winners": [ "Brandon" ],
+    "guesses": {
       "Brandon": 78,
       "Zach": 75,
       "Snow": 84,
@@ -209,26 +221,28 @@
     }
   },
   {
-    "Week": 7,
-    "PickWeek": "7",
-    "Header": "Puka rec yds",
-    "HeaderPlayers": "Puka",
-    "HeaderStatType": "rec yds",
-    "Players": [
+    "week": 7,
+    "pickWeek": "7",
+    "header": "Puka rec yds",
+    "headerPlayers": "Puka",
+    "headerStatType": "rec yds",
+    "players": [
       {
-        "Name": "Puka Nacua",
-        "StatType": "rec",
-        "Game": "LAR @ LV",
-        "Team": "LAR",
-        "RushingYards": null,
-        "ReceivingYards": 68,
-        "PassingYards": null
+        "playerId": null,
+        "name": "Puka Nacua",
+        "statType": "rec",
+        "game": "LAR @ LV",
+        "gameId": null,
+        "team": "LAR",
+        "rushingYards": null,
+        "receivingYards": 68,
+        "passingYards": null
       }
     ],
-    "ActualYards": 68,
-    "ClosestMiss": 1,
-    "Winners": [ "Tyler" ],
-    "Guesses": {
+    "actualYards": 68,
+    "closestMiss": 1,
+    "winners": [ "Tyler" ],
+    "guesses": {
       "Tyler": 69,
       "Beast": 74,
       "Jeff": 82,
@@ -243,35 +257,39 @@
     }
   },
   {
-    "Week": 8,
-    "PickWeek": "8",
-    "Header": "Chase + Tee yds",
-    "HeaderPlayers": "Chase + Tee",
-    "HeaderStatType": "rec yds",
-    "Players": [
+    "week": 8,
+    "pickWeek": "8",
+    "header": "Chase \u002B Tee yds",
+    "headerPlayers": "Chase \u002B Tee",
+    "headerStatType": "rec yds",
+    "players": [
       {
-        "Name": "Ja\u0027Marr Chase",
-        "StatType": "rec",
-        "Game": "TEN @ CIN",
-        "Team": "CIN",
-        "RushingYards": null,
-        "ReceivingYards": 141,
-        "PassingYards": null
+        "playerId": null,
+        "name": "Ja\u0027Marr Chase",
+        "statType": "rec",
+        "game": "TEN @ CIN",
+        "gameId": null,
+        "team": "CIN",
+        "rushingYards": null,
+        "receivingYards": 141,
+        "passingYards": null
       },
       {
-        "Name": "Tee Higgins",
-        "StatType": "rec",
-        "Game": "TEN @ CIN",
-        "Team": "CIN",
-        "RushingYards": null,
-        "ReceivingYards": 155,
-        "PassingYards": null
+        "playerId": null,
+        "name": "Tee Higgins",
+        "statType": "rec",
+        "game": "TEN @ CIN",
+        "gameId": null,
+        "team": "CIN",
+        "rushingYards": null,
+        "receivingYards": 155,
+        "passingYards": null
       }
     ],
-    "ActualYards": 296,
-    "ClosestMiss": 74,
-    "Winners": [ "Spencer" ],
-    "Guesses": {
+    "actualYards": 296,
+    "closestMiss": 74,
+    "winners": [ "Spencer" ],
+    "guesses": {
       "Spencer": 222,
       "Tyler": 204,
       "Zach": 200,
@@ -286,26 +304,28 @@
     }
   },
   {
-    "Week": 9,
-    "PickWeek": "9",
-    "Header": "Bucky rush+rec",
-    "HeaderPlayers": "Bucky",
-    "HeaderStatType": "rush+rec",
-    "Players": [
+    "week": 9,
+    "pickWeek": "9",
+    "header": "Bucky rush\u002Brec",
+    "headerPlayers": "Bucky",
+    "headerStatType": "rush\u002Brec",
+    "players": [
       {
-        "Name": "Bucky Irving",
-        "StatType": "rush+rec",
-        "Game": "TB @ CHI",
-        "Team": "TB",
-        "RushingYards": 97,
-        "ReceivingYards": 28,
-        "PassingYards": null
+        "playerId": null,
+        "name": "Bucky Irving",
+        "statType": "rush\u002Brec",
+        "game": "TB @ CHI",
+        "gameId": null,
+        "team": "TB",
+        "rushingYards": 97,
+        "receivingYards": 28,
+        "passingYards": null
       }
     ],
-    "ActualYards": 125,
-    "ClosestMiss": 10,
-    "Winners": [ "Zach" ],
-    "Guesses": {
+    "actualYards": 125,
+    "closestMiss": 10,
+    "winners": [ "Zach" ],
+    "guesses": {
       "Zach": 115,
       "Brandon": 146,
       "Dan": 99,
@@ -321,26 +341,28 @@
     }
   },
   {
-    "Week": 10,
-    "PickWeek": "10",
-    "Header": "McBride rec yds",
-    "HeaderPlayers": "McBride",
-    "HeaderStatType": "rec yds",
-    "Players": [
+    "week": 10,
+    "pickWeek": "10",
+    "header": "McBride rec yds",
+    "headerPlayers": "McBride",
+    "headerStatType": "rec yds",
+    "players": [
       {
-        "Name": "Trey McBride",
-        "StatType": "rec",
-        "Game": "LA @ ARI",
-        "Team": "ARI",
-        "RushingYards": null,
-        "ReceivingYards": 37,
-        "PassingYards": null
+        "playerId": null,
+        "name": "Trey McBride",
+        "statType": "rec",
+        "game": "LA @ ARI",
+        "gameId": null,
+        "team": "ARI",
+        "rushingYards": null,
+        "receivingYards": 37,
+        "passingYards": null
       }
     ],
-    "ActualYards": 37,
-    "ClosestMiss": 9,
-    "Winners": [ "Jeff" ],
-    "Guesses": {
+    "actualYards": 37,
+    "closestMiss": 9,
+    "winners": [ "Jeff" ],
+    "guesses": {
       "Jeff": 46,
       "Tyler": 57,
       "Kranker": 65,
@@ -356,26 +378,28 @@
     }
   },
   {
-    "Week": 11,
-    "PickWeek": "11",
-    "Header": "Cook rush+rec",
-    "HeaderPlayers": "Cook",
-    "HeaderStatType": "rush+rec",
-    "Players": [
+    "week": 11,
+    "pickWeek": "11",
+    "header": "Cook rush\u002Brec",
+    "headerPlayers": "Cook",
+    "headerStatType": "rush\u002Brec",
+    "players": [
       {
-        "Name": "James Cook",
-        "StatType": "rush+rec",
-        "Game": "MIA @ BUF",
-        "Team": "BUF",
-        "RushingYards": 89,
-        "ReceivingYards": 3,
-        "PassingYards": null
+        "playerId": null,
+        "name": "James Cook",
+        "statType": "rush\u002Brec",
+        "game": "MIA @ BUF",
+        "gameId": null,
+        "team": "BUF",
+        "rushingYards": 89,
+        "receivingYards": 3,
+        "passingYards": null
       }
     ],
-    "ActualYards": 92,
-    "ClosestMiss": 1,
-    "Winners": [ "Marc", "Snow" ],
-    "Guesses": {
+    "actualYards": 92,
+    "closestMiss": 1,
+    "winners": [ "Marc", "Snow" ],
+    "guesses": {
       "Marc": 93,
       "Snow": 91,
       "Bailey": 111,
@@ -391,26 +415,28 @@
     }
   },
   {
-    "Week": 12,
-    "PickWeek": "12.1",
-    "Header": "Mahomes pass yds",
-    "HeaderPlayers": "Mahomes",
-    "HeaderStatType": "pass yds",
-    "Players": [
+    "week": 12,
+    "pickWeek": "12.1",
+    "header": "Mahomes pass yds",
+    "headerPlayers": "Mahomes",
+    "headerStatType": "pass yds",
+    "players": [
       {
-        "Name": "Patrick Mahomes",
-        "StatType": "pass yds",
-        "Game": "KC @ BUF",
-        "Team": "KC",
-        "RushingYards": null,
-        "ReceivingYards": null,
-        "PassingYards": 174
+        "playerId": null,
+        "name": "Patrick Mahomes",
+        "statType": "pass yds",
+        "game": "KC @ BUF",
+        "gameId": null,
+        "team": "KC",
+        "rushingYards": null,
+        "receivingYards": null,
+        "passingYards": 174
       }
     ],
-    "ActualYards": 174,
-    "ClosestMiss": 7,
-    "Winners": [ "Gools" ],
-    "Guesses": {
+    "actualYards": 174,
+    "closestMiss": 7,
+    "winners": [ "Gools" ],
+    "guesses": {
       "Gools": 181,
       "Spencer": 212,
       "Zach": 234,
@@ -426,26 +452,28 @@
     }
   },
   {
-    "Week": 13,
-    "PickWeek": "13",
-    "Header": "Joe Milton pass+rush",
-    "HeaderPlayers": "Joe Milton",
-    "HeaderStatType": "pass+rush",
-    "Players": [
+    "week": 13,
+    "pickWeek": "13",
+    "header": "Joe Milton pass\u002Brush",
+    "headerPlayers": "Joe Milton",
+    "headerStatType": "pass\u002Brush",
+    "players": [
       {
-        "Name": "Joe Milton",
-        "StatType": "pass+rush",
-        "Game": "PHI @ ARI",
-        "Team": "PHI",
-        "RushingYards": -4,
-        "ReceivingYards": null,
-        "PassingYards": 155
+        "playerId": null,
+        "name": "Joe Milton",
+        "statType": "pass\u002Brush",
+        "game": "PHI @ ARI",
+        "gameId": null,
+        "team": "PHI",
+        "rushingYards": -4,
+        "receivingYards": null,
+        "passingYards": 155
       }
     ],
-    "ActualYards": 151,
-    "ClosestMiss": 62,
-    "Winners": [ "Marc" ],
-    "Guesses": {
+    "actualYards": 151,
+    "closestMiss": 62,
+    "winners": [ "Marc" ],
+    "guesses": {
       "Marc": 213,
       "Dan": 234,
       "Gools": 243,
@@ -461,26 +489,28 @@
     }
   },
   {
-    "Week": 14,
-    "PickWeek": "14",
-    "Header": "Chuba rush+rec",
-    "HeaderPlayers": "Chuba",
-    "HeaderStatType": "rush+rec",
-    "Players": [
+    "week": 14,
+    "pickWeek": "14",
+    "header": "Chuba rush\u002Brec",
+    "headerPlayers": "Chuba",
+    "headerStatType": "rush\u002Brec",
+    "players": [
       {
-        "Name": "Chuba Hubbard",
-        "StatType": "rush+rec",
-        "Game": "NO @ CAR",
-        "Team": "CAR",
-        "RushingYards": 174,
-        "ReceivingYards": 21,
-        "PassingYards": 0
+        "playerId": "4241416",
+        "name": "Chuba Hubbard",
+        "statType": "rush\u002Brec",
+        "game": "NO @ CAR",
+        "gameId": "401873115",
+        "team": "CAR",
+        "rushingYards": 174,
+        "receivingYards": 21,
+        "passingYards": 0
       }
     ],
-    "ActualYards": 195,
-    "ClosestMiss": 24,
-    "Winners": [ "Gools" ],
-    "Guesses": {
+    "actualYards": 195,
+    "closestMiss": 24,
+    "winners": [ "Gools" ],
+    "guesses": {
       "Marc": 113,
       "Dan": 65,
       "Gools": 171,
@@ -494,5 +524,29 @@
       "Beast": 66,
       "Tyler": 123
     }
+  },
+  {
+    "week": 15,
+    "pickWeek": "15",
+    "header": "Anthony Richardson \uD83E\uDD22 pass\u002Brush",
+    "headerPlayers": "Anthony Richardson",
+    "headerStatType": "pass\u002Brush",
+    "players": [
+      {
+        "playerId": "4429084",
+        "name": "Anthony Richardson",
+        "statType": "pass\u002Brush",
+        "game": "IND @ TEN",
+        "gameId": "401873131",
+        "team": "IND",
+        "rushingYards": null,
+        "receivingYards": null,
+        "passingYards": null
+      }
+    ],
+    "actualYards": null,
+    "closestMiss": 2147483647,
+    "winners": [],
+    "guesses": {}
   }
 ]

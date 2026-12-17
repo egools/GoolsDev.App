@@ -1,4 +1,5 @@
 ﻿using GoolsDev.Data.BlobStorage;
+using GoolsDev.Data.Helpers;
 using GoolsDev.Data.Managers;
 using GoolsDev.Data.Models;
 using GoolsDev.Web.Models;
@@ -19,7 +20,6 @@ public class BmgcController(
     IConfiguration config) : Controller
 {
     private readonly int _defaultPickemYear = config.GetValue<int?>("DefaultPickemYear") ?? 2026;
-    private readonly int _currentPickemWeek = config.GetValue<int?>("CurrentPickemWeek") ?? 14;
     private readonly JsonSerializerOptions _jsonOptions = new()
     {
         PropertyNamingPolicy = JsonNamingPolicy.CamelCase
@@ -39,28 +39,37 @@ public class BmgcController(
         var parlayResults = await pickemDataService.GetParlays(_defaultPickemYear);
         model.ParlayResults = parlayResults;
 
-        var picks = await pickemDataService.GetPicksNew(_defaultPickemYear);
+        var picks = await pickemDataService.GetPicks(_defaultPickemYear);
         model.Picks = picks;
 
         var metadata = await pickemDataService.GetMetaData(_defaultPickemYear);
-        var pickemScoreboard = await pickemDataService.GetProps(_defaultPickemYear);
-        var gameDocs = await pickemDataManager.GetCurrentGames(_defaultPickemYear, _currentPickemWeek, true);
         model.Weeks = metadata.Weeks;
         model.PickerNames = metadata.Pickers;
         model.YardageProps = await pickemDataService.GetProps(_defaultPickemYear);
+        foreach (var prop in model.YardageProps.Where(p => p.Week == metadata.CurrentWeek))
+        {
+            foreach (var player in prop.Players)
+            {
+                (player.PassingYards, player.RushingYards, player.ReceivingYards) =
+                    await pickemDataManager.GetPlayerYards(player.GameId, player.PlayerId);
+            }
+            prop.ActualYards = prop.Players.Sum(NflPlayerHelper.CalculateActualYards);
+        }
+
+        var gameDocs = await pickemDataManager.GetUpdatedGames(_defaultPickemYear, metadata.CurrentWeek);
         model.NflGameResults = gameDocs.SelectMany(doc => doc.NflGameResults).ToDictionary();
-        model.CurrentWeek = _currentPickemWeek.ToString();
+        model.CurrentWeek = metadata.CurrentWeek.ToString();
 
         var pickemScores = new Dictionary<string, List<object>>();
 
-        foreach(var picker in metadata.Pickers)
+        foreach (var picker in metadata.Pickers)
         {
             var pickerPicks = picks
                 .Where(p => p.Picker == picker)
                 .OrderBy(p => p.Week);
             var scores = new List<object>();
             var scoreTotal = 0;
-            foreach(var pick in pickerPicks)
+            foreach (var pick in pickerPicks)
             {
                 scoreTotal += pick.WeekTotal;
                 scores.Add(new
@@ -73,7 +82,7 @@ public class BmgcController(
             }
             pickemScores.Add(picker, scores);
         }
-        
+
         model.ChartDataJson = JsonSerializer.Serialize(
         new
         {
