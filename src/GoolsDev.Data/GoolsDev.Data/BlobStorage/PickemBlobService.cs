@@ -17,10 +17,15 @@ public class PickemBlobService(BlobServiceClient client, IMemoryCache cache) : I
         PropertyNamingPolicy = JsonNamingPolicy.CamelCase
     };
 
-    public async Task<Dictionary<string, List<ParlayPick>>> GetParlays(int year) => await GetAsync<Dictionary<string, List<ParlayPick>>>($"pickem/{year}/parlays.json");
-    public async Task<List<WeekPicks>> GetPicks(int year) => await GetAsync<List<WeekPicks>>($"pickem/{year}/picks.json");
-    public async Task<List<YardageProp>> GetProps(int year) => await GetAsync<List<YardageProp>>($"pickem/{year}/props.json");
-    public async Task<PickemMetaData> GetMetaData(int year) => await GetAsync<PickemMetaData>($"pickem/{year}/meta_data.json");
+    public async Task<Dictionary<string, List<ParlayPick>>> GetParlaysAsync(int year) => await GetAsync<Dictionary<string, List<ParlayPick>>>($"pickem/{year}/parlays.json");
+    public async Task<List<WeekPicks>> GetPicksAsync(int year) => await GetAsync<List<WeekPicks>>($"pickem/{year}/picks.json");
+    public async Task<List<YardageProp>> GetPropsAsync(int year) => await GetAsync<List<YardageProp>>($"pickem/{year}/props.json");
+    public async Task<PickemMetaData> GetMetaDataAsync(int year) => await GetAsync<PickemMetaData>($"pickem/{year}/meta_data.json");
+
+    public async Task UploadParlaysAsync(int year, Dictionary<string, List<ParlayPick>> parlays) => await UploadAsync($"pickem/{year}/parlays.json", parlays);
+    public async Task UploadPicksAsync(int year, List<WeekPicks> picks) => await UploadAsync($"pickem/{year}/picks.json", picks);
+    public async Task UploadPropsAsync(int year, List<YardageProp> props) => await UploadAsync($"pickem/{year}/props.json", props);
+    public async Task UploadMetaDataAsync(int year, PickemMetaData metadata) => await UploadAsync($"pickem/{year}/meta_data.json", metadata);
 
     public async Task<T?> GetAsync<T>(string blobName)
     {
@@ -101,11 +106,15 @@ public class PickemBlobService(BlobServiceClient client, IMemoryCache cache) : I
 
 public interface IPickemBlobService
 {
+    Task<Dictionary<string, List<ParlayPick>>> GetParlaysAsync(int year);
+    Task<PickemMetaData> GetMetaDataAsync(int year);
+    Task<List<WeekPicks>> GetPicksAsync(int year);
+    Task<List<YardageProp>> GetPropsAsync(int year);
+    Task UploadParlaysAsync(int year, Dictionary<string, List<ParlayPick>> parlays);
+    Task UploadPicksAsync(int year, List<WeekPicks> picks);
+    Task UploadPropsAsync(int year, List<YardageProp> props);
+    Task UploadMetaDataAsync(int year, PickemMetaData metadata);
     Task<T?> GetAsync<T>(string blobName);
-    Task<Dictionary<string, List<ParlayPick>>> GetParlays(int year);
-    Task<PickemMetaData> GetMetaData(int year);
-    Task<List<WeekPicks>> GetPicks(int year);
-    Task<List<YardageProp>> GetProps(int year);
     Task<string> GetRawAsync(string blobName);
     Task UploadAsync<T>(string blobName, T value, CancellationToken ct = default);
     Task UploadRawAsync(string blobName, string json, CancellationToken ct = default);

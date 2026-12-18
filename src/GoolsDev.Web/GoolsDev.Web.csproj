@@ -6,10 +6,6 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Content Remove="Data\playoffs_fantasy_roster_2024 - Copy.json" />
-  </ItemGroup>
-
-  <ItemGroup>
     <PackageReference Include="EspnDataService" Version="1.1.0" />
     <PackageReference Include="Microsoft.AspNetCore.Authentication.Google" Version="11.0.0" />
     <PackageReference Include="Microsoft.VisualStudio.Web.CodeGeneration.Design" Version="10.0.3" />

@@ -36,16 +36,16 @@ public class BmgcController(
     {
         var model = new PickemViewModel();
 
-        var parlayResults = await pickemDataService.GetParlays(_defaultPickemYear);
+        var parlayResults = await pickemDataService.GetParlaysAsync(_defaultPickemYear);
         model.ParlayResults = parlayResults;
 
-        var picks = await pickemDataService.GetPicks(_defaultPickemYear);
+        var picks = await pickemDataService.GetPicksAsync(_defaultPickemYear);
         model.Picks = picks;
 
-        var metadata = await pickemDataService.GetMetaData(_defaultPickemYear);
+        var metadata = await pickemDataService.GetMetaDataAsync(_defaultPickemYear);
         model.Weeks = metadata.Weeks;
         model.PickerNames = metadata.Pickers;
-        model.YardageProps = await pickemDataService.GetProps(_defaultPickemYear);
+        model.YardageProps = await pickemDataService.GetPropsAsync(_defaultPickemYear);
         foreach (var prop in model.YardageProps.Where(p => p.Week == metadata.CurrentWeek))
         {
             foreach (var player in prop.Players)

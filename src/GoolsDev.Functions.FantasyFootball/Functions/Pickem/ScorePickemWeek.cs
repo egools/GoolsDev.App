@@ -19,7 +19,7 @@ public class ScorePickemWeek(
     public async Task<IActionResult> Run([HttpTrigger(AuthorizationLevel.Admin, "post")]
         [Microsoft.Azure.Functions.Worker.Http.FromBody] ScorePickemWeekRequest request)
     {
-        var metadata = await pickemBlobService.GetMetaData(request.Year);
+        var metadata = await pickemBlobService.GetMetaDataAsync(request.Year);
         if (!metadata.Weeks.Contains(request.PickWeek))
         {
             metadata.CurrentWeek = request.Week;
@@ -27,7 +27,7 @@ public class ScorePickemWeek(
         }
 
         // yardage props
-        var allProps = await pickemBlobService.GetProps(request.Year);
+        var allProps = await pickemBlobService.GetPropsAsync(request.Year);
         var prop = allProps.FirstOrDefault(p => p.PickWeek == request.PickWeek);
         if (prop is null)
             return new BadRequestObjectResult("Prop for pick week not found.");
@@ -57,7 +57,7 @@ public class ScorePickemWeek(
         if (gameDoc.NflGameResults.Any(g => !g.Value.Complete))
             return new BadRequestObjectResult("Some games for pick week not yet complete.");
 
-        var allPicks = await pickemBlobService.GetPicks(request.Year);
+        var allPicks = await pickemBlobService.GetPicksAsync(request.Year);
         var picks = allPicks.Where(p => p.PickWeek == request.PickWeek);
         if (!picks.Any())
             return new BadRequestObjectResult("Picks for pick week not found.");
@@ -79,9 +79,9 @@ public class ScorePickemWeek(
             pick.WeekTotal = pick.GamePoints + pick.PropPoints;
         }
 
-        await pickemBlobService.UploadAsync($"pickem/{request.Year}/meta_data.json", metadata);
-        await pickemBlobService.UploadAsync($"pickem/{request.Year}/props.json", allProps);
-        await pickemBlobService.UploadAsync($"pickem/{request.Year}/picks_new.json", allPicks);
+        await pickemBlobService.UploadMetaDataAsync(request.Year, metadata);
+        await pickemBlobService.UploadPropsAsync(request.Year, allProps);
+        await pickemBlobService.UploadPicksAsync(request.Year, allPicks);
 
         return new OkObjectResult($"Week {request.PickWeek} Scored.");
     }    

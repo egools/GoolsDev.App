@@ -23,9 +23,9 @@ public class AddUpdatePickemWeek(
     public async Task<IActionResult> Run([HttpTrigger(AuthorizationLevel.Admin, "post")]
         [Microsoft.Azure.Functions.Worker.Http.FromBody] AddPickemWeekRequest request)
     {
-        var metadata = await pickemBlobService.GetMetaData(request.Year);
+        var metadata = await pickemBlobService.GetMetaDataAsync(request.Year);
         metadata.CurrentWeek = request.Week;
-        await pickemBlobService.UploadAsync($"pickem/{request.Year}/meta_data.json", metadata);
+        await pickemBlobService.UploadMetaDataAsync(request.Year, metadata);
 
         var espnResult = await espnNflService.GetNflRegularSeasonGames(request.Year, request.Week);
         if (!espnResult.Success)
@@ -111,7 +111,7 @@ public class AddUpdatePickemWeek(
 
     private async Task AddUpdateYardageProp(AddPickemWeekRequest request, IEnumerable<NflGame> games)
     {
-        var allProps = await pickemBlobService.GetProps(request.Year);
+        var allProps = await pickemBlobService.GetPropsAsync(request.Year);
         var thisProp = allProps.FirstOrDefault(p => p.PickWeek == request.PickWeek);
 
         if (thisProp is not null)
@@ -148,7 +148,7 @@ public class AddUpdatePickemWeek(
         }
 
         allProps.Add(thisProp);
-        await pickemBlobService.UploadAsync($"pickem/{request.Year}/props.json", allProps);
+        await pickemBlobService.UploadPropsAsync(request.Year, allProps);
     }
 
     private static (bool valid, string message) ValidateRequest(AddPickemWeekRequest request)

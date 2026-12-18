@@ -18,9 +18,9 @@ public class AddUpdatePickemPicks(
        [Microsoft.Azure.Functions.Worker.Http.FromBody] AddUpdatePickemPicksRequest request
     )
     {
-        var allPicks = await pickemBlobService.GetPicks(request.Year);
-        var allProps = await pickemBlobService.GetProps(request.Year);
-        var allParlays = await pickemBlobService.GetParlays(request.Year);
+        var allPicks = await pickemBlobService.GetPicksAsync(request.Year);
+        var allProps = await pickemBlobService.GetPropsAsync(request.Year);
+        var allParlays = await pickemBlobService.GetParlaysAsync(request.Year);
 
         foreach (var pickSet in request.PickSets)
         {
@@ -81,9 +81,9 @@ public class AddUpdatePickemPicks(
 
         }
 
-        await pickemBlobService.UploadAsync($"pickem/{request.Year}/picks.json", allPicks);
-        await pickemBlobService.UploadAsync($"pickem/{request.Year}/props.json", allProps);
-        await pickemBlobService.UploadAsync($"pickem/{request.Year}/parlays.json", allParlays);
+        await pickemBlobService.UploadPicksAsync(request.Year, allPicks);
+        await pickemBlobService.UploadPropsAsync(request.Year, allProps);
+        await pickemBlobService.UploadParlaysAsync(request.Year, allParlays);
 
         return new OkObjectResult("Picks Added.");
     }
