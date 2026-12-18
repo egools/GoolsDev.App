@@ -15,4 +15,14 @@ public static class NflPlayerHelper
             _ => 0
         };
     }
+
+    public static string ParlayScoredClass(this bool? scored)
+    {
+        return scored switch
+        {
+            true => "hit",
+            false => "miss",
+            _ => "pending"
+        };
+    }
 }

@@ -1,8 +1,9 @@
-﻿@model PickemViewModel
+﻿@using GoolsDev.Data.Helpers
+@model PickemViewModel
 
 @{
     var allPicks = Model.ParlayResults.SelectMany(p => p.Value);
-    var correctCount = allPicks.Count(p => p.Scored);
+    var correctCount = allPicks.Count(p => p.Scored == true);
 }
 <h2 class="pickem-header">Baldy Parlay Picks (@correctCount/@allPicks.Count())</h2>
 <div class="baldy-table">
@@ -16,7 +17,7 @@
                         .Select(p => p.Value
                             .FirstOrDefault(p => p.Week == week))
                         .Where(p => p != null);
-                    var correct = picks.Count(p => p.Scored);
+                    var correct = picks.Count(p => p.Scored == true);
                     <th>
                         Week @week<br />
                         <span class="correct-count">(@correct/@picks.Count())</span>
@@ -27,7 +28,7 @@
         <tbody>
             @foreach (var picker in Model.PickerNames)
             {
-                var correct = Model.ParlayResults[picker].Count(p => p.Scored);
+                var correct = Model.ParlayResults[picker].Count(p => p.Scored == true);
                 <tr>
                     <th>
                         @picker<br />
@@ -38,7 +39,7 @@
                         var pick = Model.ParlayResults[picker].FirstOrDefault(p => p.Week == week);
                             if (pick != null)
                         {
-                            <td class="@(pick.Scored ? "hit" : "miss")">@pick.Player</td>
+                            <td class="@(pick.Scored.ParlayScoredClass())">@pick.Player</td>
                         }
                         else
                         {
