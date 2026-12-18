@@ -1,7 +1,6 @@
 ﻿using GoolsDev.Data.BlobStorage;
 using GoolsDev.Data.Helpers;
 using GoolsDev.Data.Managers;
-using GoolsDev.Data.Models;
 using GoolsDev.Web.Models;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.OutputCaching;

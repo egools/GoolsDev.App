@@ -14,7 +14,7 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution 
 		nuget.config = nuget.config
 	EndProjectSection
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GoolsDev.Data", "src\GoolsDev.Data\GoolsDev.Data\GoolsDev.Data.csproj", "{FE8F1B7B-F0CB-48BA-B222-BFC4D72FEE08}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GoolsDev.Data", "src\GoolsDev.Data\GoolsDev.Data.csproj", "{FE8F1B7B-F0CB-48BA-B222-BFC4D72FEE08}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{9D317F99-B4A3-47C1-9EDD-07A4FB361C6B}"
 EndProject

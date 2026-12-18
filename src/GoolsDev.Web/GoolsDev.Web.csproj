@@ -14,7 +14,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\GoolsDev.Data\GoolsDev.Data\GoolsDev.Data.csproj" />
+    <ProjectReference Include="..\GoolsDev.Data\GoolsDev.Data.csproj" />
   </ItemGroup>
 
 </Project>
