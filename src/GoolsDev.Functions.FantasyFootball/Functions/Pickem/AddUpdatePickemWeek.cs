@@ -15,7 +15,7 @@ namespace GoolsDev.Functions.FantasyFootball.Functions.Pickem;
 
 public class AddUpdatePickemWeek(
     ICosmosPickemGames cosmosPickemGames,
-    IPickemBlobService pickemBlobService,
+    IPickemStorageService pickemBlobService,
     IEspnNflService espnNflService,
     ILogger<AddUpdatePickemWeek> logger)
 {

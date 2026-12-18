@@ -134,7 +134,7 @@ public class PlayoffsFantasyController(
             {
                 cacheEntry.Priority = CacheItemPriority.NeverRemove;
                 cacheEntry.AbsoluteExpirationRelativeToNow = TimeSpan.FromDays(60);
-                var text = System.IO.File.ReadAllText($"Data/playoffs_fantasy_roster_{year}.json");
+                var text = System.IO.File.ReadAllText($"Data/Playoffs/{year}/roster.json");
                 return JsonSerializer.Deserialize<FantasySeason>(text, _jsonOptions);
             });
     }

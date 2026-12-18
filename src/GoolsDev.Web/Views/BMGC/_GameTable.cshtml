@@ -47,7 +47,7 @@
                     <th>@picker</th>
                     @if (yardageProp is not null)
                     {
-                        if (yardageProp.Guesses.TryGetValue(picker, out var guess))
+                        if (yardageProp.Guesses.TryGetValue(picker, out var guess) && yardageProp.Players.All(p => p.GameStarted))
                         {
                             var miss = (guess - yardageProp.ActualYards ?? 0).ToString("+0;-0;0");
                             <td class="pick-result">@guess (@miss)</td>
@@ -61,7 +61,8 @@
                     {
                         if (weekPicks != null &&
                             weekPicks.NflPicks.TryGetValue(game.Key, out var pick) &&
-                            game.Value.PickResults.TryGetValue(pick, out var result))
+                            game.Value.PickResults.TryGetValue(pick, out var result) &&
+                            game.Value.Started)
                         {
                             
                             <td>

@@ -11,7 +11,7 @@ using System.Threading.Tasks;
 namespace GoolsDev.Functions.FantasyFootball.Functions.Pickem;
 
 public class ScorePickemWeek(
-    IPickemBlobService pickemBlobService,
+    IPickemStorageService pickemBlobService,
     IPickemDataManager pickemDataManager,
     ILogger<ScorePickemWeek> logger)
 {

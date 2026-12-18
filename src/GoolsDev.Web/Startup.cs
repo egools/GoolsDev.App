@@ -42,8 +42,19 @@ public class Startup(IConfiguration configuration)
         });
 
         services.AddMemoryCache()
-        .AddSingleton(_ => new BlobServiceClient(Configuration["StorageConnectionString"]))
-        .AddSingleton<IPickemBlobService, PickemBlobService>();
+        .AddSingleton(_ => new BlobServiceClient(Configuration["StorageConnectionString"]));
+
+        var storageMode = Configuration["PickemStorageMode"];
+        switch (storageMode.ToLowerInvariant())
+        {
+            case "local":
+                services.AddSingleton<IPickemStorageService, PickemLocalStorageService>();
+                break;
+            case "blob":
+            default:
+                services.AddSingleton<IPickemStorageService, PickemBlobService>();
+                break;
+        }
 
         services
             .AddSingleton<IEspnNflService, EspnNflService>()

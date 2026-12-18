@@ -69,6 +69,11 @@
 			"week": "13",
 			"player": "CeeDee Lamb",
 			"scored": true
+		},
+		{
+			"week": "14",
+			"player": "Omarion Hampton",
+			"scored": false
 		}
 	],
 	"Beast": [
@@ -141,6 +146,11 @@
 			"week": "13",
 			"player": "Joe Burrow",
 			"scored": false
+		},
+		{
+			"week": "14",
+			"player": "Patrick Mahomes",
+			"scored": false
 		}
 	],
 	"Brandon": [
@@ -151,7 +161,7 @@
 		},
 		{
 			"week": "2",
-			"player": "Ja'Marr Chase",
+			"player": "Ja\u0027Marr Chase",
 			"scored": true
 		},
 		{
@@ -213,6 +223,11 @@
 			"week": "13",
 			"player": "Jadarian Price",
 			"scored": false
+		},
+		{
+			"week": "14",
+			"player": "Kyle Monangai",
+			"scored": true
 		}
 	],
 	"Dan": [
@@ -285,6 +300,11 @@
 			"week": "13",
 			"player": "Joe Milton",
 			"scored": false
+		},
+		{
+			"week": "14",
+			"player": "Josh Allen",
+			"scored": true
 		}
 	],
 	"Gools": [
@@ -357,6 +377,11 @@
 			"week": "13",
 			"player": "Jaylen Waddle",
 			"scored": false
+		},
+		{
+			"week": "14",
+			"player": "Chuba Hubbard",
+			"scored": true
 		}
 	],
 	"Jeff": [
@@ -382,7 +407,7 @@
 		},
 		{
 			"week": "5",
-			"player": "D'Andre Swift",
+			"player": "D\u0027Andre Swift",
 			"scored": true
 		},
 		{
@@ -412,7 +437,7 @@
 		},
 		{
 			"week": "11",
-			"player": "D'Andre Swift",
+			"player": "D\u0027Andre Swift",
 			"scored": true
 		},
 		{
@@ -428,6 +453,11 @@
 		{
 			"week": "13",
 			"player": "Chuba Hubbard",
+			"scored": false
+		},
+		{
+			"week": "14",
+			"player": "Christian McCaffrey",
 			"scored": false
 		}
 	],
@@ -485,6 +515,11 @@
 		{
 			"week": "13",
 			"player": "Josh Jacobs",
+			"scored": false
+		},
+		{
+			"week": "14",
+			"player": "Breece Hall",
 			"scored": false
 		}
 	],
@@ -556,8 +591,13 @@
 		},
 		{
 			"week": "13",
-			"player": "Ja'Marr Chase",
+			"player": "Ja\u0027Marr Chase",
 			"scored": false
+		},
+		{
+			"week": "14",
+			"player": "Jameson Williams",
+			"scored": true
 		}
 	],
 	"Snow": [
@@ -630,6 +670,11 @@
 			"week": "13",
 			"player": "Chig Okonkwo",
 			"scored": false
+		},
+		{
+			"week": "14",
+			"player": "Kyle Monangai",
+			"scored": true
 		}
 	],
 	"Spencer": [
@@ -701,6 +746,11 @@
 		{
 			"week": "13",
 			"player": "Rome Odunze",
+			"scored": true
+		},
+		{
+			"week": "14",
+			"player": "Kyle Monangai",
 			"scored": true
 		}
 	],
@@ -774,6 +824,11 @@
 			"week": "13",
 			"player": "Joe Milton",
 			"scored": false
+		},
+		{
+			"week": "14",
+			"player": "Chuba Hubbard",
+			"scored": true
 		}
 	],
 	"Zach": [
@@ -809,7 +864,7 @@
 		},
 		{
 			"week": "7",
-			"player": "Ja'Marr Chase",
+			"player": "Ja\u0027Marr Chase",
 			"scored": true
 		},
 		{
@@ -845,6 +900,11 @@
 		{
 			"week": "13",
 			"player": "Jadarian Price",
+			"scored": false
+		},
+		{
+			"week": "14",
+			"player": "Tee Higgins",
 			"scored": false
 		}
 	]

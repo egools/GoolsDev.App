@@ -15,7 +15,7 @@ using System.Threading.Tasks;
 namespace GoolsDev.Web.Controllers;
 
 public class BmgcController(
-    IPickemBlobService pickemDataService,
+    IPickemStorageService pickemDataService,
     IPickemDataManager pickemDataManager,
     IConfiguration config) : Controller
 {
@@ -50,7 +50,7 @@ public class BmgcController(
         {
             foreach (var player in prop.Players)
             {
-                (player.PassingYards, player.RushingYards, player.ReceivingYards) =
+                (player.PassingYards, player.RushingYards, player.ReceivingYards, player.GameStarted) =
                     await pickemDataManager.GetPlayerYards(player.GameId, player.PlayerId);
             }
             prop.ActualYards = prop.Players.Sum(NflPlayerHelper.CalculateActualYards);

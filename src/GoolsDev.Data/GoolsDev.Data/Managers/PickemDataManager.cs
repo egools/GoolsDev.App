@@ -70,7 +70,7 @@ namespace GoolsDev.Data.Managers
             return results;
         }
 
-        public async Task<(int PassYards, int RushYards, int RecYards)> GetPlayerYards(
+        public async Task<(int PassYards, int RushYards, int RecYards, bool GameStarted)> GetPlayerYards(
             string gameId,
             string playerId)
         {
@@ -91,13 +91,13 @@ namespace GoolsDev.Data.Managers
                 return default;
             }
 
-            return (statline.PassingYards, statline.RushingYards, statline.ReceivingYards);
+            return (statline.PassingYards, statline.RushingYards, statline.ReceivingYards, true);
         }
     }
 
     public interface IPickemDataManager
     {
         Task<List<PickemGamesDocument>> GetUpdatedGames(int year, int week, bool updateGames = false);
-        Task<(int PassYards, int RushYards, int RecYards)> GetPlayerYards(string gameId, string playerId);
+        Task<(int PassYards, int RushYards, int RecYards, bool GameStarted)> GetPlayerYards(string gameId, string playerId);
     }
 }

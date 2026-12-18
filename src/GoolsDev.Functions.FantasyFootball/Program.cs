@@ -38,13 +38,24 @@ var host = new HostBuilder()
             configuration.GetSection("GitHubSettings").Bind(settings);
         });
 
+        var storageMode = context.Configuration["PickemStorageMode"];
+        switch (storageMode.ToLowerInvariant())
+        {
+            case "local":
+                services.AddSingleton<IPickemStorageService, PickemLocalStorageService>();
+                break;
+            case "blob":
+            default:
+                services.AddSingleton<IPickemStorageService, PickemBlobService>();
+                break;
+        }
+
         services.AddSingleton<IYahooService, YahooService>()
         .AddSingleton<IEspnNflService, EspnNflService>()
         .AddSingleton<IGoogleSheetsService, GoogleSheetsService>()
         .AddSingleton<IBigTenGameDataService, BigTenGameDataService>()
         .AddSingleton<IGitHubCommitHandler, GitHubCommitHandler>()
         .AddSingleton(_ => new BlobServiceClient(context.Configuration["StorageConnectionString"]))
-        .AddSingleton<IPickemBlobService, PickemBlobService>()
         .AddDataManagers()
         .AddCosmosServices(context.Configuration);
     })

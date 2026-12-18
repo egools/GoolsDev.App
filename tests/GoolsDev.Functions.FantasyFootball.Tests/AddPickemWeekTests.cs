@@ -12,7 +12,7 @@ public class Tests
 
     private AddUpdatePickemWeek _sut;
     private readonly IEspnNflService espnNflService = Substitute.For<IEspnNflService>();
-    private readonly IPickemBlobService pickemBlobService = Substitute.For<IPickemBlobService>();
+    private readonly IPickemStorageService pickemBlobService = Substitute.For<IPickemStorageService>();
     private readonly ICosmosPickemGames cosmosNflGames = Substitute.For<ICosmosPickemGames>();
 
     [OneTimeSetUp]

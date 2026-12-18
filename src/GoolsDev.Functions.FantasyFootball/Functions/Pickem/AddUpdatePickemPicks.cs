@@ -10,7 +10,7 @@ using System.Threading.Tasks;
 namespace GoolsDev.Functions.FantasyFootball.Functions.Pickem;
 
 public class AddUpdatePickemPicks(
-    IPickemBlobService pickemBlobService,
+    IPickemStorageService pickemBlobService,
     ILogger<AddUpdatePickemPicks> logger)
 {
     [Function("AddUpdatePickemPicks")]

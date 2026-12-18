@@ -11,4 +11,5 @@ public class YardagePropPlayer
     public int? RushingYards { get; set; }
     public int? ReceivingYards { get; set; }
     public int? PassingYards { get; set; }
+    public bool GameStarted { get; set; }
 }
