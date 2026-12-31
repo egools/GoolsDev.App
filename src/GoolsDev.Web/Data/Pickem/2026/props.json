@@ -561,7 +561,7 @@
       }
     ],
     "actualYards": 191,
-    "closestMiss": 187,
+    "closestMiss": 4,
     "winners": [ "Beast" ],
     "guesses": {
       "Gools": 253,
@@ -598,7 +598,7 @@
       }
     ],
     "actualYards": 126,
-    "closestMiss": 213,
+    "closestMiss": 87,
     "winners": [ "Spencer" ],
     "guesses": {
       "Beast": 300,

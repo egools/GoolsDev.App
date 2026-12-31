@@ -4479,9 +4479,9 @@
       "DET @ MIN": "DET +4.5",
       "NE @ KC": "NE +10.5"
     },
-    "gamePoints": 0,
+    "gamePoints": 4,
     "propPoints": 0,
-    "weekTotal": 0,
+    "weekTotal": 4,
     "keyPickCorrect": false,
     "missed": false
   },
@@ -4504,10 +4504,10 @@
       "DET @ MIN": "DET +4.5",
       "NE @ KC": "KC -10.5"
     },
-    "gamePoints": 0,
+    "gamePoints": 6,
     "propPoints": 0,
-    "weekTotal": 0,
-    "keyPickCorrect": false,
+    "weekTotal": 6,
+    "keyPickCorrect": true,
     "missed": false
   },
   {
@@ -4529,9 +4529,9 @@
       "DET @ MIN": "MIN -4.5",
       "NE @ KC": "KC -10.5"
     },
-    "gamePoints": 0,
+    "gamePoints": 3,
     "propPoints": 0,
-    "weekTotal": 0,
+    "weekTotal": 3,
     "keyPickCorrect": false,
     "missed": false
   },
@@ -4554,9 +4554,9 @@
       "DET @ MIN": "DET +4.5",
       "NE @ KC": "KC -10.5"
     },
-    "gamePoints": 0,
+    "gamePoints": 5,
     "propPoints": 0,
-    "weekTotal": 0,
+    "weekTotal": 5,
     "keyPickCorrect": false,
     "missed": false
   },
@@ -4579,10 +4579,10 @@
       "DET @ MIN": "DET +4.5",
       "NE @ KC": "NE +10.5"
     },
-    "gamePoints": 0,
+    "gamePoints": 5,
     "propPoints": 0,
-    "weekTotal": 0,
-    "keyPickCorrect": false,
+    "weekTotal": 5,
+    "keyPickCorrect": true,
     "missed": false
   },
   {
@@ -4604,10 +4604,10 @@
       "DET @ MIN": "DET +4.5",
       "NE @ KC": "KC -10.5"
     },
-    "gamePoints": 0,
+    "gamePoints": 6,
     "propPoints": 0,
-    "weekTotal": 0,
-    "keyPickCorrect": false,
+    "weekTotal": 6,
+    "keyPickCorrect": true,
     "missed": false
   },
   {
@@ -4629,10 +4629,10 @@
       "DET @ MIN": "DET +4.5",
       "NE @ KC": "NE +10.5"
     },
-    "gamePoints": 0,
+    "gamePoints": 5,
     "propPoints": 0,
-    "weekTotal": 0,
-    "keyPickCorrect": false,
+    "weekTotal": 5,
+    "keyPickCorrect": true,
     "missed": false
   },
   {
@@ -4654,10 +4654,10 @@
       "DET @ MIN": "DET +4.5",
       "NE @ KC": "NE +10.5"
     },
-    "gamePoints": 0,
-    "propPoints": 0,
-    "weekTotal": 0,
-    "keyPickCorrect": false,
+    "gamePoints": 6,
+    "propPoints": 2,
+    "weekTotal": 8,
+    "keyPickCorrect": true,
     "missed": false
   },
   {
@@ -4679,10 +4679,10 @@
       "DET @ MIN": "DET +4.5",
       "NE @ KC": "NE +10.5"
     },
-    "gamePoints": 0,
+    "gamePoints": 7,
     "propPoints": 0,
-    "weekTotal": 0,
-    "keyPickCorrect": false,
+    "weekTotal": 7,
+    "keyPickCorrect": true,
     "missed": false
   },
   {
@@ -4704,9 +4704,9 @@
       "DET @ MIN": "DET +4.5",
       "NE @ KC": "KC -10.5"
     },
-    "gamePoints": 0,
+    "gamePoints": 4,
     "propPoints": 0,
-    "weekTotal": 0,
+    "weekTotal": 4,
     "keyPickCorrect": false,
     "missed": false
   },
@@ -4729,10 +4729,10 @@
       "DET @ MIN": "DET +4.5",
       "NE @ KC": "NE +10.5"
     },
-    "gamePoints": 0,
+    "gamePoints": 8,
     "propPoints": 0,
-    "weekTotal": 0,
-    "keyPickCorrect": false,
+    "weekTotal": 8,
+    "keyPickCorrect": true,
     "missed": false
   },
   {
@@ -4753,10 +4753,10 @@
       "SF @ KC": "KC +3",
       "NYG @ DET": "DET -6"
     },
-    "gamePoints": 0,
+    "gamePoints": 6,
     "propPoints": 0,
-    "weekTotal": 0,
-    "keyPickCorrect": false,
+    "weekTotal": 6,
+    "keyPickCorrect": true,
     "missed": false
   },
   {
@@ -4810,10 +4810,10 @@
       "SF @ KC": "SF -3",
       "NYG @ DET": "DET -6"
     },
-    "gamePoints": 0,
+    "gamePoints": 4,
     "propPoints": 0,
-    "weekTotal": 0,
-    "keyPickCorrect": false,
+    "weekTotal": 4,
+    "keyPickCorrect": true,
     "missed": false
   },
   {
@@ -4835,9 +4835,9 @@
       "SF @ KC": "SF -3",
       "NYG @ DET": "NYG +6"
     },
-    "gamePoints": 0,
+    "gamePoints": 2,
     "propPoints": 0,
-    "weekTotal": 0,
+    "weekTotal": 2,
     "keyPickCorrect": false,
     "missed": false
   },
@@ -4860,10 +4860,10 @@
       "SF @ KC": "SF -3",
       "NYG @ DET": "DET -6"
     },
-    "gamePoints": 0,
+    "gamePoints": 7,
     "propPoints": 0,
-    "weekTotal": 0,
-    "keyPickCorrect": false,
+    "weekTotal": 7,
+    "keyPickCorrect": true,
     "missed": false
   },
   {
@@ -4885,9 +4885,9 @@
       "SF @ KC": "SF -3",
       "NYG @ DET": "DET -6"
     },
-    "gamePoints": 0,
+    "gamePoints": 3,
     "propPoints": 0,
-    "weekTotal": 0,
+    "weekTotal": 3,
     "keyPickCorrect": false,
     "missed": false
   },
@@ -4910,9 +4910,9 @@
       "SF @ KC": "KC +3",
       "NYG @ DET": "DET -6"
     },
-    "gamePoints": 0,
+    "gamePoints": 5,
     "propPoints": 0,
-    "weekTotal": 0,
+    "weekTotal": 5,
     "keyPickCorrect": false,
     "missed": false
   },
@@ -4935,9 +4935,9 @@
       "SF @ KC": "SF -3",
       "NYG @ DET": "NYG +6"
     },
-    "gamePoints": 0,
+    "gamePoints": 3,
     "propPoints": 0,
-    "weekTotal": 0,
+    "weekTotal": 3,
     "keyPickCorrect": false,
     "missed": false
   },
@@ -4960,9 +4960,9 @@
       "SF @ KC": "SF -3",
       "NYG @ DET": "DET -6"
     },
-    "gamePoints": 0,
+    "gamePoints": 3,
     "propPoints": 0,
-    "weekTotal": 0,
+    "weekTotal": 3,
     "keyPickCorrect": false,
     "missed": false
   },
@@ -4985,9 +4985,9 @@
       "SF @ KC": "SF -3",
       "NYG @ DET": "NYG +6"
     },
-    "gamePoints": 0,
-    "propPoints": 0,
-    "weekTotal": 0,
+    "gamePoints": 2,
+    "propPoints": 2,
+    "weekTotal": 4,
     "keyPickCorrect": false,
     "missed": false
   },
@@ -5010,9 +5010,9 @@
       "SF @ KC": "SF -3",
       "NYG @ DET": "DET -6"
     },
-    "gamePoints": 0,
+    "gamePoints": 4,
     "propPoints": 0,
-    "weekTotal": 0,
+    "weekTotal": 4,
     "keyPickCorrect": false,
     "missed": false
   },
@@ -5035,10 +5035,10 @@
       "SF @ KC": "KC +3",
       "NYG @ DET": "DET -6"
     },
-    "gamePoints": 0,
+    "gamePoints": 5,
     "propPoints": 0,
-    "weekTotal": 0,
-    "keyPickCorrect": false,
+    "weekTotal": 5,
+    "keyPickCorrect": true,
     "missed": false
   }
 ]
