@@ -74,6 +74,16 @@
 			"week": "14",
 			"player": "Omarion Hampton",
 			"scored": false
+		},
+		{
+			"week": "15",
+			"player": "Jamar Chase",
+			"scored": null
+		},
+		{
+			"week": "16",
+			"player": "Laporta",
+			"scored": null
 		}
 	],
 	"Beast": [
@@ -151,6 +161,16 @@
 			"week": "14",
 			"player": "Patrick Mahomes",
 			"scored": false
+		},
+		{
+			"week": "15",
+			"player": "Dak",
+			"scored": null
+		},
+		{
+			"week": "16",
+			"player": "Braelon Allen",
+			"scored": null
 		}
 	],
 	"Brandon": [
@@ -228,6 +248,16 @@
 			"week": "14",
 			"player": "Kyle Monangai",
 			"scored": true
+		},
+		{
+			"week": "15",
+			"player": "Tate",
+			"scored": null
+		},
+		{
+			"week": "16",
+			"player": "Pollard",
+			"scored": null
 		}
 	],
 	"Dan": [
@@ -305,6 +335,16 @@
 			"week": "14",
 			"player": "Josh Allen",
 			"scored": true
+		},
+		{
+			"week": "15",
+			"player": "Corum",
+			"scored": null
+		},
+		{
+			"week": "16",
+			"player": "Pollard",
+			"scored": null
 		}
 	],
 	"Gools": [
@@ -382,6 +422,16 @@
 			"week": "14",
 			"player": "Chuba Hubbard",
 			"scored": true
+		},
+		{
+			"week": "15",
+			"player": "Cam Skattebo",
+			"scored": null
+		},
+		{
+			"week": "16",
+			"player": "Brock",
+			"scored": null
 		}
 	],
 	"Jeff": [
@@ -459,6 +509,16 @@
 			"week": "14",
 			"player": "Christian McCaffrey",
 			"scored": false
+		},
+		{
+			"week": "15",
+			"player": "Corum",
+			"scored": null
+		},
+		{
+			"week": "16",
+			"player": "Bowers",
+			"scored": null
 		}
 	],
 	"Kranker": [
@@ -521,6 +581,16 @@
 			"week": "14",
 			"player": "Breece Hall",
 			"scored": false
+		},
+		{
+			"week": "15",
+			"player": "AR15 (seriously)",
+			"scored": null
+		},
+		{
+			"week": "16",
+			"player": "Likely",
+			"scored": null
 		}
 	],
 	"Marc": [
@@ -598,6 +668,11 @@
 			"week": "14",
 			"player": "Jameson Williams",
 			"scored": true
+		},
+		{
+			"week": "16",
+			"player": null,
+			"scored": null
 		}
 	],
 	"Snow": [
@@ -675,6 +750,16 @@
 			"week": "14",
 			"player": "Kyle Monangai",
 			"scored": true
+		},
+		{
+			"week": "15",
+			"player": "Sean Tucker",
+			"scored": null
+		},
+		{
+			"week": "16",
+			"player": "Juwan",
+			"scored": null
 		}
 	],
 	"Spencer": [
@@ -752,6 +837,16 @@
 			"week": "14",
 			"player": "Kyle Monangai",
 			"scored": true
+		},
+		{
+			"week": "15",
+			"player": "Pollard",
+			"scored": null
+		},
+		{
+			"week": "16",
+			"player": "Helm",
+			"scored": null
 		}
 	],
 	"Tyler": [
@@ -829,6 +924,16 @@
 			"week": "14",
 			"player": "Chuba Hubbard",
 			"scored": true
+		},
+		{
+			"week": "15",
+			"player": "AR5",
+			"scored": null
+		},
+		{
+			"week": "16",
+			"player": "Caleb williams",
+			"scored": null
 		}
 	],
 	"Zach": [
@@ -906,6 +1011,16 @@
 			"week": "14",
 			"player": "Tee Higgins",
 			"scored": false
+		},
+		{
+			"week": "15",
+			"player": "Kelce",
+			"scored": null
+		},
+		{
+			"week": "16",
+			"player": "Laporta",
+			"scored": null
 		}
 	]
 }

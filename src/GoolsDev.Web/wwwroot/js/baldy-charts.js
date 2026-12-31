@@ -191,8 +191,8 @@
         const pickemYards = data.yardageProps;
         const MaxGuess = 9999;
         const Width = 700,
-            Height = 550,
-            margin = { top: 20, right: 20, bottom: 70, left: 50 };
+            RowHeight = 40,
+            margin = { top: 44, right: 20, bottom: 30, left: 50 };
         const pickers = data.pickers;
         const propByWeek = {};
         pickemYards.forEach((p) => {
@@ -212,11 +212,14 @@
         });
         const yMax = roundChartMax(maxYards, 50);
 
+        // height grows with the number of weeks; width stays fixed
         const innerW = Width - margin.left - margin.right,
-            innerH = Height - margin.top - margin.bottom,
-            weekWidth = innerW / weeks.length;
-        const xFromWeek = (weekIndex) => margin.left + (weekIndex + 0.5) * weekWidth;
-        const yFromYards = (yards) => margin.top + (1 - yards / yMax) * innerH;
+            innerH = weeks.length * RowHeight,
+            Height = margin.top + innerH + margin.bottom;
+        const rowTop = (weekIndex) => margin.top + weekIndex * RowHeight;
+        const yFromWeek = (weekIndex) => rowTop(weekIndex) + RowHeight / 2;
+        const xFromYards = (yards) => margin.left + (yards / yMax) * innerW;
+        const infinityX = xFromYards(yMax);
 
         const chartContainer = container.querySelector(".pickem-chart-container");
         const svg = svgEl("svg", chartContainer, { viewBox: `0 0 ${Width} ${Height}`, role: "img" });
@@ -225,54 +228,35 @@
         // alternating week bands
         weeks.forEach((w, wi) => {
             if (wi % 2 === 0) {
-                svgEl("rect", svg, { x: margin.left + wi * weekWidth, y: margin.top, width: weekWidth, height: innerH, class: "bc-band" });
+                svgEl("rect", svg, { x: margin.left, y: rowTop(wi), width: innerW, height: RowHeight, class: "bc-band" });
             }
         });
 
         // grid + axes
-        //x axis
+        //y axis (weeks)
         weeks.forEach((w, wi) => {
-            const weekText = svgEl("text", svg,
-                {
-                    x: xFromWeek(wi),
-                    y: Height - margin.bottom + 20,
-                    "text-anchor": "middle",
-                    class: "bc-axis"
-                });
+            const weekText = svgEl("text", svg, { x: margin.left - 14, y: yFromWeek(wi) + 4, "text-anchor": "end", class: "bc-axis" });
             weekText.textContent = w;
-            const propPlayerText = svgEl("text", svg,
-                {
-                    x: xFromWeek(wi),
-                    y: Height - margin.bottom + 34,
-                    "text-anchor": "middle",
-                    class: "bc-axis-sub"
-                });
-            propPlayerText.textContent = propByWeek[w].headerPlayers;
-
-            const propStatText = svgEl("text", svg,
-                {
-                    x: xFromWeek(wi),
-                    y: Height - margin.bottom + 48,
-                    "text-anchor": "middle",
-                    class: "bc-axis-sub"
-                });
-            propStatText.textContent = propByWeek[w].headerStatType;
         });
 
-        //y axis
+        //x axis (yards), labelled above and below since the chart can be tall
         for (let yardage = 0; yardage <= yMax; yardage += 50) {
-            const y = yFromYards(yardage);
-            svgEl("line", svg, { x1: margin.left, x2: Width - margin.right, y1: y, y2: y, class: "bc-grid" });
-            const t = svgEl("text", svg, { x: margin.left - 8, y: y + 4, "text-anchor": "end", class: "bc-axis" });
-            t.textContent = yardage;
+            const x = xFromYards(yardage);
+            svgEl("line", svg, { x1: x, x2: x, y1: margin.top, y2: margin.top + innerH, class: "bc-grid" });
+            [margin.top - 8, margin.top + innerH + 18].forEach((y) => {
+                const t = svgEl("text", svg, { x, y, "text-anchor": "middle", class: "bc-axis" });
+                t.textContent = yardage;
+            });
         }
 
-        const yAxisLabel = svgEl("text", svg, {
-            transform: `translate(10 ${margin.top + innerH / 2}) rotate(-90)`,
-            "text-anchor": "middle",
-            class: "bc-title"
+        // prop description along the bottom of each row, drawn over the grid lines
+        weeks.forEach((w, wi) => {
+            const propText = svgEl("text", svg, { x: margin.left + 4, y: rowTop(wi) + RowHeight - 5, "text-anchor": "start", class: "bc-axis-sub" });
+            propText.textContent = `${propByWeek[w].headerPlayers} ${propByWeek[w].headerStatType}`;
         });
-        yAxisLabel.textContent = "Yards";
+
+        const xAxisLabel = svgEl("text", svg, { x: margin.left + innerW / 2, y: 14, "text-anchor": "middle", class: "bc-title" });
+        xAxisLabel.textContent = "Yards";
 
         // hover / pin state shared by dots and legend
         let hover = null,
@@ -293,21 +277,20 @@
         // answer reference line
         weeks.forEach((week, weekIndex) => {
             const prop = propByWeek[week];
-            if (!prop) return;
-            const half = weekWidth / 2 - 4
+            const x = xFromYards(prop.actualYards);
             svgEl("line", svg, {
-                x1: xFromWeek(weekIndex) - half,
-                x2: xFromWeek(weekIndex) + half,
-                y1: yFromYards(prop.actualYards),
-                y2: yFromYards(prop.actualYards),
+                x1: x,
+                x2: x,
+                y1: rowTop(weekIndex) + 3,
+                y2: rowTop(weekIndex) + RowHeight - 3,
                 stroke: "currentColor",
                 "stroke-width": 1.5,
                 "stroke-dasharray": "3.5 3",
                 opacity: 0.5
             });
             const actualYards = svgEl("text", svg, {
-                x: xFromWeek(weekIndex) - half,
-                y: yFromYards(prop.actualYards) - 2,
+                x: x + 3,
+                y: rowTop(weekIndex) + 11,
                 class: "bc-yards-actual"
             });
             actualYards.textContent = prop.actualYards;
@@ -323,7 +306,8 @@
                 if (weekIndex < 0) return;
 
                 const win = prop.winners.indexOf(picker) >= 0;
-                const x = xFromWeek(weekIndex);
+                const x = guess >= MaxGuess ? infinityX : xFromYards(guess);
+                const y = yFromWeek(weekIndex);
 
                 let dot, yardsStr, offStr;
                 if (guess >= MaxGuess) {
@@ -331,7 +315,7 @@
                     offStr = "(+∞)";
                     dot = svgEl("text", svg, {
                         x: x,
-                        y: yFromYards(yMax) + 7,
+                        y: y + 7,
                         fill: `var(--${picker}Color)`,
                         stroke: win ? "currentColor" : `var(--${picker}Color)`,
                         "stroke-width": 0,
@@ -346,7 +330,7 @@
                     offStr = `(${off > 0 ? "+" : ""}${off})`;
                     dot = svgEl("circle", svg, {
                         cx: x,
-                        cy: yFromYards(guess),
+                        cy: y,
                         r: win ? 5 : 4,
                         fill: `var(--${picker}Color)`,
                         stroke: win ? "currentColor" : `var(--${picker}Color)`,
