@@ -210,7 +210,7 @@
                     maxYards = Math.max(maxYards, y.guesses[p]);
             });
         });
-        const yMax = roundChartMax(maxYards, 50);
+        const xMax = roundChartMax(maxYards, 50);
 
         // height grows with the number of weeks; width stays fixed
         const innerW = Width - margin.left - margin.right,
@@ -218,29 +218,29 @@
             Height = margin.top + innerH + margin.bottom;
         const rowTop = (weekIndex) => margin.top + weekIndex * RowHeight;
         const yFromWeek = (weekIndex) => rowTop(weekIndex) + RowHeight / 2;
-        const xFromYards = (yards) => margin.left + (yards / yMax) * innerW;
-        const infinityX = xFromYards(yMax);
+        const xFromYards = (yards) => margin.left + (yards / xMax) * innerW;
+        const infinityX = xFromYards(xMax);
 
         const chartContainer = container.querySelector(".pickem-chart-container");
         const svg = svgEl("svg", chartContainer, { viewBox: `0 0 ${Width} ${Height}`, role: "img" });
         const tip = buildTooltip(container);
 
         // alternating week bands
-        weeks.forEach((w, wi) => {
-            if (wi % 2 === 0) {
-                svgEl("rect", svg, { x: margin.left, y: rowTop(wi), width: innerW, height: RowHeight, class: "bc-band" });
+        weeks.forEach((week, weekIndex) => {
+            if (weekIndex % 2 === 0) {
+                svgEl("rect", svg, { x: margin.left, y: rowTop(weekIndex), width: innerW, height: RowHeight, class: "bc-band" });
             }
         });
 
         // grid + axes
         //y axis (weeks)
-        weeks.forEach((w, wi) => {
-            const weekText = svgEl("text", svg, { x: margin.left - 14, y: yFromWeek(wi) + 4, "text-anchor": "end", class: "bc-axis" });
-            weekText.textContent = w;
+        weeks.forEach((week, weekIndex) => {
+            const weekText = svgEl("text", svg, { x: margin.left - 14, y: yFromWeek(weekIndex) + 4, "text-anchor": "end", class: "bc-axis" });
+            weekText.textContent = week;
         });
 
-        //x axis (yards), labelled above and below since the chart can be tall
-        for (let yardage = 0; yardage <= yMax; yardage += 50) {
+        //x axis (yards)
+        for (let yardage = 0; yardage <= xMax; yardage += 50) {
             const x = xFromYards(yardage);
             svgEl("line", svg, { x1: x, x2: x, y1: margin.top, y2: margin.top + innerH, class: "bc-grid" });
             [margin.top - 8, margin.top + innerH + 18].forEach((y) => {
@@ -249,10 +249,10 @@
             });
         }
 
-        // prop description along the bottom of each row, drawn over the grid lines
-        weeks.forEach((w, wi) => {
-            const propText = svgEl("text", svg, { x: margin.left + 4, y: rowTop(wi) + RowHeight - 5, "text-anchor": "start", class: "bc-axis-sub" });
-            propText.textContent = `${propByWeek[w].headerPlayers} ${propByWeek[w].headerStatType}`;
+        // prop description
+        weeks.forEach((week, weekIndex) => {
+            const propText = svgEl("text", svg, { x: margin.left + 4, y: rowTop(weekIndex) + RowHeight - 5, "text-anchor": "start", class: "bc-axis-sub" });
+            propText.textContent = `${propByWeek[week].headerPlayers} ${propByWeek[week].headerStatType}`;
         });
 
         const xAxisLabel = svgEl("text", svg, { x: margin.left + innerW / 2, y: 14, "text-anchor": "middle", class: "bc-title" });
@@ -290,7 +290,7 @@
             });
             const actualYards = svgEl("text", svg, {
                 x: x + 3,
-                y: rowTop(weekIndex) + 11,
+                y: rowTop(weekIndex) + 9,
                 class: "bc-yards-actual"
             });
             actualYards.textContent = prop.actualYards;
@@ -331,10 +331,10 @@
                     dot = svgEl("circle", svg, {
                         cx: x,
                         cy: y,
-                        r: win ? 5 : 4,
+                        r: win ? 4.5 : 3.5,
                         fill: `var(--${picker}Color)`,
                         stroke: win ? "currentColor" : `var(--${picker}Color)`,
-                        "stroke-width": win ? 2 : 0,
+                        "stroke-width": win ? 1 : 0,
                         class: "bc-dot bc-fade"
                     });
                 }
