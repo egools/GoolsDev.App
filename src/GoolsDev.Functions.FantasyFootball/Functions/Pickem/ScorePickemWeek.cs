@@ -17,10 +17,9 @@ public class ScorePickemWeek(
     ILogger<ScorePickemWeek> logger)
 {
     [Function("ScorePickemWeek")]
-    public async Task<IActionResult> Run([HttpTrigger(AuthorizationLevel.Admin, "post")]
-        HttpRequest req,
-        [Microsoft.Azure.Functions.Worker.Http.FromBody] ScorePickemWeekRequest request)
+    public async Task<IActionResult> Run([HttpTrigger(AuthorizationLevel.Admin, "post")] HttpRequest req)
     {
+        var request = await req.ReadFromJsonAsync<ScorePickemWeekRequest>();
         var metadata = await pickemBlobService.GetMetaDataAsync(request.Year);
         if (!metadata.Weeks.Contains(request.PickWeek))
         {

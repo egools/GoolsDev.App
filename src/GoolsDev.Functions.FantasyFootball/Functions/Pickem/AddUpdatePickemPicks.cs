@@ -15,11 +15,9 @@ public class AddUpdatePickemPicks(
     ILogger<AddUpdatePickemPicks> logger)
 {
     [Function("AddUpdatePickemPicks")]
-    public async Task<IActionResult> Run([HttpTrigger(AuthorizationLevel.Admin, "post")]
-       HttpRequest req,
-       [Microsoft.Azure.Functions.Worker.Http.FromBody] AddUpdatePickemPicksRequest request
-    )
+    public async Task<IActionResult> Run([HttpTrigger(AuthorizationLevel.Admin, "post")] HttpRequest req)
     {
+        var request = await req.ReadFromJsonAsync<AddUpdatePickemPicksRequest>();
         var allPicks = await pickemBlobService.GetPicksAsync(request.Year);
         var allProps = await pickemBlobService.GetPropsAsync(request.Year);
         var allParlays = await pickemBlobService.GetParlaysAsync(request.Year);

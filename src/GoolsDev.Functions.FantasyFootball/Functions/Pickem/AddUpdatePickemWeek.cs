@@ -21,10 +21,9 @@ public class AddUpdatePickemWeek(
     ILogger<AddUpdatePickemWeek> logger)
 {
     [Function("AddUpdatePickemWeek")]
-    public async Task<IActionResult> Run([HttpTrigger(AuthorizationLevel.Admin, "post")]
-        HttpRequest req,
-        [Microsoft.Azure.Functions.Worker.Http.FromBody] AddPickemWeekRequest request)
+    public async Task<IActionResult> Run([HttpTrigger(AuthorizationLevel.Admin, "post")] HttpRequest req)
     {
+        var request = await req.ReadFromJsonAsync<AddPickemWeekRequest>();
         var metadata = await pickemBlobService.GetMetaDataAsync(request.Year);
         metadata.CurrentWeek = request.Week;
         await pickemBlobService.UploadMetaDataAsync(request.Year, metadata);
