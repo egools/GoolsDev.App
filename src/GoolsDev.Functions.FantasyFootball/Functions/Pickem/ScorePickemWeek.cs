@@ -1,6 +1,7 @@
 using GoolsDev.Data.BlobStorage;
 using GoolsDev.Data.Helpers;
 using GoolsDev.Data.Managers;
+using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Azure.Functions.Worker;
 using Microsoft.Extensions.Logging;
@@ -17,6 +18,7 @@ public class ScorePickemWeek(
 {
     [Function("ScorePickemWeek")]
     public async Task<IActionResult> Run([HttpTrigger(AuthorizationLevel.Admin, "post")]
+        HttpRequest req,
         [Microsoft.Azure.Functions.Worker.Http.FromBody] ScorePickemWeekRequest request)
     {
         var metadata = await pickemBlobService.GetMetaDataAsync(request.Year);
@@ -85,7 +87,7 @@ public class ScorePickemWeek(
         await pickemBlobService.UploadPicksAsync(request.Year, allPicks);
 
         return new OkObjectResult($"Week {request.PickWeek} Scored.");
-    }    
+    }
 }
 
 public record ScorePickemWeekRequest(

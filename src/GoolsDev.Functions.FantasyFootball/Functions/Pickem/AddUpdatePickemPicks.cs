@@ -1,5 +1,6 @@
 using GoolsDev.Data.BlobStorage;
 using GoolsDev.Data.Models;
+using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Azure.Functions.Worker;
 using Microsoft.Extensions.Logging;
@@ -15,6 +16,7 @@ public class AddUpdatePickemPicks(
 {
     [Function("AddUpdatePickemPicks")]
     public async Task<IActionResult> Run([HttpTrigger(AuthorizationLevel.Admin, "post")]
+       HttpRequest req,
        [Microsoft.Azure.Functions.Worker.Http.FromBody] AddUpdatePickemPicksRequest request
     )
     {

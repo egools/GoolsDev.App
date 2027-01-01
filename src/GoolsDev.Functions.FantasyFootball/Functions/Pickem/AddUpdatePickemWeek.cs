@@ -4,6 +4,7 @@ using GoolsDev.Data.BlobStorage;
 using GoolsDev.Data.Cosmos;
 using GoolsDev.Data.Cosmos.Models;
 using GoolsDev.Data.Models;
+using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Azure.Functions.Worker;
 using Microsoft.Extensions.Logging;
@@ -21,6 +22,7 @@ public class AddUpdatePickemWeek(
 {
     [Function("AddUpdatePickemWeek")]
     public async Task<IActionResult> Run([HttpTrigger(AuthorizationLevel.Admin, "post")]
+        HttpRequest req,
         [Microsoft.Azure.Functions.Worker.Http.FromBody] AddPickemWeekRequest request)
     {
         var metadata = await pickemBlobService.GetMetaDataAsync(request.Year);
