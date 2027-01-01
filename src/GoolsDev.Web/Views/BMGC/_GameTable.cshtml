@@ -68,7 +68,7 @@
                             <td>
                                 <span class="pick-result @(result) @(game.Value.Complete ? "complete" : "")">
                                     @pick
-                                    @if (weekPicks?.KeyPick == game.Key)
+                                    @if (weekPicks.KeyPicks.Contains(game.Key))
                                     {
                                         <text>🔑</text>
                                     }

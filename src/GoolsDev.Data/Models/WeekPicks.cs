@@ -5,7 +5,7 @@ public class WeekPicks
     public required string Picker { get; set; }
     public required int Week { get; set; }
     public required string PickWeek { get; set; }
-    public string? KeyPick { get; set; }
+    public string[]? KeyPicks { get; set; }
     public int? YardagePick { get; set; }
     public string? ParlayPick { get; set; }
     public string? BigTenSurvivor { get; set; }

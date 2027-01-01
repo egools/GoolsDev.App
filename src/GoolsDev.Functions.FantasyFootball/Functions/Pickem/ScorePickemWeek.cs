@@ -74,8 +74,9 @@ public class ScorePickemWeek(
         {
             pick.PropPoints = prop.Winners.Contains(pick.Picker) ? 2 : 0;
             var correctPicks = pick.NflPicks.Where(p => correctPicksKey.Contains(p.Value));
-            pick.KeyPickCorrect = correctPicks.Any(p => p.Key == pick.KeyPick);
-            pick.GamePoints = correctPicks.Count() + (pick.KeyPickCorrect ? 1 : 0);
+            var keyCorrectCount = correctPicks.Count(p => pick.KeyPicks.Contains(p.Key));
+            pick.KeyPickCorrect = keyCorrectCount > 0;
+            pick.GamePoints = correctPicks.Count() + keyCorrectCount;
             pick.WeekTotal = pick.GamePoints + pick.PropPoints;
         }
 

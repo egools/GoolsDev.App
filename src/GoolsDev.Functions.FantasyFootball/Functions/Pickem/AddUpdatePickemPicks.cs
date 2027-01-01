@@ -40,7 +40,7 @@ public class AddUpdatePickemPicks(
             }
             else
             {
-                existingPicks.KeyPick = pickSet.KeyPick ?? existingPicks.KeyPick;
+                existingPicks.KeyPicks = pickSet.KeyPicks ?? existingPicks.KeyPicks;
                 existingPicks.YardagePick = pickSet.YardagePick ?? existingPicks.YardagePick;
                 existingPicks.ParlayPick = pickSet.ParlayPick ?? existingPicks.ParlayPick;
                 existingPicks.BigTenSurvivor = pickSet.BigTenSurvivor ?? existingPicks.BigTenSurvivor;
